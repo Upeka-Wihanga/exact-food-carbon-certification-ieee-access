@@ -1,0 +1,6 @@
+{
+  "food_a": {"name": "Oat and apple blend", "category": "57", "ingredients": ["oats", "apple"], "selected_rank": 1, "share_interval": [0.5, 1.0]},
+  "food_b": {"name": "Plain rice", "category": "56", "ingredients": ["rice"], "selected_rank": 1, "share_interval": [1.0, 1.0]},
+  "factors": {"oats": [2.0, 4.0], "apple": [1.0, 7.0], "rice": [3.0, 3.0]},
+  "demo_observations": {"share:A:1": 0.8, "factor:oats": 2.2, "factor:apple": 1.4}
+}
