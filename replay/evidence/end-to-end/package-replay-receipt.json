@@ -1,0 +1,29 @@
+{
+  "replayed_case_arm_runs": 36,
+  "registration_sha256": "6f059a56b810e7ef52ab982dcce8f4bc284d6a039f8c2feb77acfdaa4589e480",
+  "comparisons": {
+    "complete_choices": 28,
+    "scores_returned_in_both_runs": 273,
+    "symbolic_action_encodings": 188
+  },
+  "case_completion_changes": [],
+  "action_status_changes": [
+    [
+      "57336000-57416010",
+      "unpartitioned",
+      1,
+      "factor:9500186000",
+      "match",
+      "case_timeout"
+    ],
+    [
+      "75302020-75315310",
+      "unpartitioned",
+      1,
+      "factor:601043000",
+      "timeout",
+      "case_timeout"
+    ]
+  ],
+  "scope": "Normalized state hashes, available encodings and scores, and fully observed choices. Resource cutoffs can change on repeat, so status changes are preserved. Timing and memory are measured anew."
+}

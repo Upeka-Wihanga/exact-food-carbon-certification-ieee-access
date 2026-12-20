@@ -1,0 +1,23 @@
+{
+  "scope": "Replay of the six added development cases using the extracted handoff scripts, an independently regenerated event set, and locally prepared pinned provider and Java inputs.",
+  "replay_matches_archived_substantive_fields": true,
+  "timings_checked_for_exact_replay": false,
+  "completed_actions": 48,
+  "first_action_agreement": 6,
+  "near_tie_cases": 3,
+  "largest_absolute_score_error": 4.440892098500626e-16,
+  "maximum_conditional_loss_pp": 5.551115123125783e-15,
+  "intervals": 117,
+  "partition_bound_checked_actions": 48,
+  "legacy_event_export_sha256": {
+    "original_panel": "8d465b5af96a1f89a47a93dcb01462c1693e424b5f39662af02c04b9ce852563",
+    "registered_pair_5": "80300d4cd6b7aad23eec1895e59ca303010956f73bfafec687768d12689e3ebd"
+  },
+  "provider_replay_archive_sha256": "6a82bcfb1a85cc6f07e32cb1eae21ccf336a1372ef22b333325a0be91eff124b",
+  "provider_replay_scope": "Same archive as earlier local clean replay of six-state FCID scores, FCID holdout and dependence outputs. Guan61 checked from archived arrays and bootstrap records.",
+  "repository_suite": {
+    "passed": 139,
+    "wall_seconds": 37.02
+  },
+  "pdf_pages_visually_inspected": 16
+}

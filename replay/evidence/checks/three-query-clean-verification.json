@@ -1,0 +1,32 @@
+{
+  "verified_version": "2026-12-16 Three Query",
+  "handoff_sha256": "735f0b89a113dadb53a5962d6669f5f55f7babface5cf79fba1d04c4e16ebaba",
+  "word_sha256": "2fbab8093ada53dd50865aef39f6e339b6749af5807a7f997d8862468986bde2",
+  "pdf_sha256": "d1ff81b97cd7cd117a08c94fb3de268fb4fc1ffa43fbfc2b66e144d5d3b99112",
+  "verified_payloads": 314,
+  "baseline_evidence_and_source_payloads_preserved": 128,
+  "pages": 19,
+  "native_equations": 9,
+  "references": 27,
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd",
+  "registration_regenerated_from_prepared_provider_inputs": true,
+  "benchmark_summary_reproduced_from_all_packaged_receipts": true,
+  "exact_tie_check_sha256": "994ad9efef8254e6490870a74e7b54ead3a914cd480b476c0eda452e0e983f61",
+  "exact_tie_replay_envelope_scores": 32,
+  "exact_tie_replay_cases": 5,
+  "all_recorded_scores_for_widened_witness_crosschecked": true,
+  "solver_controls_reproduced": true,
+  "fresh_worker_replays_with_identical_non_timing_outputs": [
+    {
+      "pair": ["24107060", "24122120"],
+      "first_action": "share:A:1",
+      "arms": ["envelope", "reference"]
+    },
+    {
+      "pair": ["63137110", "63135130"],
+      "first_action": "factor:101052000",
+      "arms": ["envelope", "reference"]
+    }
+  ],
+  "repository_tests_passed": 152
+}

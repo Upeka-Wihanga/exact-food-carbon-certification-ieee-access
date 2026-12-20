@@ -1,0 +1,17 @@
+{
+  "registered_inputs_and_code_reproduced": true,
+  "development_workflows_reproduced": 240,
+  "proved_rankings_reproduced": 121,
+  "non_timing_results_identical": true,
+  "checker_to_numeric_paired_ratio_replay": 0.30009250693802036,
+  "export_p95_ms_replay": 1.2597,
+  "existing_suite_passed": 152,
+  "windows_tk_desktop_save": "Verified via actual observation and save callbacks, with the destination chooser stubbed",
+  "clean_app_cli": "Verified from a fresh source-only copy using the pinned environment",
+  "frozen_handoff_sha256": {
+    "zip": "c75028ebdfed7c0e4ed67e6131defb00f28b35224444c41b48f8ef5c5afa6d5a",
+    "docx": "3c5d3c2e6033bd1f5a29f63ddc07f58b6f2a17818310617ba7206fa4e9df0a79",
+    "pdf": "0d9fdae9330bcdd19378605d6b823a5cf7f4a083fdb3fa4384333ca278709eff"
+  },
+  "frozen_fcid_holdout_outcomes_sha256": "0f4cd3ecf8cdd06f2df8c607eeeb83bd3f67c0857c1a82cf38ff35680d2ac9c5"
+}

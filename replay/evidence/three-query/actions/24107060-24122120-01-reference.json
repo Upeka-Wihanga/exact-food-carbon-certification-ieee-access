@@ -1,0 +1,19 @@
+{
+  "pair": [
+    "24107060",
+    "24122120"
+  ],
+  "action": "share:B:1",
+  "arm": "reference",
+  "status": "complete",
+  "scores": {
+    "coarse": 0.7550902561465501,
+    "fine": 0.7550902561465501,
+    "midpoint": 0.7550902561465501,
+    "warnings": [],
+    "evaluations": 2,
+    "compute_seconds": 0.02398550001089461
+  },
+  "wall_seconds": 1.6751145999878645,
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd"
+}

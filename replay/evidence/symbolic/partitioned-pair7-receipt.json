@@ -1,0 +1,129 @@
+{
+  "build": {
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Microsoft-16142590 (build 17.0.21.1+2-LTS)\nOpenJDK 64-Bit Server VM Microsoft-16142590 (build 17.0.21.1+2-LTS, mixed mode, sharing)",
+    "kotlin": "info: kotlinc-jvm 1.9.24 (JRE 17.0.21.1+2-LTS)",
+    "xadd_commit": "eb1dea5e501375145eb7b83a7aa7746f9788398a",
+    "kernel_commit": "d4af4a87e01d6d67b240b0fcac678499bedb6b10",
+    "fixture_score": 0.75,
+    "input_sha256": {
+      "XADD.java": "a5d4fe8b8e9807f96cc599153bb5d16bba84e1d0f077c586a094af45164f5f76",
+      "Variable.java": "7da8e0f32aa3095f84e14d0d75c23eb984818785f95ffbd8acfe1605b1bac092",
+      "Integrator.java": "0fa481b49890babc6eed185bdae9d141a4fa3e8d29a61181e945b4bd09062ee2",
+      "SingleVariableIntegrator.java": "510d5b1210113698dae4e8435a108300b8a6ab3e45d47a9f7f86ad4e69c8c785",
+      "SymbolicResolutionIntegrator.kt": "bb051dbf1a2577cb5c9ff9481ba856bb2b64a46f08426cfca8cef3c784d40202",
+      "FcidPilot.java": "cf4519edbf6fef95b303969c9d4c772334a2b16ede627069b9b19015d7dcad65",
+      "KbPackageMarker.java": "68dde87ab7a3e3f70000cf2bcb6f9df276e656ca2905e652c5c063dd2bfd1b46",
+      "KnownAnswer.java": "ef9f106467e4ef895ae36d3a37f25b57020a3f8255563f4eebae41bd886b4089",
+      "XADDiagram.java": "ecd9cb194120f3e83e1c710179a292b46bd0e51949c0ea6c8c6e42f647615d49"
+    }
+  },
+  "pair": 7,
+  "heap_mib": 2048,
+  "timeout_seconds": 55,
+  "event_sha256": "8d465b5af96a1f89a47a93dcb01462c1693e424b5f39662af02c04b9ce852563",
+  "actions": {
+    "7/share:A:1": {
+      "wall_ns": 293893200,
+      "score": 0.9608421306375192,
+      "symbolic_ns": 116923400,
+      "intervals": 1,
+      "reference": 0.9608421306375193,
+      "preprocessing_ns": 9807900,
+      "encoded_sha256": "6533fa8993db181d9afffeb87551d1e2a6825e83bc3b9efc24dbc78be866d0ed",
+      "status": "match"
+    },
+    "7/share:B:1": {
+      "wall_ns": 293865700,
+      "score": 0.962104222782836,
+      "symbolic_ns": 124764000,
+      "intervals": 1,
+      "reference": 0.9621042227828361,
+      "preprocessing_ns": 9985000,
+      "encoded_sha256": "6aa6d989955861918389b32b5054fb157c15d4f66de950aa03ac9e440ed23fea",
+      "status": "match"
+    },
+    "7/factor:101052000": {
+      "wall_ns": 306355700,
+      "score": 0.9595860911869598,
+      "symbolic_ns": 128891000,
+      "intervals": 1,
+      "reference": 0.9595860911869597,
+      "preprocessing_ns": 35465400,
+      "encoded_sha256": "05effcf1d798e3c93ffb64327e647352557db86fc22de441f4146722c3954f99",
+      "status": "match"
+    },
+    "7/factor:2003128000": {
+      "wall_ns": 295160900,
+      "score": 0.9600813672246516,
+      "symbolic_ns": 127802100,
+      "intervals": 1,
+      "reference": 0.9600813672246515,
+      "preprocessing_ns": 28072000,
+      "encoded_sha256": "cdf16451855250d062fac9104c39afb669bb41e69f346843846404c8a1cb2c7a",
+      "status": "match"
+    },
+    "7/factor:3600222000": {
+      "wall_ns": 303534800,
+      "score": 0.9594356603800729,
+      "symbolic_ns": 129967800,
+      "intervals": 1,
+      "reference": 0.9594356603800729,
+      "preprocessing_ns": 28808500,
+      "encoded_sha256": "97b59dc98af9521dff20dcf23da55baa95a13295f2435387f326d443b2616ddd",
+      "status": "match"
+    },
+    "7/factor:3600223000": {
+      "wall_ns": 417671600,
+      "score": 0.9665423000017007,
+      "symbolic_ns": 245227800,
+      "intervals": 1,
+      "reference": 0.9665423000017007,
+      "preprocessing_ns": 30407000,
+      "encoded_sha256": "4af0f1b0a76262fa2b62dbfbccf5d99407df17cd66de867dd672f237f753a3d5",
+      "status": "match"
+    },
+    "7/factor:3600224000": {
+      "wall_ns": 302814500,
+      "score": 0.9592143913808647,
+      "symbolic_ns": 132823900,
+      "intervals": 1,
+      "reference": 0.9592143913808647,
+      "preprocessing_ns": 31038200,
+      "encoded_sha256": "f90f8f9f2847a9edcce7c8a4a99b11c6cd739f02a4a6bc556265caffe61e0114",
+      "status": "match"
+    },
+    "7/factor:600350000": {
+      "wall_ns": 302910000,
+      "score": 0.9595250652872348,
+      "symbolic_ns": 129990300,
+      "intervals": 1,
+      "reference": 0.9595250652872347,
+      "preprocessing_ns": 29425100,
+      "encoded_sha256": "b03cc5f3ae99ac051672dcc0ac407fa7f2b9f2bc4909bbe0d2cdee0d3106d279",
+      "status": "match"
+    },
+    "7/factor:9500110000": {
+      "wall_ns": 2381168500,
+      "score": 0.9666205886139257,
+      "symbolic_ns": 2143976100,
+      "intervals": 25,
+      "reference": 0.9666205886139257,
+      "preprocessing_ns": 4531376600,
+      "encoded_sha256": "a940d4840f23904a065d149b29719789f96542e597bf723a8481f88d8b81c211",
+      "status": "match"
+    },
+    "7/factor:9500362000": {
+      "wall_ns": 477964900,
+      "score": 0.9609505478049647,
+      "symbolic_ns": 282823200,
+      "intervals": 1,
+      "reference": 0.9609505478049647,
+      "preprocessing_ns": 70977300,
+      "encoded_sha256": "8a0ab513aeb0a4da250d58e0816c68ec688bf31de9ca31337f5d5edd10755565",
+      "status": "match"
+    }
+  },
+  "reference_choice": "7/factor:9500110000",
+  "symbolic_choice": "7/factor:9500110000",
+  "conditional_loss_pp": 0.0
+}

@@ -1,0 +1,19 @@
+{
+  "pair": [
+    "57306700",
+    "57132000"
+  ],
+  "action": "factor:9500362000",
+  "arm": "envelope",
+  "status": "complete",
+  "scores": {
+    "lower": 0.8560395280184958,
+    "upper": 0.8560395280184958,
+    "width": 1.4624396806797705e-22,
+    "root_brackets": 10,
+    "pre_envelope_intervals": 126,
+    "compute_seconds": 61.614490699983435
+  },
+  "wall_seconds": 63.24818180000875,
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd"
+}

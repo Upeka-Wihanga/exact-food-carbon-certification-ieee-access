@@ -1,0 +1,11 @@
+{
+  "pair": [
+    "57306700",
+    "57132000"
+  ],
+  "action": "factor:9500362000",
+  "arm": "reference",
+  "status": "timeout",
+  "wall_seconds": 120.02581049999571,
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd"
+}

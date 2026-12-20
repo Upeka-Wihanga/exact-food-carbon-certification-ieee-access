@@ -1,0 +1,9 @@
+{
+  "source_sha256": "728f19bcb7db8f0f256627f9eb69fda8c7a70e9fa74e58fd227f2f1dc5802d7a",
+  "fresh_review_sha256": "6a82bcfb1a85cc6f07e32cb1eae21ccf336a1372ef22b333325a0be91eff124b",
+  "original_nested_sha256": "4750572136daccc81b4346b10273fe0a17b7cdea4daf69670cc244f62b054c4f",
+  "fresh_nested_sha256": "621968cbdb0443278264091e2a25c10f07567dfb014a93ba4983c92b6d1f9894",
+  "excluded_historical_documents": 18,
+  "payload_hashes_verified": 258,
+  "check_scope": "Historical reviews and internal project handoff documents omitted. The nested experiment manifest and all its registered payloads were retained."
+}

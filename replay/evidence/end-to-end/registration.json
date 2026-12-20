@@ -1,0 +1,2440 @@
+{
+  "protocol_sha256": "0092d259bfed3b2ee632ecafafd887b1772dfb767914f177e60f4048ea865ae0",
+  "archive_sha256": "b57c8a287310b071fa0b5643757e28d30833d851487679cdae1c2110e78a6e7a",
+  "source_sha256": {
+    "Recipes_WWEIA_FCID_0510.csv": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+    "fcid-pair-index.csv": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+    "factors.csv": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b"
+  },
+  "excluded_previous_panel": [
+    [
+      "53391000",
+      "53228000"
+    ],
+    [
+      "54210010",
+      "54403070"
+    ],
+    [
+      "57303100",
+      "57316200"
+    ],
+    [
+      "63141130",
+      "63135110"
+    ],
+    [
+      "91621000",
+      "91707000"
+    ],
+    [
+      "92306000",
+      "92306040"
+    ]
+  ],
+  "census": {
+    "21000120-21401110": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3100044000": 18,
+        "factor:3100047000": 18
+      }
+    },
+    "21304110-21407120": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3100044000": 18,
+        "factor:3100047000": 18
+      }
+    },
+    "21401120-21000100": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3100044000": 18,
+        "factor:3100047000": 18
+      }
+    },
+    "21417100-21407000": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3100044000": 18,
+        "factor:3100047000": 18
+      }
+    },
+    "22000100-22400110": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22000110-22301120": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22101510-22107000": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22210300-22101110": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22210350-22411020": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22400120-22201110": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22411000-22000120": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22701000-22101520": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "22701010-22401010": {
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      }
+    },
+    "56113010-56203010": {
+      "actions": 4,
+      "event_rows": 98,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:2": 24,
+        "share:B:2": 24,
+        "factor:1500233000": 25,
+        "factor:1500401000": 25
+      }
+    },
+    "56133000-56204990": {
+      "actions": 4,
+      "event_rows": 98,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:2": 24,
+        "share:B:2": 24,
+        "factor:1500323000": 32,
+        "factor:1500401000": 18
+      }
+    },
+    "56202970-56205000": {
+      "actions": 4,
+      "event_rows": 98,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:2": 24,
+        "share:B:2": 24,
+        "factor:1500233000": 18,
+        "factor:1500323000": 32
+      }
+    },
+    "56207110-56201510": {
+      "actions": 4,
+      "event_rows": 91,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:2": 23,
+        "share:B:2": 23,
+        "factor:1500121000": 18,
+        "factor:1500401000": 27
+      }
+    },
+    "92100000-92101630": {
+      "actions": 4,
+      "event_rows": 140,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:3": 32,
+        "share:B:2": 32,
+        "factor:9500115000": 38,
+        "factor:9500116000": 38
+      }
+    },
+    "93301060-93301190": {
+      "actions": 4,
+      "event_rows": 93,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:2": 24,
+        "share:B:1": 23,
+        "factor:1002207000": 17,
+        "factor:9500362000": 29
+      }
+    },
+    "14120020-14105200": {
+      "actions": 5,
+      "event_rows": 68,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:2": 16,
+        "share:B:1": 16,
+        "factor:3600222000": 12,
+        "factor:3600223000": 12,
+        "factor:3600224000": 12
+      }
+    },
+    "14204010-14109020": {
+      "actions": 5,
+      "event_rows": 77,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:2": 17,
+        "share:B:2": 21,
+        "factor:3600222000": 13,
+        "factor:3600223000": 13,
+        "factor:3600224000": 13
+      }
+    },
+    "21501350-21401000": {
+      "actions": 5,
+      "event_rows": 118,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:3100044000": 28,
+        "factor:3100046000": 14,
+        "factor:3100047000": 28
+      }
+    },
+    "21501360-21417110": {
+      "actions": 5,
+      "event_rows": 118,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:3100044000": 28,
+        "factor:3100046000": 14,
+        "factor:3100047000": 28
+      }
+    },
+    "21602010-21501300": {
+      "actions": 5,
+      "event_rows": 118,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:3100044000": 28,
+        "factor:3100046000": 14,
+        "factor:3100047000": 28
+      }
+    },
+    "24120110-24143210": {
+      "actions": 5,
+      "event_rows": 150,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:4000093000": 44,
+        "factor:4000096000": 14,
+        "factor:4000097000": 44
+      }
+    },
+    "24142200-24143220": {
+      "actions": 5,
+      "event_rows": 118,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:4000093000": 28,
+        "factor:4000096000": 28,
+        "factor:4000097000": 14
+      }
+    },
+    "24150220-24132210": {
+      "actions": 5,
+      "event_rows": 118,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:4000093000": 28,
+        "factor:4000096000": 28,
+        "factor:4000097000": 14
+      }
+    },
+    "24162100-24100020": {
+      "actions": 5,
+      "event_rows": 118,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:4000093000": 28,
+        "factor:4000096000": 14,
+        "factor:4000097000": 28
+      }
+    },
+    "56102020-56203020": {
+      "actions": 5,
+      "event_rows": 104,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:3": 24,
+        "share:B:2": 24,
+        "factor:1500233000": 21,
+        "factor:1500401000": 14,
+        "factor:600350000": 21
+      }
+    },
+    "56112000-56103010": {
+      "actions": 5,
+      "event_rows": 121,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:3": 27,
+        "share:B:2": 26,
+        "factor:1500402000": 20,
+        "factor:401355000": 21,
+        "factor:7000145000": 27
+      }
+    },
+    "56203080-56205070": {
+      "actions": 5,
+      "event_rows": 183,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:2": 30,
+        "share:B:3": 33,
+        "factor:1500233000": 28,
+        "factor:1500323000": 38,
+        "factor:9500186000": 54
+      }
+    },
+    "56205010-56114000": {
+      "actions": 5,
+      "event_rows": 208,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:2": 36,
+        "share:B:2": 36,
+        "factor:1500323000": 80,
+        "factor:1500402000": 28,
+        "factor:401355000": 28
+      }
+    },
+    "56205050-56205150": {
+      "actions": 5,
+      "event_rows": 113,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:2": 26,
+        "share:B:2": 26,
+        "factor:1500323000": 27,
+        "factor:301165000": 17,
+        "factor:301238000": 17
+      }
+    },
+    "56207150-56203200": {
+      "actions": 5,
+      "event_rows": 104,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:2": 24,
+        "share:B:2": 24,
+        "factor:1304178000": 14,
+        "factor:1500233000": 21,
+        "factor:1500401000": 21
+      }
+    },
+    "58160322-58160302": {
+      "actions": 5,
+      "event_rows": 120,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:3": 24,
+        "share:B:2": 24,
+        "factor:1500323000": 14,
+        "factor:602255000": 29,
+        "factor:801375000": 29
+      }
+    },
+    "11321200-11112120": {
+      "actions": 6,
+      "event_rows": 171,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:2": 32,
+        "share:B:2": 32,
+        "factor:3600222000": 21,
+        "factor:3600223000": 21,
+        "factor:3600224000": 21,
+        "factor:9500110000": 44
+      }
+    },
+    "11541500-11121300": {
+      "actions": 6,
+      "event_rows": 173,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:3": 33,
+        "share:B:2": 32,
+        "factor:3600222000": 21,
+        "factor:3600223000": 21,
+        "factor:3600224000": 21,
+        "factor:9500110000": 45
+      }
+    },
+    "24107060-24122120": {
+      "actions": 6,
+      "event_rows": 172,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 32,
+        "share:B:1": 32,
+        "factor:2001319000": 25,
+        "factor:4000093000": 24,
+        "factor:4000096000": 39,
+        "factor:600350000": 20
+      }
+    },
+    "24140220-24201410": {
+      "actions": 6,
+      "event_rows": 178,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 32,
+        "share:B:1": 32,
+        "factor:4000093000": 35,
+        "factor:4000096000": 22,
+        "factor:5000382000": 35,
+        "factor:5000385000": 22
+      }
+    },
+    "24163120-24401010": {
+      "actions": 6,
+      "event_rows": 164,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 28,
+        "share:B:1": 28,
+        "factor:4000093000": 38,
+        "factor:4000095000": 16,
+        "factor:4000096000": 38,
+        "factor:4000097000": 16
+      }
+    },
+    "24400020-24201020": {
+      "actions": 6,
+      "event_rows": 178,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 32,
+        "share:B:1": 32,
+        "factor:4000093000": 35,
+        "factor:4000096000": 22,
+        "factor:5000382000": 35,
+        "factor:5000385000": 22
+      }
+    },
+    "54337000-54408010": {
+      "actions": 6,
+      "event_rows": 162,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:2": 28,
+        "share:B:3": 28,
+        "factor:1500401000": 37,
+        "factor:1500402000": 23,
+        "factor:2003128000": 16,
+        "factor:600350000": 30
+      }
+    },
+    "56113990-56102010": {
+      "actions": 6,
+      "event_rows": 159,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:3": 25,
+        "share:B:2": 30,
+        "factor:1500401000": 31,
+        "factor:1500402000": 21,
+        "factor:401355000": 21,
+        "factor:7000145000": 31
+      }
+    },
+    "63101210-63143110": {
+      "actions": 6,
+      "event_rows": 847,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:2": 96,
+        "share:B:1": 96,
+        "factor:101052000": 86,
+        "factor:1100008000": 224,
+        "factor:1203285000": 259,
+        "factor:9500362000": 86
+      }
+    },
+    "63103140-63135630": {
+      "actions": 6,
+      "event_rows": 415,
+      "commodities": 7,
+      "event_rows_by_action": {
+        "share:A:2": 50,
+        "share:B:2": 50,
+        "factor:101052000": 39,
+        "factor:1202012000": 175,
+        "factor:1202260000": 62,
+        "factor:9500362000": 39
+      }
+    },
+    "63115120-63223130": {
+      "actions": 6,
+      "event_rows": 332,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 48,
+        "share:B:1": 48,
+        "factor:101052000": 38,
+        "factor:1201090000": 80,
+        "factor:1307359000": 80,
+        "factor:9500362000": 38
+      }
+    },
+    "63143140-63135660": {
+      "actions": 6,
+      "event_rows": 1541,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 122,
+        "share:B:2": 122,
+        "factor:101052000": 111,
+        "factor:1202260000": 206,
+        "factor:1203285000": 774,
+        "factor:9500362000": 206
+      }
+    },
+    "75101000-75315110": {
+      "actions": 6,
+      "event_rows": 156,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:2": 28,
+        "share:B:1": 28,
+        "factor:301237000": 16,
+        "factor:600347000": 28,
+        "factor:602255000": 28,
+        "factor:603039000": 28
+      }
+    },
+    "92416010-92301000": {
+      "actions": 6,
+      "event_rows": 126,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:2": 28,
+        "share:B:3": 31,
+        "factor:101052000": 16,
+        "factor:9500362000": 19,
+        "factor:9500372000": 16,
+        "factor:9500373000": 16
+      }
+    },
+    "22301000-22101130": {
+      "actions": 7,
+      "event_rows": 160,
+      "commodities": 7,
+      "event_rows_by_action": {
+        "share:A:1": 32,
+        "share:B:1": 32,
+        "factor:1500402000": 18,
+        "factor:2003128000": 18,
+        "factor:3400290000": 21,
+        "factor:3400293000": 21,
+        "factor:600350000": 18
+      }
+    },
+    "24133220-24201030": {
+      "actions": 7,
+      "event_rows": 328,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 44,
+        "share:B:1": 44,
+        "factor:4000093000": 72,
+        "factor:4000096000": 32,
+        "factor:5000382000": 72,
+        "factor:5000385000": 32,
+        "factor:5000386000": 32
+      }
+    },
+    "24201520-24163110": {
+      "actions": 7,
+      "event_rows": 314,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 44,
+        "share:B:1": 44,
+        "factor:4000093000": 65,
+        "factor:4000096000": 32,
+        "factor:4000097000": 32,
+        "factor:5000382000": 65,
+        "factor:5000385000": 32
+      }
+    },
+    "27420010-27150210": {
+      "actions": 7,
+      "event_rows": 345,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:2": 42,
+        "share:B:3": 46,
+        "factor:1500402000": 29,
+        "factor:3400290000": 40,
+        "factor:3400293000": 40,
+        "factor:500069000": 29,
+        "factor:8000160000": 119
+      }
+    },
+    "54204010-54338000": {
+      "actions": 7,
+      "event_rows": 278,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:2": 32,
+        "share:B:1": 32,
+        "factor:101052000": 18,
+        "factor:1500401000": 80,
+        "factor:1500402000": 18,
+        "factor:600350000": 49,
+        "factor:9500362000": 49
+      }
+    },
+    "54207010-54325000": {
+      "actions": 7,
+      "event_rows": 323,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:2": 46,
+        "share:B:2": 42,
+        "factor:101052000": 29,
+        "factor:1500026000": 29,
+        "factor:1500402000": 40,
+        "factor:600350000": 108,
+        "factor:9500362000": 29
+      }
+    },
+    "54408020-54337100": {
+      "actions": 7,
+      "event_rows": 244,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:3": 32,
+        "share:B:2": 32,
+        "factor:1500401000": 63,
+        "factor:1500402000": 33,
+        "factor:1500404000": 18,
+        "factor:2001319000": 18,
+        "factor:600350000": 48
+      }
+    },
+    "57101000-57231000": {
+      "actions": 7,
+      "event_rows": 248,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:2": 32,
+        "share:B:3": 32,
+        "factor:101052000": 18,
+        "factor:1500026000": 18,
+        "factor:1500401000": 65,
+        "factor:1500404000": 65,
+        "factor:9500362000": 18
+      }
+    },
+    "63115110-63101320": {
+      "actions": 7,
+      "event_rows": 746,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:1": 76,
+        "share:B:2": 100,
+        "factor:101052000": 64,
+        "factor:103166000": 64,
+        "factor:1100007000": 189,
+        "factor:1201090000": 189,
+        "factor:9500362000": 64
+      }
+    },
+    "63123110-63101330": {
+      "actions": 7,
+      "event_rows": 917,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:2": 90,
+        "share:B:2": 90,
+        "factor:101052000": 77,
+        "factor:103166000": 77,
+        "factor:1100007000": 77,
+        "factor:1304175000": 429,
+        "factor:9500362000": 77
+      }
+    },
+    "63223600-63143170": {
+      "actions": 7,
+      "event_rows": 328,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:2": 44,
+        "share:B:2": 44,
+        "factor:101052000": 32,
+        "factor:1203285000": 72,
+        "factor:1304176000": 32,
+        "factor:1307359000": 72,
+        "factor:9500362000": 32
+      }
+    },
+    "75216050-75302040": {
+      "actions": 7,
+      "event_rows": 359,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 42,
+        "share:B:2": 42,
+        "factor:101052000": 29,
+        "factor:1400003000": 51,
+        "factor:1500127000": 51,
+        "factor:601043000": 115,
+        "factor:9500362000": 29
+      }
+    },
+    "75216250-75207011": {
+      "actions": 7,
+      "event_rows": 369,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 42,
+        "share:B:2": 47,
+        "factor:101052000": 29,
+        "factor:1500127000": 40,
+        "factor:600347000": 104,
+        "factor:603039000": 67,
+        "factor:9500362000": 40
+      }
+    },
+    "75303010-75503010": {
+      "actions": 7,
+      "event_rows": 432,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:2": 52,
+        "share:B:2": 52,
+        "factor:1500127000": 104,
+        "factor:401144000": 40,
+        "factor:802270000": 40,
+        "factor:902135000": 104,
+        "factor:9500390000": 40
+      }
+    },
+    "92302400-92410810": {
+      "actions": 7,
+      "event_rows": 315,
+      "commodities": 7,
+      "event_rows_by_action": {
+        "share:A:4": 42,
+        "share:B:2": 53,
+        "factor:101052000": 29,
+        "factor:600350000": 29,
+        "factor:9500110000": 36,
+        "factor:9500362000": 97,
+        "factor:9500372000": 29
+      }
+    },
+    "11211400-11460200": {
+      "actions": 8,
+      "event_rows": 226,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:2": 36,
+        "share:B:5": 53,
+        "factor:101052000": 20,
+        "factor:3600222000": 20,
+        "factor:3600223000": 20,
+        "factor:3600224000": 20,
+        "factor:9500110000": 37,
+        "factor:9500362000": 20
+      }
+    },
+    "12210505-12220100": {
+      "actions": 8,
+      "event_rows": 830,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:3": 74,
+        "share:B:5": 74,
+        "factor:101052000": 101,
+        "factor:1400114000": 339,
+        "factor:2003128000": 20,
+        "factor:3600223000": 20,
+        "factor:600350000": 101,
+        "factor:9500362000": 101
+      }
+    },
+    "12220000-12310370": {
+      "actions": 8,
+      "event_rows": 413,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:4": 50,
+        "share:B:2": 50,
+        "factor:101052000": 35,
+        "factor:1400114000": 138,
+        "factor:3600222000": 35,
+        "factor:3600223000": 35,
+        "factor:3600224000": 35,
+        "factor:9500362000": 35
+      }
+    },
+    "13110110-13220245": {
+      "actions": 8,
+      "event_rows": 782,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:5": 72,
+        "share:B:4": 75,
+        "factor:101052000": 60,
+        "factor:3600222000": 60,
+        "factor:3600223000": 60,
+        "factor:3600224000": 60,
+        "factor:9500110000": 335,
+        "factor:9500362000": 60
+      }
+    },
+    "13210280-13110210": {
+      "actions": 8,
+      "event_rows": 863,
+      "commodities": 13,
+      "event_rows_by_action": {
+        "share:A:2": 90,
+        "share:B:5": 70,
+        "factor:101052000": 65,
+        "factor:3600222000": 65,
+        "factor:3600223000": 65,
+        "factor:3600224000": 65,
+        "factor:9500110000": 378,
+        "factor:9500362000": 65
+      }
+    },
+    "24201220-24102000": {
+      "actions": 8,
+      "event_rows": 514,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 56,
+        "share:B:1": 56,
+        "factor:4000093000": 117,
+        "factor:4000095000": 42,
+        "factor:4000096000": 42,
+        "factor:4000097000": 42,
+        "factor:5000382000": 117,
+        "factor:5000385000": 42
+      }
+    },
+    "24201330-24132220": {
+      "actions": 8,
+      "event_rows": 514,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 56,
+        "share:B:1": 56,
+        "factor:4000093000": 117,
+        "factor:4000096000": 42,
+        "factor:5000382000": 117,
+        "factor:5000384000": 42,
+        "factor:5000385000": 42,
+        "factor:5000386000": 42
+      }
+    },
+    "24203000-24150200": {
+      "actions": 8,
+      "event_rows": 503,
+      "commodities": 6,
+      "event_rows_by_action": {
+        "share:A:1": 50,
+        "share:B:1": 50,
+        "factor:4000093000": 153,
+        "factor:4000096000": 50,
+        "factor:4000097000": 35,
+        "factor:5000382000": 80,
+        "factor:5000385000": 35,
+        "factor:5000386000": 50
+      }
+    },
+    "27320410-27420350": {
+      "actions": 8,
+      "event_rows": 1389,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:3": 126,
+        "share:B:1": 126,
+        "factor:103300000": 113,
+        "factor:301237000": 113,
+        "factor:3400290000": 266,
+        "factor:3400293000": 266,
+        "factor:500069000": 113,
+        "factor:602255000": 266
+      }
+    },
+    "53222100-53101100": {
+      "actions": 8,
+      "event_rows": 828,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:2": 80,
+        "share:B:1": 80,
+        "factor:101052000": 66,
+        "factor:1500402000": 66,
+        "factor:2003128000": 202,
+        "factor:600350000": 66,
+        "factor:7000146000": 202,
+        "factor:9500362000": 66
+      }
+    },
+    "75216253-75511100": {
+      "actions": 8,
+      "event_rows": 1234,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:1": 104,
+        "share:B:2": 104,
+        "factor:101052000": 90,
+        "factor:1500127000": 333,
+        "factor:401144000": 90,
+        "factor:902135000": 333,
+        "factor:9500362000": 90,
+        "factor:9500390000": 90
+      }
+    },
+    "75505000-75511040": {
+      "actions": 8,
+      "event_rows": 634,
+      "commodities": 7,
+      "event_rows_by_action": {
+        "share:A:1": 64,
+        "share:B:1": 64,
+        "factor:101052000": 50,
+        "factor:2100228000": 153,
+        "factor:301237000": 50,
+        "factor:802272000": 153,
+        "factor:9500362000": 50,
+        "factor:9500390000": 50
+      }
+    },
+    "75657000-75511010": {
+      "actions": 8,
+      "event_rows": 216,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:4": 41,
+        "share:B:1": 36,
+        "factor:3100046000": 20,
+        "factor:3400292000": 20,
+        "factor:4000095000": 32,
+        "factor:5000384000": 20,
+        "factor:802272000": 20,
+        "factor:9500390000": 27
+      }
+    },
+    "91101020-91709000": {
+      "actions": 8,
+      "event_rows": 413,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 50,
+        "share:B:3": 50,
+        "factor:101052000": 35,
+        "factor:3600222000": 35,
+        "factor:3600223000": 35,
+        "factor:3600224000": 35,
+        "factor:9500109000": 138,
+        "factor:9500362000": 35
+      }
+    },
+    "91703020-91760700": {
+      "actions": 8,
+      "event_rows": 185,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:4": 18,
+        "share:B:1": 32,
+        "factor:101052000": 24,
+        "factor:1400114000": 21,
+        "factor:3600222000": 21,
+        "factor:3600223000": 24,
+        "factor:3600224000": 21,
+        "factor:9500362000": 24
+      }
+    },
+    "92121020-92306030": {
+      "actions": 8,
+      "event_rows": 177,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:3": 28,
+        "share:B:2": 33,
+        "factor:1400114000": 19,
+        "factor:1901184000": 20,
+        "factor:3600223000": 19,
+        "factor:600350000": 19,
+        "factor:9500110000": 20,
+        "factor:9500116000": 19
+      }
+    },
+    "92162000-92550040": {
+      "actions": 8,
+      "event_rows": 246,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:3": 36,
+        "share:B:2": 36,
+        "factor:1400114000": 47,
+        "factor:3600222000": 20,
+        "factor:3600223000": 20,
+        "factor:3600224000": 20,
+        "factor:9500115000": 20,
+        "factor:9500116000": 47
+      }
+    },
+    "14107010-14201500": {
+      "actions": 9,
+      "event_rows": 213,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:2": 37,
+        "share:B:2": 29,
+        "factor:1901029000": 21,
+        "factor:1901184000": 21,
+        "factor:1901220000": 21,
+        "factor:1901334000": 21,
+        "factor:3600222000": 21,
+        "factor:3600223000": 21,
+        "factor:3600224000": 21
+      }
+    },
+    "27211000-27360000": {
+      "actions": 9,
+      "event_rows": 322,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:2": 44,
+        "share:B:2": 44,
+        "factor:101078000": 28,
+        "factor:103300000": 28,
+        "factor:301237000": 28,
+        "factor:3100044000": 47,
+        "factor:3100047000": 47,
+        "factor:602255000": 28,
+        "factor:801375000": 28
+      }
+    },
+    "51119040-51107010": {
+      "actions": 9,
+      "event_rows": 2074,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:2": 124,
+        "share:B:5": 156,
+        "factor:101052000": 142,
+        "factor:1500026000": 142,
+        "factor:1500402000": 142,
+        "factor:2003128000": 142,
+        "factor:600350000": 542,
+        "factor:7000145000": 542,
+        "factor:9500362000": 142
+      }
+    },
+    "51152000-51000110": {
+      "actions": 9,
+      "event_rows": 887,
+      "commodities": 16,
+      "event_rows_by_action": {
+        "share:A:3": 65,
+        "share:B:5": 73,
+        "factor:1500402000": 63,
+        "factor:2003128000": 63,
+        "factor:3600222000": 63,
+        "factor:3600223000": 63,
+        "factor:3600224000": 63,
+        "factor:600348000": 63,
+        "factor:600350000": 371
+      }
+    },
+    "53101200-53305080": {
+      "actions": 9,
+      "event_rows": 5442,
+      "commodities": 13,
+      "event_rows_by_action": {
+        "share:A:1": 315,
+        "share:B:1": 314,
+        "factor:101052000": 296,
+        "factor:1201090000": 296,
+        "factor:1500402000": 296,
+        "factor:2003128000": 570,
+        "factor:600350000": 570,
+        "factor:7000146000": 2489,
+        "factor:9500362000": 296
+      }
+    },
+    "57111000-57305170": {
+      "actions": 9,
+      "event_rows": 2949,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:5": 183,
+        "share:B:6": 182,
+        "factor:101052000": 308,
+        "factor:1400114000": 165,
+        "factor:1500121000": 165,
+        "factor:1500404000": 165,
+        "factor:600350000": 165,
+        "factor:9500110000": 1308,
+        "factor:9500362000": 308
+      }
+    },
+    "57137000-57341000": {
+      "actions": 9,
+      "event_rows": 591,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:1": 58,
+        "share:B:2": 58,
+        "factor:101052000": 41,
+        "factor:1500121000": 41,
+        "factor:1500233000": 60,
+        "factor:1500401000": 191,
+        "factor:1500402000": 41,
+        "factor:1500404000": 41,
+        "factor:9500362000": 60
+      }
+    },
+    "57144000-57410000": {
+      "actions": 9,
+      "event_rows": 1521,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:2": 110,
+        "share:B:3": 126,
+        "factor:101052000": 152,
+        "factor:1500026000": 87,
+        "factor:1500120000": 87,
+        "factor:1500233000": 87,
+        "factor:1500401000": 152,
+        "factor:600350000": 87,
+        "factor:9500362000": 633
+      }
+    },
+    "57305210-57327450": {
+      "actions": 9,
+      "event_rows": 1092,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:2": 40,
+        "share:B:2": 40,
+        "factor:101052000": 165,
+        "factor:1400114000": 22,
+        "factor:1500026000": 22,
+        "factor:1500120000": 165,
+        "factor:1500231000": 165,
+        "factor:1500401000": 22,
+        "factor:9500362000": 451
+      }
+    },
+    "57336000-57416010": {
+      "actions": 9,
+      "event_rows": 1359,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 112,
+        "share:B:6": 118,
+        "factor:101052000": 97,
+        "factor:1500026000": 97,
+        "factor:1500325000": 247,
+        "factor:1500401000": 247,
+        "factor:600350000": 97,
+        "factor:9500186000": 97,
+        "factor:9500362000": 247
+      }
+    },
+    "75501010-75511020": {
+      "actions": 9,
+      "event_rows": 3859,
+      "commodities": 13,
+      "event_rows_by_action": {
+        "share:A:1": 230,
+        "share:B:1": 230,
+        "factor:101052000": 213,
+        "factor:1500127000": 404,
+        "factor:2202085000": 213,
+        "factor:301237000": 213,
+        "factor:802270000": 1930,
+        "factor:9500362000": 213,
+        "factor:9500390000": 213
+      }
+    },
+    "91101000-91734400": {
+      "actions": 9,
+      "event_rows": 578,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:1": 60,
+        "share:B:4": 60,
+        "factor:101052000": 44,
+        "factor:3600222000": 44,
+        "factor:3600223000": 44,
+        "factor:3600224000": 44,
+        "factor:9500109000": 119,
+        "factor:9500264000": 119,
+        "factor:9500362000": 44
+      }
+    },
+    "91101010-91611100": {
+      "actions": 9,
+      "event_rows": 793,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:1": 66,
+        "share:B:1": 64,
+        "factor:101052000": 76,
+        "factor:103082000": 49,
+        "factor:103298000": 49,
+        "factor:1201090000": 76,
+        "factor:1500325000": 49,
+        "factor:1500402000": 49,
+        "factor:9500362000": 315
+      }
+    },
+    "91705020-91745020": {
+      "actions": 9,
+      "event_rows": 621,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 62,
+        "share:B:1": 62,
+        "factor:101052000": 45,
+        "factor:1500325000": 45,
+        "factor:3600222000": 45,
+        "factor:3600223000": 45,
+        "factor:3600224000": 45,
+        "factor:9500109000": 227,
+        "factor:9500362000": 45
+      }
+    },
+    "91705200-91705060": {
+      "actions": 9,
+      "event_rows": 2415,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 134,
+        "share:B:1": 134,
+        "factor:101052000": 212,
+        "factor:1400003000": 212,
+        "factor:3600222000": 117,
+        "factor:3600223000": 117,
+        "factor:3600224000": 117,
+        "factor:9500109000": 1160,
+        "factor:9500362000": 212
+      }
+    },
+    "11512510-11830100": {
+      "actions": 10,
+      "event_rows": 4069,
+      "commodities": 14,
+      "event_rows_by_action": {
+        "share:A:3": 248,
+        "share:B:3": 242,
+        "factor:101052000": 223,
+        "factor:1400114000": 223,
+        "factor:3600222000": 223,
+        "factor:3600223000": 223,
+        "factor:3600224000": 223,
+        "factor:9500109000": 223,
+        "factor:9500110000": 2018,
+        "factor:9500362000": 223
+      }
+    },
+    "11560000-11561010": {
+      "actions": 10,
+      "event_rows": 412,
+      "commodities": 13,
+      "event_rows_by_action": {
+        "share:A:4": 60,
+        "share:B:3": 60,
+        "factor:101052000": 24,
+        "factor:1400114000": 24,
+        "factor:3600222000": 24,
+        "factor:3600223000": 24,
+        "factor:3600224000": 24,
+        "factor:9500110000": 90,
+        "factor:9500115000": 58,
+        "factor:9500362000": 24
+      }
+    },
+    "13210410-13120810": {
+      "actions": 10,
+      "event_rows": 1112,
+      "commodities": 15,
+      "event_rows_by_action": {
+        "share:A:5": 87,
+        "share:B:7": 87,
+        "factor:101052000": 68,
+        "factor:1304178000": 68,
+        "factor:1500323000": 68,
+        "factor:3600222000": 68,
+        "factor:3600223000": 68,
+        "factor:3600224000": 68,
+        "factor:9500110000": 462,
+        "factor:9500362000": 68
+      }
+    },
+    "24198720-24201210": {
+      "actions": 10,
+      "event_rows": 1532,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:1": 112,
+        "share:B:1": 112,
+        "factor:4000093000": 372,
+        "factor:4000095000": 94,
+        "factor:4000096000": 94,
+        "factor:4000097000": 94,
+        "factor:5000382000": 372,
+        "factor:5000384000": 94,
+        "factor:5000385000": 94,
+        "factor:5000386000": 94
+      }
+    },
+    "27250520-27440130": {
+      "actions": 10,
+      "event_rows": 2126,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:1": 140,
+        "share:B:2": 136,
+        "factor:301237000": 122,
+        "factor:4000093000": 122,
+        "factor:4000096000": 122,
+        "factor:5000382000": 122,
+        "factor:5000385000": 122,
+        "factor:8000160000": 996,
+        "factor:801375000": 122,
+        "factor:802270000": 122
+      }
+    },
+    "41420200-41810250": {
+      "actions": 10,
+      "event_rows": 678,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 62,
+        "share:B:7": 63,
+        "factor:103082000": 45,
+        "factor:1500125000": 109,
+        "factor:1500402000": 45,
+        "factor:3600223000": 56,
+        "factor:600347000": 131,
+        "factor:600348000": 56,
+        "factor:600350000": 77,
+        "factor:7000146000": 34
+      }
+    },
+    "51185000-51109010": {
+      "actions": 10,
+      "event_rows": 434,
+      "commodities": 13,
+      "event_rows_by_action": {
+        "share:A:4": 61,
+        "share:B:5": 44,
+        "factor:1500026000": 24,
+        "factor:1500402000": 84,
+        "factor:2003128000": 24,
+        "factor:3600222000": 24,
+        "factor:3600223000": 24,
+        "factor:3600224000": 24,
+        "factor:600348000": 24,
+        "factor:600350000": 101
+      }
+    },
+    "53307050-53200100": {
+      "actions": 10,
+      "event_rows": 1298,
+      "commodities": 15,
+      "event_rows_by_action": {
+        "share:A:3": 81,
+        "share:B:5": 79,
+        "factor:101052000": 100,
+        "factor:1202260000": 100,
+        "factor:1500402000": 62,
+        "factor:2001319000": 62,
+        "factor:2003128000": 214,
+        "factor:600350000": 100,
+        "factor:7000145000": 400,
+        "factor:9500362000": 100
+      }
+    },
+    "54401080-54402080": {
+      "actions": 10,
+      "event_rows": 985,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:4": 83,
+        "share:B:2": 80,
+        "factor:1500121000": 61,
+        "factor:1500125000": 61,
+        "factor:2001319000": 61,
+        "factor:2002330000": 61,
+        "factor:2002365000": 61,
+        "factor:2003128000": 61,
+        "factor:600350000": 61,
+        "factor:9500265000": 395
+      }
+    },
+    "57319500-57301505": {
+      "actions": 10,
+      "event_rows": 1465,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:2": 102,
+        "share:B:2": 94,
+        "factor:101052000": 75,
+        "factor:1400003000": 75,
+        "factor:1500233000": 126,
+        "factor:1500323000": 540,
+        "factor:1500401000": 177,
+        "factor:2002365000": 75,
+        "factor:9500186000": 75,
+        "factor:9500362000": 126
+      }
+    },
+    "57323050-57127000": {
+      "actions": 10,
+      "event_rows": 3421,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:1": 186,
+        "share:B:7": 257,
+        "factor:101052000": 167,
+        "factor:1400114000": 167,
+        "factor:1500323000": 1452,
+        "factor:1500401000": 167,
+        "factor:600350000": 167,
+        "factor:9500110000": 381,
+        "factor:9500244000": 167,
+        "factor:9500362000": 310
+      }
+    },
+    "58105100-58164110": {
+      "actions": 10,
+      "event_rows": 592,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:4": 123,
+        "share:B:2": 44,
+        "factor:1304178000": 101,
+        "factor:1500120000": 24,
+        "factor:1500323000": 180,
+        "factor:2003128000": 24,
+        "factor:3600222000": 24,
+        "factor:3600223000": 24,
+        "factor:3600224000": 24,
+        "factor:600350000": 24
+      }
+    },
+    "63141110-63311130": {
+      "actions": 10,
+      "event_rows": 2050,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:2": 136,
+        "share:B:3": 132,
+        "factor:101052000": 118,
+        "factor:1100266000": 118,
+        "factor:1201090000": 118,
+        "factor:1202260000": 118,
+        "factor:1304175000": 165,
+        "factor:2403279000": 490,
+        "factor:2403281000": 490,
+        "factor:9500362000": 165
+      }
+    },
+    "63223030-63311150": {
+      "actions": 10,
+      "event_rows": 2353,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:2": 154,
+        "share:B:1": 138,
+        "factor:101052000": 135,
+        "factor:1100266000": 135,
+        "factor:1201090000": 135,
+        "factor:1202260000": 135,
+        "factor:1304175000": 135,
+        "factor:1307359000": 1116,
+        "factor:2403279000": 135,
+        "factor:9500362000": 135
+      }
+    },
+    "71405020-71101150": {
+      "actions": 10,
+      "event_rows": 745,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:3": 82,
+        "share:B:1": 66,
+        "factor:103299000": 268,
+        "factor:103300000": 47,
+        "factor:1500125000": 47,
+        "factor:2001319000": 47,
+        "factor:2002330000": 47,
+        "factor:2002365000": 47,
+        "factor:2003128000": 47,
+        "factor:600350000": 47
+      }
+    },
+    "71980200-71401020": {
+      "actions": 10,
+      "event_rows": 524,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:2": 55,
+        "share:B:3": 63,
+        "factor:103139000": 70,
+        "factor:103300000": 47,
+        "factor:1500125000": 24,
+        "factor:2001319000": 24,
+        "factor:2002330000": 24,
+        "factor:2002365000": 24,
+        "factor:2003128000": 123,
+        "factor:600350000": 70
+      }
+    },
+    "81103090-81103140": {
+      "actions": 10,
+      "event_rows": 2548,
+      "commodities": 15,
+      "event_rows_by_action": {
+        "share:A:4": 44,
+        "share:B:2": 44,
+        "factor:1500125000": 402,
+        "factor:2001319000": 402,
+        "factor:2002330000": 24,
+        "factor:2002365000": 24,
+        "factor:2003128000": 24,
+        "factor:3600223000": 24,
+        "factor:600350000": 402,
+        "factor:9500186000": 1158
+      }
+    },
+    "91301080-91501060": {
+      "actions": 10,
+      "event_rows": 472,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:2": 63,
+        "share:B:6": 82,
+        "factor:101052000": 24,
+        "factor:3100046000": 63,
+        "factor:3400292000": 24,
+        "factor:3600222000": 24,
+        "factor:3600223000": 24,
+        "factor:3600224000": 24,
+        "factor:9500110000": 120,
+        "factor:9500362000": 24
+      }
+    },
+    "91702010-91745040": {
+      "actions": 10,
+      "event_rows": 3879,
+      "commodities": 14,
+      "event_rows_by_action": {
+        "share:A:3": 233,
+        "share:B:4": 237,
+        "factor:101052000": 213,
+        "factor:1400114000": 213,
+        "factor:3600222000": 213,
+        "factor:3600223000": 213,
+        "factor:3600224000": 213,
+        "factor:600350000": 213,
+        "factor:9500244000": 1918,
+        "factor:9500362000": 213
+      }
+    },
+    "91723000-91511010": {
+      "actions": 10,
+      "event_rows": 670,
+      "commodities": 14,
+      "event_rows_by_action": {
+        "share:A:5": 64,
+        "share:B:2": 46,
+        "factor:101052000": 62,
+        "factor:103082000": 46,
+        "factor:103298000": 46,
+        "factor:1500325000": 46,
+        "factor:1500402000": 46,
+        "factor:3100046000": 134,
+        "factor:3400292000": 46,
+        "factor:9500362000": 134
+      }
+    },
+    "91734450-91601000": {
+      "actions": 10,
+      "event_rows": 801,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:4": 68,
+        "share:B:3": 68,
+        "factor:1002207000": 49,
+        "factor:101052000": 49,
+        "factor:3600222000": 49,
+        "factor:3600223000": 49,
+        "factor:3600224000": 49,
+        "factor:9500109000": 272,
+        "factor:9500264000": 74,
+        "factor:9500362000": 74
+      }
+    },
+    "92301180-92302800": {
+      "actions": 10,
+      "event_rows": 770,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:3": 102,
+        "share:B:4": 66,
+        "factor:101052000": 46,
+        "factor:103082000": 46,
+        "factor:103298000": 46,
+        "factor:1500325000": 46,
+        "factor:1500402000": 46,
+        "factor:9500362000": 254,
+        "factor:9500372000": 59,
+        "factor:9500373000": 59
+      }
+    },
+    "11830260-11641020": {
+      "actions": 11,
+      "event_rows": 3454,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:2": 195,
+        "share:B:2": 205,
+        "factor:101052000": 174,
+        "factor:1500026000": 174,
+        "factor:3600222000": 174,
+        "factor:3600223000": 174,
+        "factor:3600224000": 174,
+        "factor:600348000": 174,
+        "factor:600350000": 174,
+        "factor:9500110000": 1662,
+        "factor:9500362000": 174
+      }
+    },
+    "27450180-27150350": {
+      "actions": 11,
+      "event_rows": 2968,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:2": 172,
+        "share:B:1": 172,
+        "factor:401204000": 152,
+        "factor:401205000": 152,
+        "factor:500069000": 152,
+        "factor:600350000": 152,
+        "factor:8000160000": 780,
+        "factor:8000161000": 780,
+        "factor:801377000": 152,
+        "factor:802270000": 152,
+        "factor:902135000": 152
+      }
+    },
+    "51111040-51300180": {
+      "actions": 11,
+      "event_rows": 853,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:4": 67,
+        "share:B:4": 72,
+        "factor:1500125000": 75,
+        "factor:1500401000": 270,
+        "factor:1500402000": 75,
+        "factor:2003128000": 49,
+        "factor:3600222000": 49,
+        "factor:3600223000": 49,
+        "factor:3600224000": 49,
+        "factor:600348000": 49,
+        "factor:600350000": 49
+      }
+    },
+    "51154550-51158100": {
+      "actions": 11,
+      "event_rows": 715,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:2": 68,
+        "share:B:2": 48,
+        "factor:101052000": 45,
+        "factor:1500402000": 55,
+        "factor:2003128000": 45,
+        "factor:3600222000": 45,
+        "factor:3600223000": 45,
+        "factor:3600224000": 45,
+        "factor:600350000": 128,
+        "factor:7000145000": 128,
+        "factor:9500362000": 63
+      }
+    },
+    "53204800-53118300": {
+      "actions": 11,
+      "event_rows": 712,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:5": 48,
+        "share:B:5": 48,
+        "factor:1002200000": 26,
+        "factor:101052000": 26,
+        "factor:1500402000": 26,
+        "factor:2003128000": 26,
+        "factor:600350000": 26,
+        "factor:7000145000": 217,
+        "factor:7000146000": 217,
+        "factor:9500110000": 26,
+        "factor:9500362000": 26
+      }
+    },
+    "57306700-57132000": {
+      "actions": 11,
+      "event_rows": 3808,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:1": 212,
+        "share:B:2": 212,
+        "factor:101052000": 192,
+        "factor:103082000": 192,
+        "factor:103298000": 192,
+        "factor:1500026000": 192,
+        "factor:1500120000": 192,
+        "factor:1500233000": 1848,
+        "factor:1500325000": 192,
+        "factor:1500402000": 192,
+        "factor:9500362000": 192
+      }
+    },
+    "75233012-75440300": {
+      "actions": 11,
+      "event_rows": 2296,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 140,
+        "share:B:1": 140,
+        "factor:101078000": 120,
+        "factor:301237000": 120,
+        "factor:500061000": 120,
+        "factor:500083000": 120,
+        "factor:601043000": 120,
+        "factor:801377000": 120,
+        "factor:802270000": 120,
+        "factor:902356000": 1056,
+        "factor:902357000": 120
+      }
+    },
+    "75302045-75221022": {
+      "actions": 11,
+      "event_rows": 971,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:2": 76,
+        "share:B:4": 94,
+        "factor:1400003000": 55,
+        "factor:1500125000": 55,
+        "factor:2001319000": 55,
+        "factor:2002330000": 55,
+        "factor:2002365000": 55,
+        "factor:2003128000": 55,
+        "factor:301237000": 55,
+        "factor:600350000": 55,
+        "factor:601043000": 361
+      }
+    },
+    "92301130-92900110": {
+      "actions": 11,
+      "event_rows": 472,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:5": 48,
+        "share:B:3": 48,
+        "factor:101052000": 26,
+        "factor:103082000": 26,
+        "factor:103298000": 26,
+        "factor:1400114000": 26,
+        "factor:1500325000": 26,
+        "factor:1500402000": 26,
+        "factor:9500362000": 97,
+        "factor:9500372000": 97,
+        "factor:9500373000": 26
+      }
+    },
+    "13140900-13230120": {
+      "actions": 12,
+      "event_rows": 1642,
+      "commodities": 14,
+      "event_rows_by_action": {
+        "share:A:5": 106,
+        "share:B:2": 133,
+        "factor:101052000": 80,
+        "factor:103082000": 80,
+        "factor:103298000": 80,
+        "factor:1500325000": 80,
+        "factor:1500402000": 80,
+        "factor:3600222000": 80,
+        "factor:3600223000": 80,
+        "factor:3600224000": 80,
+        "factor:9500110000": 656,
+        "factor:9500362000": 107
+      }
+    },
+    "51303020-51161250": {
+      "actions": 12,
+      "event_rows": 916,
+      "commodities": 14,
+      "event_rows_by_action": {
+        "share:A:5": 52,
+        "share:B:2": 52,
+        "factor:101052000": 28,
+        "factor:1500122000": 28,
+        "factor:1500401000": 28,
+        "factor:1500402000": 28,
+        "factor:2003128000": 28,
+        "factor:600350000": 28,
+        "factor:7000145000": 294,
+        "factor:9500186000": 294,
+        "factor:9500362000": 28,
+        "factor:9500390000": 28
+      }
+    },
+    "51503000-51105010": {
+      "actions": 12,
+      "event_rows": 432,
+      "commodities": 15,
+      "event_rows_by_action": {
+        "share:A:4": 52,
+        "share:B:3": 76,
+        "factor:101052000": 28,
+        "factor:1500231000": 28,
+        "factor:1500402000": 28,
+        "factor:2003128000": 28,
+        "factor:3600222000": 28,
+        "factor:3600223000": 28,
+        "factor:3600224000": 28,
+        "factor:600350000": 52,
+        "factor:9500362000": 28,
+        "factor:9500390000": 28
+      }
+    },
+    "75302020-75315310": {
+      "actions": 12,
+      "event_rows": 1429,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 90,
+        "share:B:1": 88,
+        "factor:103300000": 106,
+        "factor:1500125000": 67,
+        "factor:2001319000": 67,
+        "factor:2002330000": 67,
+        "factor:2002365000": 67,
+        "factor:2003128000": 67,
+        "factor:301237000": 106,
+        "factor:600350000": 67,
+        "factor:601043000": 145,
+        "factor:602255000": 492
+      }
+    },
+    "75535000-75142500": {
+      "actions": 12,
+      "event_rows": 1046,
+      "commodities": 11,
+      "event_rows_by_action": {
+        "share:A:1": 52,
+        "share:B:3": 193,
+        "factor:101052000": 28,
+        "factor:301237000": 28,
+        "factor:3600222000": 28,
+        "factor:3600223000": 28,
+        "factor:3600224000": 28,
+        "factor:802270000": 28,
+        "factor:902135000": 218,
+        "factor:902356000": 359,
+        "factor:9500362000": 28,
+        "factor:9500390000": 28
+      }
+    },
+    "91501030-91760500": {
+      "actions": 12,
+      "event_rows": 14798,
+      "commodities": 15,
+      "event_rows_by_action": {
+        "share:A:5": 697,
+        "share:B:1": 743,
+        "factor:101052000": 646,
+        "factor:1400114000": 646,
+        "factor:3100046000": 646,
+        "factor:3400292000": 646,
+        "factor:3600222000": 646,
+        "factor:3600223000": 646,
+        "factor:3600224000": 646,
+        "factor:9500109000": 7544,
+        "factor:9500244000": 646,
+        "factor:9500362000": 646
+      }
+    },
+    "11830810-11512500": {
+      "actions": 13,
+      "event_rows": 5491,
+      "commodities": 16,
+      "event_rows_by_action": {
+        "share:A:3": 205,
+        "share:B:3": 312,
+        "factor:101052000": 344,
+        "factor:3100046000": 187,
+        "factor:3400292000": 187,
+        "factor:3600222000": 187,
+        "factor:3600223000": 187,
+        "factor:3600224000": 187,
+        "factor:600350000": 187,
+        "factor:7000146000": 344,
+        "factor:9500109000": 786,
+        "factor:9500110000": 2034,
+        "factor:9500362000": 344
+      }
+    },
+    "27446310-27420520": {
+      "actions": 13,
+      "event_rows": 906,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:2": 56,
+        "share:B:1": 56,
+        "factor:2202085000": 30,
+        "factor:301237000": 30,
+        "factor:3400290000": 262,
+        "factor:3400293000": 30,
+        "factor:4000093000": 262,
+        "factor:4000096000": 30,
+        "factor:401204000": 30,
+        "factor:5000382000": 30,
+        "factor:5000385000": 30,
+        "factor:801375000": 30,
+        "factor:802270000": 30
+      }
+    },
+    "57309100-57332050": {
+      "actions": 13,
+      "event_rows": 1086,
+      "commodities": 16,
+      "event_rows_by_action": {
+        "share:A:2": 56,
+        "share:B:8": 56,
+        "factor:101052000": 30,
+        "factor:1304178000": 30,
+        "factor:1400003000": 30,
+        "factor:1400114000": 352,
+        "factor:1500026000": 30,
+        "factor:1500233000": 352,
+        "factor:1500402000": 30,
+        "factor:1500404000": 30,
+        "factor:2001336000": 30,
+        "factor:9500186000": 30,
+        "factor:9500362000": 30
+      }
+    },
+    "75114000-75142600": {
+      "actions": 14,
+      "event_rows": 6269,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:1": 282,
+        "share:B:2": 283,
+        "factor:101052000": 257,
+        "factor:200101000": 257,
+        "factor:301237000": 257,
+        "factor:401150000": 257,
+        "factor:401204000": 332,
+        "factor:401205000": 1071,
+        "factor:401313000": 257,
+        "factor:401355000": 360,
+        "factor:902135000": 1071,
+        "factor:9500054000": 257,
+        "factor:9500362000": 257,
+        "factor:9500390000": 1071
+      }
+    },
+    "75340140-75143200": {
+      "actions": 14,
+      "event_rows": 718,
+      "commodities": 12,
+      "event_rows_by_action": {
+        "share:A:4": 60,
+        "share:B:7": 60,
+        "factor:101078000": 32,
+        "factor:101314000": 32,
+        "factor:2100228000": 139,
+        "factor:2202085000": 32,
+        "factor:301237000": 32,
+        "factor:3600222000": 32,
+        "factor:3600223000": 32,
+        "factor:3600224000": 32,
+        "factor:401204000": 32,
+        "factor:500061000": 32,
+        "factor:601043000": 139,
+        "factor:801375000": 32
+      }
+    },
+    "92305090-92101920": {
+      "actions": 14,
+      "event_rows": 502,
+      "commodities": 15,
+      "event_rows_by_action": {
+        "share:A:3": 59,
+        "share:B:3": 59,
+        "factor:101052000": 32,
+        "factor:103082000": 32,
+        "factor:103298000": 32,
+        "factor:1500325000": 32,
+        "factor:1500402000": 32,
+        "factor:3600222000": 32,
+        "factor:3600223000": 32,
+        "factor:3600224000": 32,
+        "factor:9500115000": 32,
+        "factor:9500116000": 32,
+        "factor:9500362000": 32,
+        "factor:9500373000": 32
+      }
+    }
+  },
+  "cases": {
+    "24150220-24132210": {
+      "feature": "actions",
+      "quartile": 1,
+      "actions": 5,
+      "event_rows": 118,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 24,
+        "share:B:1": 24,
+        "factor:4000093000": 28,
+        "factor:4000096000": 28,
+        "factor:4000097000": 14
+      },
+      "state_sha256": "912872ee1789cc40ca9e57e114bbf62d3ddc20458c19406a586ff03716a30f31",
+      "scores": {
+        "share:A:1": 0.0,
+        "share:B:1": 0.0,
+        "factor:4000093000": 0.041666666663044,
+        "factor:4000096000": 0.04166666666304399,
+        "factor:4000097000": 0.0
+      }
+    },
+    "24133220-24201030": {
+      "feature": "actions",
+      "quartile": 2,
+      "actions": 7,
+      "event_rows": 328,
+      "commodities": 5,
+      "event_rows_by_action": {
+        "share:A:1": 44,
+        "share:B:1": 44,
+        "factor:4000093000": 72,
+        "factor:4000096000": 32,
+        "factor:5000382000": 72,
+        "factor:5000385000": 32,
+        "factor:5000386000": 32
+      },
+      "state_sha256": "d1f557de6fe11bf7d9a78fbfdf6aadf1d01ad93a2a38b7a5fb76ca49193c4c22",
+      "scores": {
+        "share:A:1": 0.5047391827700516,
+        "share:B:1": 0.4993115454097019,
+        "factor:4000093000": 0.8497732036934281,
+        "factor:4000096000": 0.5452604699708952,
+        "factor:5000382000": 0.8497745456481083,
+        "factor:5000385000": 0.4993115454097019,
+        "factor:5000386000": 0.5246146254814259
+      }
+    },
+    "57336000-57416010": {
+      "feature": "actions",
+      "quartile": 3,
+      "actions": 9,
+      "event_rows": 1359,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 112,
+        "share:B:6": 118,
+        "factor:101052000": 97,
+        "factor:1500026000": 97,
+        "factor:1500325000": 247,
+        "factor:1500401000": 247,
+        "factor:600350000": 97,
+        "factor:9500186000": 97,
+        "factor:9500362000": 247
+      },
+      "state_sha256": "71b9bc189981dfeb859bf8cabc40bff64c4084dfad9a661f5d27e62b64ec4572",
+      "scores": {
+        "share:A:1": 0.8181966369963117,
+        "share:B:6": 0.8383892640665185,
+        "factor:101052000": 0.8245426695900125,
+        "factor:1500026000": 0.8143123948640922,
+        "factor:1500325000": 0.9641382929986204,
+        "factor:1500401000": 0.9172951326910892,
+        "factor:600350000": 0.8188337336521164,
+        "factor:9500186000": 0.8465881666590575,
+        "factor:9500362000": 0.964187155255033
+      }
+    },
+    "51503000-51105010": {
+      "feature": "actions",
+      "quartile": 4,
+      "actions": 12,
+      "event_rows": 432,
+      "commodities": 15,
+      "event_rows_by_action": {
+        "share:A:4": 52,
+        "share:B:3": 76,
+        "factor:101052000": 28,
+        "factor:1500231000": 28,
+        "factor:1500402000": 28,
+        "factor:2003128000": 28,
+        "factor:3600222000": 28,
+        "factor:3600223000": 28,
+        "factor:3600224000": 28,
+        "factor:600350000": 52,
+        "factor:9500362000": 28,
+        "factor:9500390000": 28
+      },
+      "state_sha256": "2416b158fbc62be3d7996692f8824c893b4fb1b7c1337ea1b3a5253ebece008f",
+      "scores": {
+        "share:A:4": 0.0,
+        "share:B:3": 0.1736259629042309,
+        "factor:101052000": 0.0,
+        "factor:1500231000": 0.0,
+        "factor:1500402000": 0.0,
+        "factor:2003128000": 0.0,
+        "factor:3600222000": 0.0,
+        "factor:3600223000": 0.0,
+        "factor:3600224000": 0.0,
+        "factor:600350000": 0.1736259629042309,
+        "factor:9500362000": 0.0,
+        "factor:9500390000": 0.0
+      }
+    },
+    "75101000-75315110": {
+      "feature": "commodities",
+      "quartile": 1,
+      "actions": 6,
+      "event_rows": 156,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:2": 28,
+        "share:B:1": 28,
+        "factor:301237000": 16,
+        "factor:600347000": 28,
+        "factor:602255000": 28,
+        "factor:603039000": 28
+      },
+      "state_sha256": "208559e4482f04a306a5fb365c04df79aa0924906f242c9047c289a739b876fc",
+      "scores": {
+        "share:A:2": 0.0,
+        "share:B:1": 0.0,
+        "factor:301237000": 0.0,
+        "factor:600347000": 0.3634957701983695,
+        "factor:602255000": 0.3640200250419568,
+        "factor:603039000": 0.35869027973353806
+      }
+    },
+    "63115110-63101320": {
+      "feature": "commodities",
+      "quartile": 2,
+      "actions": 7,
+      "event_rows": 746,
+      "commodities": 8,
+      "event_rows_by_action": {
+        "share:A:1": 76,
+        "share:B:2": 100,
+        "factor:101052000": 64,
+        "factor:103166000": 64,
+        "factor:1100007000": 189,
+        "factor:1201090000": 189,
+        "factor:9500362000": 64
+      },
+      "state_sha256": "732a70f1669b4d2fdb9592d81585987fb419149600e968e10bd628098ea00b6a",
+      "scores": {
+        "share:A:1": 0.5210761556965837,
+        "share:B:2": 0.5525844014798591,
+        "factor:101052000": 0.5585532095442293,
+        "factor:103166000": 0.5384518770770171,
+        "factor:1100007000": 0.8809121646759712,
+        "factor:1201090000": 0.8808589729271058,
+        "factor:9500362000": 0.6298182169939096
+      }
+    },
+    "57319500-57301505": {
+      "feature": "commodities",
+      "quartile": 3,
+      "actions": 10,
+      "event_rows": 1465,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:2": 102,
+        "share:B:2": 94,
+        "factor:101052000": 75,
+        "factor:1400003000": 75,
+        "factor:1500233000": 126,
+        "factor:1500323000": 540,
+        "factor:1500401000": 177,
+        "factor:2002365000": 75,
+        "factor:9500186000": 75,
+        "factor:9500362000": 126
+      },
+      "state_sha256": "755e033cb91fe1ff86dcc2495fd98e9c2e2d46a483cb5db30a09848d742750f7",
+      "scores": {
+        "share:A:2": 0.2917549860162931,
+        "share:B:2": 0.28303507868284294,
+        "factor:101052000": 0.26439305006006464,
+        "factor:1400003000": 0.26439305006006464,
+        "factor:1500233000": 0.48956532200141645,
+        "factor:1500323000": 0.5031987228802683,
+        "factor:1500401000": 0.48935820720016276,
+        "factor:2002365000": 0.26439305006006464,
+        "factor:9500186000": 0.26439305006006464,
+        "factor:9500362000": 0.4137965312952714
+      }
+    },
+    "13210280-13110210": {
+      "feature": "commodities",
+      "quartile": 4,
+      "actions": 8,
+      "event_rows": 863,
+      "commodities": 13,
+      "event_rows_by_action": {
+        "share:A:2": 90,
+        "share:B:5": 70,
+        "factor:101052000": 65,
+        "factor:3600222000": 65,
+        "factor:3600223000": 65,
+        "factor:3600224000": 65,
+        "factor:9500110000": 378,
+        "factor:9500362000": 65
+      },
+      "state_sha256": "fe560d5591e30b898757666c8db58d770ce1299fb006f9e72d2e46d7f0e2e16d",
+      "scores": {
+        "share:A:2": 0.7290514178941458,
+        "share:B:5": 0.771407848678603,
+        "factor:101052000": 0.6719125262454789,
+        "factor:3600222000": 0.6697589904837304,
+        "factor:3600223000": 0.6697589904837304,
+        "factor:3600224000": 0.6865754344235533,
+        "factor:9500110000": 0.7770083723772663,
+        "factor:9500362000": 0.7599605294424604
+      }
+    },
+    "22101510-22107000": {
+      "feature": "event_rows",
+      "quartile": 1,
+      "actions": 4,
+      "event_rows": 76,
+      "commodities": 4,
+      "event_rows_by_action": {
+        "share:A:1": 20,
+        "share:B:1": 20,
+        "factor:3400290000": 18,
+        "factor:3400293000": 18
+      },
+      "state_sha256": "e72f0cad58f2ee1605e886e89a42229dd0ed37591092c477ca93f68440ce7482",
+      "scores": {
+        "share:A:1": 0.0,
+        "share:B:1": 0.0,
+        "factor:3400290000": 0.9999999999895152,
+        "factor:3400293000": 0.9999999999895152
+      }
+    },
+    "11211400-11460200": {
+      "feature": "event_rows",
+      "quartile": 2,
+      "actions": 8,
+      "event_rows": 226,
+      "commodities": 9,
+      "event_rows_by_action": {
+        "share:A:2": 36,
+        "share:B:5": 53,
+        "factor:101052000": 20,
+        "factor:3600222000": 20,
+        "factor:3600223000": 20,
+        "factor:3600224000": 20,
+        "factor:9500110000": 37,
+        "factor:9500362000": 20
+      },
+      "state_sha256": "9cedeb32dd9d2db976c46a745eb37e7038bbb0216d528666dd14eda889e68dbc",
+      "scores": {
+        "share:A:2": 0.0,
+        "share:B:5": 0.08221105525999928,
+        "factor:101052000": 0.0,
+        "factor:3600222000": 0.0,
+        "factor:3600223000": 0.0,
+        "factor:3600224000": 0.0,
+        "factor:9500110000": 0.08221105525999928,
+        "factor:9500362000": 0.0
+      }
+    },
+    "41420200-41810250": {
+      "feature": "event_rows",
+      "quartile": 3,
+      "actions": 10,
+      "event_rows": 678,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 62,
+        "share:B:7": 63,
+        "factor:103082000": 45,
+        "factor:1500125000": 109,
+        "factor:1500402000": 45,
+        "factor:3600223000": 56,
+        "factor:600347000": 131,
+        "factor:600348000": 56,
+        "factor:600350000": 77,
+        "factor:7000146000": 34
+      },
+      "state_sha256": "ffd8a0f04db2a3d73ed462f095176f0648c616a285b1c7faedf5fc584255db68",
+      "scores": {
+        "share:A:1": 0.9083688342170357,
+        "share:B:7": 0.9641202574367413,
+        "factor:103082000": 0.8966822656047634,
+        "factor:1500125000": 0.9533868742073548,
+        "factor:1500402000": 0.8962971434230294,
+        "factor:3600223000": 0.9125780121473225,
+        "factor:600347000": 0.9655727393303404,
+        "factor:600348000": 0.8990928725837668,
+        "factor:600350000": 0.9307154359470091,
+        "factor:7000146000": 0.8917765752081892
+      }
+    },
+    "75302020-75315310": {
+      "feature": "event_rows",
+      "quartile": 4,
+      "actions": 12,
+      "event_rows": 1429,
+      "commodities": 10,
+      "event_rows_by_action": {
+        "share:A:1": 90,
+        "share:B:1": 88,
+        "factor:103300000": 106,
+        "factor:1500125000": 67,
+        "factor:2001319000": 67,
+        "factor:2002330000": 67,
+        "factor:2002365000": 67,
+        "factor:2003128000": 67,
+        "factor:301237000": 106,
+        "factor:600350000": 67,
+        "factor:601043000": 145,
+        "factor:602255000": 492
+      },
+      "state_sha256": "20ec9006ab103dc54f619be4b4c98b2b1866461b11537b9d22e261a5a2978562",
+      "scores": {
+        "share:A:1": 0.02661080119203174,
+        "share:B:1": 0.03510611242477574,
+        "factor:103300000": 0.04666324731634841,
+        "factor:1500125000": 0.017631165634042323,
+        "factor:2001319000": 0.017631165634042323,
+        "factor:2002330000": 0.017631165634042323,
+        "factor:2002365000": 0.017631165634042323,
+        "factor:2003128000": 0.017631165634042323,
+        "factor:301237000": 0.038756019850923126,
+        "factor:600350000": 0.022240860399267346,
+        "factor:601043000": 0.5032236643503247,
+        "factor:602255000": 0.5032622932249291
+      }
+    }
+  }
+}

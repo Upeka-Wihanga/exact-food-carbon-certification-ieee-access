@@ -1,0 +1,14 @@
+{
+  "pairs": [
+    7,
+    3,
+    2
+  ],
+  "actions": 39,
+  "event_sha256": "8d465b5af96a1f89a47a93dcb01462c1693e424b5f39662af02c04b9ce852563",
+  "input_hashes": {
+    "Recipes_WWEIA_FCID_0510.csv": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+    "fcid-pair-index.csv": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+    "factors.csv": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b"
+  }
+}

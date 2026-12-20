@@ -1,0 +1,18 @@
+{
+  "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Microsoft-16142590 (build 17.0.21.1+2-LTS)\nOpenJDK 64-Bit Server VM Microsoft-16142590 (build 17.0.21.1+2-LTS, mixed mode, sharing)",
+  "kotlin": "info: kotlinc-jvm 1.9.24 (JRE 17.0.21.1+2-LTS)",
+  "xadd_commit": "eb1dea5e501375145eb7b83a7aa7746f9788398a",
+  "kernel_commit": "d4af4a87e01d6d67b240b0fcac678499bedb6b10",
+  "fixture_score": 0.75,
+  "input_sha256": {
+    "XADD.java": "a5d4fe8b8e9807f96cc599153bb5d16bba84e1d0f077c586a094af45164f5f76",
+    "Variable.java": "7da8e0f32aa3095f84e14d0d75c23eb984818785f95ffbd8acfe1605b1bac092",
+    "Integrator.java": "0fa481b49890babc6eed185bdae9d141a4fa3e8d29a61181e945b4bd09062ee2",
+    "SingleVariableIntegrator.java": "510d5b1210113698dae4e8435a108300b8a6ab3e45d47a9f7f86ad4e69c8c785",
+    "SymbolicResolutionIntegrator.kt": "bb051dbf1a2577cb5c9ff9481ba856bb2b64a46f08426cfca8cef3c784d40202",
+    "FcidPilot.java": "cf4519edbf6fef95b303969c9d4c772334a2b16ede627069b9b19015d7dcad65",
+    "KbPackageMarker.java": "68dde87ab7a3e3f70000cf2bcb6f9df276e656ca2905e652c5c063dd2bfd1b46",
+    "KnownAnswer.java": "ef9f106467e4ef895ae36d3a37f25b57020a3f8255563f4eebae41bd886b4089",
+    "XADDiagram.java": "ecd9cb194120f3e83e1c710179a292b46bd0e51949c0ea6c8c6e42f647615d49"
+  }
+}

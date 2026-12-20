@@ -1,0 +1,4494 @@
+{
+  "seed": 20261215,
+  "example_sha256": "c19d4b9bb7a43ba54b0b70a4a07d73cc091a643d22ac36a2aa2d67ae90782239",
+  "cases": 75,
+  "certified": 33,
+  "withheld": 42,
+  "proof_leaves": 45,
+  "full_shared_corner_leaves_for_certified_cases": 60,
+  "rejection_checks": {
+    "missing_branch": "A leaf must contain two affine majorants",
+    "false_affine_line": "Claimed line misses a prefix objective",
+    "wrong_direction": "Claimed line misses a prefix objective",
+    "changed_input": "Claimed line misses a prefix objective",
+    "strict_margin": "Leaf bound does not certify a strict ranking",
+    "infeasible_share_band": "Infeasible share band",
+    "node_cap": "Proof withheld at cap of one node"
+  },
+  "rows": [
+    {
+      "name": "demo_initial",
+      "oracle_bounds": [
+        "-3/2",
+        "5/2"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "oats",
+            "apple"
+          ],
+          1,
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "rice"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "oats": [
+            "2",
+            "4"
+          ],
+          "apple": [
+            "1",
+            "7"
+          ],
+          "rice": [
+            "3",
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "name": "demo_oats_only",
+      "oracle_bounds": [
+        "-7/5",
+        "8/5"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "oats",
+            "apple"
+          ],
+          1,
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "rice"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "oats": [
+            "11/5",
+            "11/5"
+          ],
+          "apple": [
+            "1",
+            "7"
+          ],
+          "rice": [
+            "3",
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "name": "demo_both_factors",
+      "oracle_bounds": [
+        "-6/5",
+        "-4/5"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "oats",
+            "apple"
+          ],
+          1,
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "rice"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "oats": [
+            "11/5",
+            "11/5"
+          ],
+          "apple": [
+            "7/5",
+            "7/5"
+          ],
+          "rice": [
+            "3",
+            "3"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "7/5",
+              "4/5"
+            ],
+            [
+              "-3",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-4/5",
+      "proof_bytes": 63,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "shared_cancellation",
+      "oracle_bounds": [
+        "-1",
+        "-1"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "common",
+            "low"
+          ],
+          2,
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "B": [
+          [
+            "common",
+            "high"
+          ],
+          2,
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "common": [
+            "0",
+            "100"
+          ],
+          "low": [
+            "1",
+            "1"
+          ],
+          "high": [
+            "3",
+            "3"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "split": "common",
+          "low": {
+            "lines": [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "-3"
+              ]
+            ]
+          },
+          "high": {
+            "lines": [
+              [
+                "100",
+                "-99"
+              ],
+              [
+                "-100",
+                "97"
+              ]
+            ]
+          }
+        }
+      },
+      "proof_upper": "-1",
+      "proof_bytes": 131,
+      "nodes": 3,
+      "leaves": 2
+    },
+    {
+      "name": "reverse_ranking",
+      "oracle_bounds": [
+        "1",
+        "1"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "common",
+            "high"
+          ],
+          2,
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "B": [
+          [
+            "common",
+            "low"
+          ],
+          2,
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "common": [
+            "0",
+            "100"
+          ],
+          "low": [
+            "1",
+            "1"
+          ],
+          "high": [
+            "3",
+            "3"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "split": "common",
+          "low": {
+            "lines": [
+              [
+                "0",
+                "1"
+              ],
+              [
+                "0",
+                "-3"
+              ]
+            ]
+          },
+          "high": {
+            "lines": [
+              [
+                "100",
+                "-99"
+              ],
+              [
+                "-100",
+                "97"
+              ]
+            ]
+          }
+        }
+      },
+      "proof_upper": "-1",
+      "proof_bytes": 131,
+      "nodes": 3,
+      "leaves": 2
+    },
+    {
+      "name": "repeated_keys",
+      "oracle_bounds": [
+        "-2",
+        "-2"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "common",
+            "common",
+            "low"
+          ],
+          3,
+          [
+            "1/4",
+            "1/4"
+          ]
+        ],
+        "B": [
+          [
+            "common",
+            "common",
+            "high"
+          ],
+          3,
+          [
+            "1/4",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "common": [
+            "0",
+            "2"
+          ],
+          "low": [
+            "1",
+            "1"
+          ],
+          "high": [
+            "9",
+            "9"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "2",
+              "-1"
+            ],
+            [
+              "0",
+              "-9"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-1/2",
+      "proof_bytes": 60,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "two_shared_factors",
+      "oracle_bounds": [
+        "-1",
+        "-1"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "x",
+            "y",
+            "low"
+          ],
+          3,
+          [
+            "1/3",
+            "1/3"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "y",
+            "high"
+          ],
+          3,
+          [
+            "1/3",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "0",
+            "3"
+          ],
+          "y": [
+            "0",
+            "3"
+          ],
+          "low": [
+            "1",
+            "1"
+          ],
+          "high": [
+            "4",
+            "4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "split": "x",
+          "low": {
+            "split": "y",
+            "low": {
+              "lines": [
+                [
+                  "0",
+                  "1"
+                ],
+                [
+                  "0",
+                  "-4"
+                ]
+              ]
+            },
+            "high": {
+              "lines": [
+                [
+                  "3/2",
+                  "-1/2"
+                ],
+                [
+                  "0",
+                  "-7"
+                ]
+              ]
+            }
+          },
+          "high": {
+            "split": "y",
+            "low": {
+              "lines": [
+                [
+                  "3",
+                  "-5"
+                ],
+                [
+                  "-3/2",
+                  "-5/2"
+                ]
+              ]
+            },
+            "high": {
+              "lines": [
+                [
+                  "3",
+                  "-2"
+                ],
+                [
+                  "-3",
+                  "-1"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "proof_upper": "-1",
+      "proof_bytes": 252,
+      "nodes": 7,
+      "leaves": 4
+    },
+    {
+      "name": "equal_emissions",
+      "oracle_bounds": [
+        "0",
+        "0"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "0",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "overlap",
+      "oracle_bounds": [
+        "-2",
+        "1"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "1",
+            "4"
+          ],
+          "y": [
+            "3",
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "name": "band_boundary",
+      "oracle_bounds": [
+        "-51/20",
+        "-3/4"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x",
+            "y",
+            "z"
+          ],
+          2,
+          [
+            "3/20",
+            "1/4"
+          ]
+        ],
+        "B": [
+          [
+            "rice"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "2",
+            "2"
+          ],
+          "y": [
+            "5",
+            "5"
+          ],
+          "z": [
+            "8",
+            "8"
+          ],
+          "rice": [
+            "5",
+            "5"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "2",
+              "9"
+            ],
+            [
+              "-5",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-3/4",
+      "proof_bytes": 59,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "equal_to_positive_margin",
+      "oracle_bounds": [
+        "-1/1000",
+        "-1/1000"
+      ],
+      "direction": null,
+      "margin": "1/1000",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "1",
+            "1"
+          ],
+          "y": [
+            "1001/1000",
+            "1001/1000"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_01",
+      "oracle_bounds": [
+        "-107/48",
+        "47/96"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "z",
+            "y"
+          ],
+          3,
+          [
+            "1/12",
+            "1/6"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "w"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3/4",
+            "11/4"
+          ],
+          "x": [
+            "3",
+            "13/4"
+          ],
+          "y": [
+            "5/2",
+            "9/2"
+          ],
+          "z": [
+            "9/4",
+            "15/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_02",
+      "oracle_bounds": [
+        "-119/64",
+        "-3/16"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "x",
+            "z",
+            "y",
+            "y"
+          ],
+          1,
+          [
+            "5/8",
+            "13/16"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "z"
+          ],
+          2,
+          [
+            "1/4",
+            "3/8"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "7/4",
+            "3"
+          ],
+          "y": [
+            "7/2",
+            "15/4"
+          ],
+          "z": [
+            "3",
+            "9/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "split": "z",
+          "low": {
+            "lines": [
+              [
+                "7/2",
+                "-1/2"
+              ],
+              [
+                "-7/2",
+                "1/2"
+              ]
+            ]
+          },
+          "high": {
+            "lines": [
+              [
+                "9/2",
+                "-3/2"
+              ],
+              [
+                "-7/2",
+                "-1"
+              ]
+            ]
+          }
+        }
+      },
+      "proof_upper": "-1/8",
+      "proof_bytes": 136,
+      "nodes": 3,
+      "leaves": 2
+    },
+    {
+      "name": "random_03",
+      "oracle_bounds": [
+        "1/4",
+        "25/16"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "x",
+            "x"
+          ],
+          1,
+          [
+            "5/8",
+            "3/4"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "z",
+            "w",
+            "x"
+          ],
+          3,
+          [
+            "1/4",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1",
+            "5/4"
+          ],
+          "x": [
+            "7/4",
+            "11/4"
+          ],
+          "z": [
+            "7/4",
+            "7/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "split": "x",
+          "low": {
+            "lines": [
+              [
+                "3/2",
+                "0"
+              ],
+              [
+                "-7/4",
+                "0"
+              ]
+            ]
+          },
+          "high": {
+            "lines": [
+              [
+                "7/4",
+                "0"
+              ],
+              [
+                "-11/4",
+                "0"
+              ]
+            ]
+          }
+        }
+      },
+      "proof_upper": "-1/4",
+      "proof_bytes": 128,
+      "nodes": 3,
+      "leaves": 2
+    },
+    {
+      "name": "random_04",
+      "oracle_bounds": [
+        "-3",
+        "41/96"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "x",
+            "w",
+            "z",
+            "y"
+          ],
+          3,
+          [
+            "0",
+            "1/12"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "w"
+          ],
+          2,
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "11/4",
+            "15/4"
+          ],
+          "x": [
+            "1/2",
+            "5/2"
+          ],
+          "y": [
+            "7/4",
+            "13/4"
+          ],
+          "z": [
+            "5/4",
+            "13/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_05",
+      "oracle_bounds": [
+        "-13/8",
+        "0"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "x",
+            "x",
+            "x"
+          ],
+          4,
+          [
+            "1/16",
+            "1/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3",
+            "19/4"
+          ],
+          "x": [
+            "11/4",
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_06",
+      "oracle_bounds": [
+        "-75/32",
+        "-3/16"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "x",
+            "z"
+          ],
+          3,
+          [
+            "1/4",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "11/4",
+            "9/2"
+          ],
+          "y": [
+            "2",
+            "13/4"
+          ],
+          "z": [
+            "3/4",
+            "2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "split": "z",
+          "low": {
+            "lines": [
+              [
+                "3/4",
+                "0"
+              ],
+              [
+                "-2",
+                "1/2"
+              ]
+            ]
+          },
+          "high": {
+            "lines": [
+              [
+                "2",
+                "0"
+              ],
+              [
+                "-2",
+                "-3/4"
+              ]
+            ]
+          }
+        }
+      },
+      "proof_upper": "-3/16",
+      "proof_bytes": 126,
+      "nodes": 3,
+      "leaves": 2
+    },
+    {
+      "name": "random_07",
+      "oracle_bounds": [
+        "-23/16",
+        "165/128"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "w",
+            "w",
+            "x",
+            "w"
+          ],
+          1,
+          [
+            "7/16",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "x",
+            "z",
+            "w"
+          ],
+          4,
+          [
+            "1/8",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "7/4",
+            "2"
+          ],
+          "x": [
+            "13/4",
+            "17/4"
+          ],
+          "z": [
+            "3/4",
+            "11/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_08",
+      "oracle_bounds": [
+        "9/32",
+        "147/32"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "w",
+            "w",
+            "x"
+          ],
+          2,
+          [
+            "0",
+            "3/8"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "z",
+            "y"
+          ],
+          2,
+          [
+            "1/8",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3",
+            "19/4"
+          ],
+          "x": [
+            "3/4",
+            "3/2"
+          ],
+          "y": [
+            "0",
+            "2"
+          ],
+          "z": [
+            "5/4",
+            "7/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "lines": [
+            [
+              "2",
+              "-1/4"
+            ],
+            [
+              "-9/4",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-9/32",
+      "proof_bytes": 64,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_09",
+      "oracle_bounds": [
+        "-7/8",
+        "27/16"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "w"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "y",
+            "x"
+          ],
+          3,
+          [
+            "1/4",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1",
+            "11/4"
+          ],
+          "x": [
+            "5/4",
+            "3/2"
+          ],
+          "y": [
+            "2",
+            "9/4"
+          ],
+          "z": [
+            "1/2",
+            "7/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_10",
+      "oracle_bounds": [
+        "-19/16",
+        "23/32"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "y",
+            "w"
+          ],
+          2,
+          [
+            "1/8",
+            "1/4"
+          ]
+        ],
+        "B": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "5/2",
+            "3"
+          ],
+          "y": [
+            "13/4",
+            "13/4"
+          ],
+          "z": [
+            "5/2",
+            "17/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_11",
+      "oracle_bounds": [
+        "-9/4",
+        "-3/2"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "3/2",
+            "2"
+          ],
+          "z": [
+            "7/2",
+            "15/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "2",
+              "0"
+            ],
+            [
+              "-7/2",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-3/2",
+      "proof_bytes": 61,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_12",
+      "oracle_bounds": [
+        "-2",
+        "0"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "z",
+            "x"
+          ],
+          3,
+          [
+            "0",
+            "0"
+          ]
+        ],
+        "B": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3",
+            "13/4"
+          ],
+          "x": [
+            "7/2",
+            "21/4"
+          ],
+          "z": [
+            "13/4",
+            "5"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_13",
+      "oracle_bounds": [
+        "-101/32",
+        "-41/32"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "w"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "x"
+          ],
+          1,
+          [
+            "5/8",
+            "5/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3/4",
+            "3/2"
+          ],
+          "x": [
+            "13/4",
+            "5"
+          ],
+          "z": [
+            "5/2",
+            "13/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "3/2",
+              "0"
+            ],
+            [
+              "-13/4",
+              "3/4"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-41/32",
+      "proof_bytes": 66,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_14",
+      "oracle_bounds": [
+        "-3/2",
+        "-1/2"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "z",
+            "w",
+            "x"
+          ],
+          2,
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "B": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "9/4",
+            "13/4"
+          ],
+          "x": [
+            "13/4",
+            "13/4"
+          ],
+          "z": [
+            "5/4",
+            "9/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "13/4",
+              "-1"
+            ],
+            [
+              "-13/4",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-1/2",
+      "proof_bytes": 66,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_15",
+      "oracle_bounds": [
+        "-3/2",
+        "-3/2"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "5/4",
+            "5/4"
+          ],
+          "y": [
+            "11/4",
+            "11/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "5/4",
+              "0"
+            ],
+            [
+              "-11/4",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-3/2",
+      "proof_bytes": 64,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_16",
+      "oracle_bounds": [
+        "-11/4",
+        "-1/2"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "9/4",
+            "3"
+          ],
+          "y": [
+            "7/2",
+            "5"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "3",
+              "0"
+            ],
+            [
+              "-7/2",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-1/2",
+      "proof_bytes": 61,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_17",
+      "oracle_bounds": [
+        "-143/32",
+        "-11/16"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "y",
+            "x",
+            "x"
+          ],
+          2,
+          [
+            "3/8",
+            "3/8"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "w"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3",
+            "5"
+          ],
+          "x": [
+            "1",
+            "5/2"
+          ],
+          "y": [
+            "1/4",
+            "2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "5/2",
+              "-1/2"
+            ],
+            [
+              "-3",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-11/16",
+      "proof_bytes": 64,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_18",
+      "oracle_bounds": [
+        "-9/4",
+        "35/32"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y",
+            "x",
+            "w",
+            "w"
+          ],
+          3,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "z"
+          ],
+          2,
+          [
+            "1/8",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "5/2",
+            "17/4"
+          ],
+          "x": [
+            "3/2",
+            "7/4"
+          ],
+          "y": [
+            "0",
+            "1/2"
+          ],
+          "z": [
+            "7/4",
+            "11/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_19",
+      "oracle_bounds": [
+        "-5/8",
+        "5/32"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "x",
+            "x",
+            "x"
+          ],
+          4,
+          [
+            "1/8",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "11/4",
+            "4"
+          ],
+          "z": [
+            "3",
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_20",
+      "oracle_bounds": [
+        "-31/16",
+        "-1/2"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "x",
+            "z",
+            "z",
+            "w"
+          ],
+          1,
+          [
+            "13/16",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "w",
+            "z"
+          ],
+          1,
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "9/4",
+            "13/4"
+          ],
+          "x": [
+            "1",
+            "3/2"
+          ],
+          "y": [
+            "5/2",
+            "5/2"
+          ],
+          "z": [
+            "2",
+            "7/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "7/2",
+              "-2"
+            ],
+            [
+              "-17/8",
+              "-3/8"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-7/16",
+      "proof_bytes": 68,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_21",
+      "oracle_bounds": [
+        "-15/4",
+        "-1/8"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "z",
+            "x",
+            "y"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "z",
+            "z",
+            "y"
+          ],
+          3,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "3",
+            "7/2"
+          ],
+          "y": [
+            "7/2",
+            "19/4"
+          ],
+          "z": [
+            "1",
+            "5/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "split": "z",
+          "low": {
+            "lines": [
+              [
+                "1",
+                "25/4"
+              ],
+              [
+                "-9/4",
+                "5/4"
+              ]
+            ]
+          },
+          "high": {
+            "split": "y",
+            "low": {
+              "lines": [
+                [
+                  "5/2",
+                  "2"
+                ],
+                [
+                  "-3",
+                  "1/2"
+                ]
+              ]
+            },
+            "high": {
+              "lines": [
+                [
+                  "5/2",
+                  "13/4"
+                ],
+                [
+                  "-29/8",
+                  "9/8"
+                ]
+              ]
+            }
+          }
+        }
+      },
+      "proof_upper": "-1/8",
+      "proof_bytes": 200,
+      "nodes": 5,
+      "leaves": 3
+    },
+    {
+      "name": "random_22",
+      "oracle_bounds": [
+        "-1/2",
+        "3/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "z"
+          ],
+          1,
+          [
+            "3/4",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "w"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "13/4",
+            "19/4"
+          ],
+          "z": [
+            "11/4",
+            "19/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_23",
+      "oracle_bounds": [
+        "-9/32",
+        "27/32"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "x",
+            "w",
+            "w",
+            "w"
+          ],
+          1,
+          [
+            "5/8",
+            "5/8"
+          ]
+        ],
+        "B": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "5/4",
+            "13/4"
+          ],
+          "x": [
+            "1",
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_24",
+      "oracle_bounds": [
+        "-1",
+        "1/3"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "w",
+            "w"
+          ],
+          1,
+          [
+            "1/2",
+            "2/3"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "x",
+            "y",
+            "y"
+          ],
+          4,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "5/2",
+            "3"
+          ],
+          "x": [
+            "3",
+            "3"
+          ],
+          "y": [
+            "1",
+            "5/2"
+          ],
+          "z": [
+            "3/2",
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_25",
+      "oracle_bounds": [
+        "-3/4",
+        "7/4"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y",
+            "y"
+          ],
+          1,
+          [
+            "5/8",
+            "7/8"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "y"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3",
+            "4"
+          ],
+          "y": [
+            "13/4",
+            "19/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_26",
+      "oracle_bounds": [
+        "-5/12",
+        "4/3"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "z"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "x",
+            "y"
+          ],
+          3,
+          [
+            "1/6",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "3",
+            "7/2"
+          ],
+          "y": [
+            "3",
+            "17/4"
+          ],
+          "z": [
+            "13/4",
+            "5"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_27",
+      "oracle_bounds": [
+        "5/8",
+        "43/32"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "y"
+          ],
+          2,
+          [
+            "3/8",
+            "1/2"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "x",
+            "x",
+            "x"
+          ],
+          2,
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3",
+            "13/4"
+          ],
+          "x": [
+            "5/4",
+            "3/2"
+          ],
+          "y": [
+            "1",
+            "7/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "lines": [
+            [
+              "7/4",
+              "-1/4"
+            ],
+            [
+              "-3",
+              "2"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-5/16",
+      "proof_bytes": 64,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_28",
+      "oracle_bounds": [
+        "-3/2",
+        "5/6"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "z",
+            "y",
+            "w"
+          ],
+          1,
+          [
+            "5/6",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "y",
+            "z"
+          ],
+          2,
+          [
+            "3/8",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "9/4",
+            "15/4"
+          ],
+          "y": [
+            "5/4",
+            "11/4"
+          ],
+          "z": [
+            "5/4",
+            "2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_29",
+      "oracle_bounds": [
+        "-9/32",
+        "5/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "y",
+            "w",
+            "x"
+          ],
+          1,
+          [
+            "5/8",
+            "13/16"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "z"
+          ],
+          1,
+          [
+            "1/2",
+            "5/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "7/4",
+            "13/4"
+          ],
+          "x": [
+            "13/4",
+            "4"
+          ],
+          "y": [
+            "9/4",
+            "9/4"
+          ],
+          "z": [
+            "3/2",
+            "11/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_30",
+      "oracle_bounds": [
+        "-109/48",
+        "17/48"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y",
+            "w",
+            "y"
+          ],
+          1,
+          [
+            "1/3",
+            "5/6"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "z"
+          ],
+          2,
+          [
+            "1/4",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "5/4",
+            "5/2"
+          ],
+          "y": [
+            "1/2",
+            "9/4"
+          ],
+          "z": [
+            "7/2",
+            "17/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_31",
+      "oracle_bounds": [
+        "-7/4",
+        "-1/6"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y",
+            "x",
+            "z"
+          ],
+          1,
+          [
+            "1/3",
+            "2/3"
+          ]
+        ],
+        "B": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "1/4",
+            "9/4"
+          ],
+          "y": [
+            "1/4",
+            "3/4"
+          ],
+          "z": [
+            "7/4",
+            "2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "5/3",
+              "0"
+            ],
+            [
+              "-7/4",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-1/12",
+      "proof_bytes": 63,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_32",
+      "oracle_bounds": [
+        "-51/16",
+        "3/2"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "w",
+            "w",
+            "y",
+            "y"
+          ],
+          2,
+          [
+            "1/8",
+            "1/2"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "x",
+            "z"
+          ],
+          2,
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1/4",
+            "2"
+          ],
+          "x": [
+            "1/2",
+            "1"
+          ],
+          "y": [
+            "7/2",
+            "19/4"
+          ],
+          "z": [
+            "13/4",
+            "17/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_33",
+      "oracle_bounds": [
+        "1/4",
+        "9/4"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "x",
+            "w"
+          ],
+          3,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "y"
+          ],
+          2,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "7/2",
+            "17/4"
+          ],
+          "x": [
+            "2",
+            "5/2"
+          ],
+          "y": [
+            "9/4",
+            "7/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "split": "x",
+          "low": {
+            "lines": [
+              [
+                "2",
+                "3/2"
+              ],
+              [
+                "-11/4",
+                "-3/4"
+              ]
+            ]
+          },
+          "high": {
+            "lines": [
+              [
+                "5/2",
+                "1"
+              ],
+              [
+                "-3",
+                "-1/2"
+              ]
+            ]
+          }
+        }
+      },
+      "proof_upper": "-1/4",
+      "proof_bytes": 132,
+      "nodes": 3,
+      "leaves": 2
+    },
+    {
+      "name": "random_34",
+      "oracle_bounds": [
+        "-19/16",
+        "15/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "x",
+            "y",
+            "z",
+            "x"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "w",
+            "z",
+            "w"
+          ],
+          2,
+          [
+            "1/8",
+            "3/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3/4",
+            "2"
+          ],
+          "x": [
+            "11/4",
+            "7/2"
+          ],
+          "y": [
+            "5/4",
+            "5/4"
+          ],
+          "z": [
+            "5/2",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_35",
+      "oracle_bounds": [
+        "0",
+        "0"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "y": [
+            "5/2",
+            "9/2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_36",
+      "oracle_bounds": [
+        "-9/32",
+        "21/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "y",
+            "z"
+          ],
+          1,
+          [
+            "1/2",
+            "7/8"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "w"
+          ],
+          1,
+          [
+            "1/2",
+            "7/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1",
+            "2"
+          ],
+          "x": [
+            "7/2",
+            "15/4"
+          ],
+          "y": [
+            "7/2",
+            "5"
+          ],
+          "z": [
+            "3",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_37",
+      "oracle_bounds": [
+        "-7/6",
+        "0"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "w"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "z",
+            "z"
+          ],
+          1,
+          [
+            "1/3",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1",
+            "1"
+          ],
+          "z": [
+            "5/2",
+            "11/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_38",
+      "oracle_bounds": [
+        "-7/4",
+        "1/2"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "w"
+          ],
+          2,
+          [
+            "1/8",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1",
+            "11/4"
+          ],
+          "x": [
+            "5/2",
+            "11/4"
+          ],
+          "y": [
+            "1",
+            "9/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_39",
+      "oracle_bounds": [
+        "-27/16",
+        "5/4"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "y"
+          ],
+          1,
+          [
+            "5/8",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "z",
+            "x",
+            "w"
+          ],
+          2,
+          [
+            "1/8",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "13/4",
+            "5"
+          ],
+          "x": [
+            "3/4",
+            "5/2"
+          ],
+          "y": [
+            "0",
+            "1/4"
+          ],
+          "z": [
+            "7/2",
+            "9/2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_40",
+      "oracle_bounds": [
+        "-3/4",
+        "7/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "y",
+            "z"
+          ],
+          1,
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "11/4",
+            "15/4"
+          ],
+          "y": [
+            "3",
+            "17/4"
+          ],
+          "z": [
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_41",
+      "oracle_bounds": [
+        "-5/2",
+        "-5/8"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x",
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "w",
+            "y"
+          ],
+          3,
+          [
+            "0",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1",
+            "2"
+          ],
+          "x": [
+            "3/4",
+            "3/4"
+          ],
+          "y": [
+            "7/4",
+            "13/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "3/4",
+              "0"
+            ],
+            [
+              "-11/8",
+              "-3/8"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-5/8",
+      "proof_bytes": 67,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_42",
+      "oracle_bounds": [
+        "-2",
+        "-3/4"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "y"
+          ],
+          2,
+          [
+            "1/4",
+            "3/8"
+          ]
+        ],
+        "factor_boxes": {
+          "y": [
+            "7/2",
+            "9/2"
+          ],
+          "z": [
+            "5/2",
+            "11/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "11/4",
+              "0"
+            ],
+            [
+              "-7/2",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-3/4",
+      "proof_bytes": 64,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_43",
+      "oracle_bounds": [
+        "-5/4",
+        "15/16"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y",
+            "w",
+            "y",
+            "w"
+          ],
+          3,
+          [
+            "1/12",
+            "1/6"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "w"
+          ],
+          2,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3/2",
+            "11/4"
+          ],
+          "x": [
+            "3",
+            "3"
+          ],
+          "y": [
+            "2",
+            "15/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_44",
+      "oracle_bounds": [
+        "-3/4",
+        "3"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "y",
+            "x",
+            "z"
+          ],
+          3,
+          [
+            "0",
+            "1/6"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "y",
+            "x"
+          ],
+          1,
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "0",
+            "0"
+          ],
+          "y": [
+            "5/2",
+            "7/2"
+          ],
+          "z": [
+            "1",
+            "5/2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_45",
+      "oracle_bounds": [
+        "-7/6",
+        "23/32"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "x",
+            "w"
+          ],
+          2,
+          [
+            "0",
+            "3/8"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "z",
+            "z"
+          ],
+          2,
+          [
+            "1/4",
+            "3/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "11/4",
+            "13/4"
+          ],
+          "x": [
+            "1/2",
+            "5/4"
+          ],
+          "z": [
+            "7/4",
+            "9/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_46",
+      "oracle_bounds": [
+        "-33/32",
+        "-3/8"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "y"
+          ],
+          1,
+          [
+            "5/8",
+            "5/8"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "z",
+            "x"
+          ],
+          3,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "11/4",
+            "7/2"
+          ],
+          "y": [
+            "3/4",
+            "1"
+          ],
+          "z": [
+            "2",
+            "7/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "split": "z",
+          "low": {
+            "lines": [
+              [
+                "1",
+                "1"
+              ],
+              [
+                "-2",
+                "-3/4"
+              ]
+            ]
+          },
+          "high": {
+            "lines": [
+              [
+                "1",
+                "5/2"
+              ],
+              [
+                "-7/2",
+                "3/4"
+              ]
+            ]
+          }
+        }
+      },
+      "proof_upper": "-3/8",
+      "proof_bytes": 128,
+      "nodes": 3,
+      "leaves": 2
+    },
+    {
+      "name": "random_47",
+      "oracle_bounds": [
+        "19/32",
+        "65/64"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y",
+            "x",
+            "w",
+            "y"
+          ],
+          4,
+          [
+            "3/16",
+            "1/4"
+          ]
+        ],
+        "B": [
+          [
+            "w"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "2",
+            "9/4"
+          ],
+          "x": [
+            "11/4",
+            "13/4"
+          ],
+          "y": [
+            "13/4",
+            "13/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "lines": [
+            [
+              "9/4",
+              "0"
+            ],
+            [
+              "-8/3",
+              "-7/12"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-101/192",
+      "proof_bytes": 67,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_48",
+      "oracle_bounds": [
+        "-3/32",
+        "27/32"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "w"
+          ],
+          1,
+          [
+            "5/8",
+            "7/8"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "0",
+            "3/2"
+          ],
+          "y": [
+            "5/4",
+            "9/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_49",
+      "oracle_bounds": [
+        "-3/4",
+        "3/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "z",
+            "w"
+          ],
+          1,
+          [
+            "1/2",
+            "5/8"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "z"
+          ],
+          2,
+          [
+            "1/4",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1/2",
+            "3/4"
+          ],
+          "y": [
+            "0",
+            "5/4"
+          ],
+          "z": [
+            "0",
+            "0"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_50",
+      "oracle_bounds": [
+        "-1/3",
+        "1/3"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "y",
+            "y",
+            "x",
+            "z"
+          ],
+          3,
+          [
+            "1/4",
+            "1/3"
+          ]
+        ],
+        "B": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "1/4",
+            "7/4"
+          ],
+          "y": [
+            "5/4",
+            "3/2"
+          ],
+          "z": [
+            "5/4",
+            "5/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_51",
+      "oracle_bounds": [
+        "-11/8",
+        "19/12"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "x",
+            "z",
+            "z"
+          ],
+          2,
+          [
+            "1/4",
+            "1/2"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "w"
+          ],
+          2,
+          [
+            "1/8",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1/2",
+            "3/2"
+          ],
+          "x": [
+            "7/4",
+            "7/2"
+          ],
+          "z": [
+            "7/2",
+            "4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_52",
+      "oracle_bounds": [
+        "-21/16",
+        "-5/24"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "w"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "z",
+            "y",
+            "x"
+          ],
+          3,
+          [
+            "1/12",
+            "1/6"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3/4",
+            "5/4"
+          ],
+          "x": [
+            "5/4",
+            "5/4"
+          ],
+          "y": [
+            "3",
+            "3"
+          ],
+          "z": [
+            "2",
+            "5/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "5/4",
+              "0"
+            ],
+            [
+              "-5/4",
+              "-5/2"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-5/24",
+      "proof_bytes": 66,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_53",
+      "oracle_bounds": [
+        "-67/32",
+        "3/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "x",
+            "w",
+            "z",
+            "y"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "x",
+            "w"
+          ],
+          2,
+          [
+            "3/8",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "7/2",
+            "7/2"
+          ],
+          "x": [
+            "0",
+            "5/4"
+          ],
+          "y": [
+            "2",
+            "13/4"
+          ],
+          "z": [
+            "11/4",
+            "17/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_54",
+      "oracle_bounds": [
+        "-39/16",
+        "13/8"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "z"
+          ],
+          1,
+          [
+            "1/2",
+            "3/4"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "z",
+            "x"
+          ],
+          3,
+          [
+            "0",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "5/4",
+            "9/4"
+          ],
+          "x": [
+            "9/4",
+            "4"
+          ],
+          "z": [
+            "7/2",
+            "11/2"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_55",
+      "oracle_bounds": [
+        "-23/8",
+        "1/4"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 4,
+      "input": {
+        "A": [
+          [
+            "x",
+            "w",
+            "x"
+          ],
+          3,
+          [
+            "0",
+            "1/6"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "w",
+            "x",
+            "z"
+          ],
+          2,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "7/2",
+            "11/2"
+          ],
+          "x": [
+            "3/4",
+            "1"
+          ],
+          "z": [
+            "3",
+            "3"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_56",
+      "oracle_bounds": [
+        "-7/2",
+        "-49/32"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z",
+            "x"
+          ],
+          1,
+          [
+            "7/8",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "5/2",
+            "4"
+          ],
+          "z": [
+            "1/2",
+            "3/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "4",
+              "-13/4"
+            ],
+            [
+              "-5/2",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-43/32",
+      "proof_bytes": 65,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_57",
+      "oracle_bounds": [
+        "65/32",
+        "17/4"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "y",
+            "z"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "x",
+            "y"
+          ],
+          1,
+          [
+            "5/6",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "x": [
+            "1/2",
+            "1/2"
+          ],
+          "y": [
+            "11/4",
+            "19/4"
+          ],
+          "z": [
+            "5/2",
+            "7/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "lines": [
+            [
+              "21/8",
+              "-17/8"
+            ],
+            [
+              "-11/4",
+              "1/4"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-179/96",
+      "proof_bytes": 71,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_58",
+      "oracle_bounds": [
+        "9/32",
+        "25/8"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "w",
+            "w",
+            "z"
+          ],
+          2,
+          [
+            "0",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "z",
+            "x",
+            "z",
+            "x"
+          ],
+          4,
+          [
+            "1/16",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "13/4",
+            "19/4"
+          ],
+          "x": [
+            "5/2",
+            "5/2"
+          ],
+          "z": [
+            "3/2",
+            "3"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "lines": [
+            [
+              "3",
+              "-1"
+            ],
+            [
+              "-13/4",
+              "7/4"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-3/32",
+      "proof_bytes": 65,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_59",
+      "oracle_bounds": [
+        "9/32",
+        "7/4"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "z",
+            "x"
+          ],
+          3,
+          [
+            "0",
+            "1/4"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1/2",
+            "5/4"
+          ],
+          "x": [
+            "7/4",
+            "2"
+          ],
+          "z": [
+            "2",
+            "9/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "lines": [
+            [
+              "7/4",
+              "1/4"
+            ],
+            [
+              "-2",
+              "0"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-3/16",
+      "proof_bytes": 63,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_60",
+      "oracle_bounds": [
+        "-23/32",
+        "17/24"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "y",
+            "w",
+            "x"
+          ],
+          3,
+          [
+            "0",
+            "1/6"
+          ]
+        ],
+        "B": [
+          [
+            "y",
+            "z",
+            "z"
+          ],
+          2,
+          [
+            "3/8",
+            "1/2"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "2",
+            "9/4"
+          ],
+          "x": [
+            "11/4",
+            "19/4"
+          ],
+          "y": [
+            "11/4",
+            "3"
+          ],
+          "z": [
+            "7/4",
+            "9/4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "random_61",
+      "oracle_bounds": [
+        "-101/24",
+        "-13/6"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 2,
+      "input": {
+        "A": [
+          [
+            "w",
+            "z"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "x",
+            "z",
+            "x"
+          ],
+          1,
+          [
+            "2/3",
+            "2/3"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1/2",
+            "1"
+          ],
+          "x": [
+            "7/2",
+            "5"
+          ],
+          "z": [
+            "5/2",
+            "13/4"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "13/4",
+              "-9/4"
+            ],
+            [
+              "-5/2",
+              "-1"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-13/6",
+      "proof_bytes": 68,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_62",
+      "oracle_bounds": [
+        "11/16",
+        "21/4"
+      ],
+      "direction": "B<A",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "x",
+            "z"
+          ],
+          1,
+          [
+            "3/4",
+            "1"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "y",
+            "y"
+          ],
+          1,
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "1/4",
+            "7/4"
+          ],
+          "x": [
+            "7/2",
+            "11/2"
+          ],
+          "y": [
+            "11/4",
+            "11/4"
+          ],
+          "z": [
+            "5/4",
+            "3/2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "B<A",
+        "tree": {
+          "lines": [
+            [
+              "11/4",
+              "-1"
+            ],
+            [
+              "-5/4",
+              "-9/4"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-11/16",
+      "proof_bytes": 68,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_63",
+      "oracle_bounds": [
+        "-93/32",
+        "-65/96"
+      ],
+      "direction": "A<B",
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "z",
+            "x",
+            "z",
+            "x"
+          ],
+          4,
+          [
+            "1/16",
+            "1/8"
+          ]
+        ],
+        "B": [
+          [
+            "w",
+            "y",
+            "w"
+          ],
+          1,
+          [
+            "1/3",
+            "1/3"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "5/2",
+            "5/2"
+          ],
+          "x": [
+            "3/4",
+            "5/4"
+          ],
+          "y": [
+            "11/4",
+            "4"
+          ],
+          "z": [
+            "0",
+            "2"
+          ]
+        }
+      },
+      "proof": {
+        "direction": "A<B",
+        "tree": {
+          "lines": [
+            [
+              "2",
+              "-3/2"
+            ],
+            [
+              "-8/3",
+              "1/4"
+            ]
+          ]
+        }
+      },
+      "proof_upper": "-65/96",
+      "proof_bytes": 66,
+      "nodes": 1,
+      "leaves": 1
+    },
+    {
+      "name": "random_64",
+      "oracle_bounds": [
+        "-17/8",
+        "7/6"
+      ],
+      "direction": null,
+      "margin": "0",
+      "full_shared_corner_leaves": 1,
+      "input": {
+        "A": [
+          [
+            "y",
+            "w",
+            "z",
+            "y"
+          ],
+          1,
+          [
+            "1/4",
+            "5/8"
+          ]
+        ],
+        "B": [
+          [
+            "x"
+          ],
+          1,
+          [
+            "1",
+            "1"
+          ]
+        ],
+        "factor_boxes": {
+          "w": [
+            "3/4",
+            "3/2"
+          ],
+          "x": [
+            "3/2",
+            "3"
+          ],
+          "y": [
+            "1",
+            "5/4"
+          ],
+          "z": [
+            "7/2",
+            "21/4"
+          ]
+        }
+      }
+    }
+  ]
+}

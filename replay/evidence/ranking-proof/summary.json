@@ -1,0 +1,75 @@
+{
+  "cases": 240,
+  "status_counts": {
+    "not_applicable": 119,
+    "verified": 121
+  },
+  "certified": 121,
+  "verified": 121,
+  "availability": 1.0,
+  "paired_median_verify_over_numeric": 0.3165837913286225,
+  "proof_bytes": {
+    "n": 121,
+    "median": 246,
+    "p95": 876,
+    "max": 4973
+  },
+  "proof_nodes": {
+    "n": 121,
+    "median": 1,
+    "p95": 7,
+    "max": 47
+  },
+  "wall_ms": {
+    "numeric": {
+      "n": 121,
+      "median": 0.8071,
+      "p95": 1.614,
+      "max": 2.5789
+    },
+    "generate": {
+      "n": 121,
+      "median": 0.4216,
+      "p95": 1.3675,
+      "max": 12.1368
+    },
+    "verify": {
+      "n": 121,
+      "median": 0.234,
+      "p95": 0.5311,
+      "max": 2.8684
+    },
+    "export": {
+      "n": 121,
+      "median": 0.3811,
+      "p95": 1.3487,
+      "max": 12.2221
+    }
+  },
+  "first_export_wall_ms": {
+    "n": 121,
+    "median": 0.4423,
+    "p95": 1.5235,
+    "max": 12.0052
+  },
+  "pilot_cases_matched": 75,
+  "stress": [
+    {
+      "positions_per_food": 8,
+      "nondegenerate_shared_factors": 7,
+      "true_gap": "-1/8",
+      "proof_status": "withheld_at_cap",
+      "cap": 63,
+      "generate_ns": 7821600
+    },
+    {
+      "positions_per_food": 24,
+      "nondegenerate_shared_factors": 23,
+      "true_gap": "-1/24",
+      "proof_status": "withheld_at_cap",
+      "cap": 63,
+      "generate_ns": 16302400
+    }
+  ],
+  "adoption_gate_passed": true
+}

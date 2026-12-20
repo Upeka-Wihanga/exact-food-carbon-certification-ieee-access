@@ -1,0 +1,461 @@
+{
+  "build": {
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Microsoft-16142590 (build 17.0.21.1+2-LTS)\nOpenJDK 64-Bit Server VM Microsoft-16142590 (build 17.0.21.1+2-LTS, mixed mode, sharing)",
+    "kotlin": "info: kotlinc-jvm 1.9.24 (JRE 17.0.21.1+2-LTS)",
+    "xadd_commit": "eb1dea5e501375145eb7b83a7aa7746f9788398a",
+    "kernel_commit": "d4af4a87e01d6d67b240b0fcac678499bedb6b10",
+    "fixture_score": 0.75,
+    "input_sha256": {
+      "XADD.java": "a5d4fe8b8e9807f96cc599153bb5d16bba84e1d0f077c586a094af45164f5f76",
+      "Variable.java": "7da8e0f32aa3095f84e14d0d75c23eb984818785f95ffbd8acfe1605b1bac092",
+      "Integrator.java": "0fa481b49890babc6eed185bdae9d141a4fa3e8d29a61181e945b4bd09062ee2",
+      "SingleVariableIntegrator.java": "510d5b1210113698dae4e8435a108300b8a6ab3e45d47a9f7f86ad4e69c8c785",
+      "SymbolicResolutionIntegrator.kt": "bb051dbf1a2577cb5c9ff9481ba856bb2b64a46f08426cfca8cef3c784d40202",
+      "FcidPilot.java": "cf4519edbf6fef95b303969c9d4c772334a2b16ede627069b9b19015d7dcad65",
+      "KbPackageMarker.java": "68dde87ab7a3e3f70000cf2bcb6f9df276e656ca2905e652c5c063dd2bfd1b46",
+      "KnownAnswer.java": "ef9f106467e4ef895ae36d3a37f25b57020a3f8255563f4eebae41bd886b4089",
+      "XADDiagram.java": "ecd9cb194120f3e83e1c710179a292b46bd0e51949c0ea6c8c6e42f647615d49"
+    }
+  },
+  "events": {
+    "pairs": [
+      7,
+      3,
+      2
+    ],
+    "actions": 39,
+    "event_sha256": "8d465b5af96a1f89a47a93dcb01462c1693e424b5f39662af02c04b9ce852563",
+    "input_hashes": {
+      "Recipes_WWEIA_FCID_0510.csv": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+      "fcid-pair-index.csv": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+      "factors.csv": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b"
+    }
+  },
+  "heap_mib": 2048,
+  "timeout_seconds": 30,
+  "workers": 1,
+  "actions": {
+    "7/share:A:1": {
+      "status": "match",
+      "reference": 0.9608421306375193,
+      "reference_ns": 443300,
+      "wall_ns": 309265700,
+      "score": 0.9608421306375192,
+      "symbolic_ns": 124674900,
+      "preprocessing_ns": 9345000,
+      "reduced_input_sha256": "6533fa8993db181d9afffeb87551d1e2a6825e83bc3b9efc24dbc78be866d0ed"
+    },
+    "7/share:B:1": {
+      "status": "match",
+      "reference": 0.9621042227828361,
+      "reference_ns": 415100,
+      "wall_ns": 293828100,
+      "score": 0.962104222782836,
+      "symbolic_ns": 115919900,
+      "preprocessing_ns": 9573100,
+      "reduced_input_sha256": "6aa6d989955861918389b32b5054fb157c15d4f66de950aa03ac9e440ed23fea"
+    },
+    "7/factor:101052000": {
+      "status": "match",
+      "reference": 0.9595860911869597,
+      "reference_ns": 1318000,
+      "wall_ns": 316245700,
+      "score": 0.9595860911869598,
+      "symbolic_ns": 131802800,
+      "preprocessing_ns": 9766600,
+      "reduced_input_sha256": "215124b6321faa3c92f6ab3efe713c29078e09135e8f204f8bfbc98a18323187"
+    },
+    "7/factor:2003128000": {
+      "status": "match",
+      "reference": 0.9600813672246515,
+      "reference_ns": 1307400,
+      "wall_ns": 294889400,
+      "score": 0.9600813672246516,
+      "symbolic_ns": 131819200,
+      "preprocessing_ns": 9105100,
+      "reduced_input_sha256": "9d82bcdaba7345304855036329759aea365d97f5630b9219a07b1089112fc433"
+    },
+    "7/factor:3600222000": {
+      "status": "match",
+      "reference": 0.9594356603800729,
+      "reference_ns": 1223800,
+      "wall_ns": 307872900,
+      "score": 0.9594356603800729,
+      "symbolic_ns": 126707300,
+      "preprocessing_ns": 10305200,
+      "reduced_input_sha256": "e419cadc222d64a383518c9393a3dd7c309ae81c210423ead0c666cc3bc45db5"
+    },
+    "7/factor:3600223000": {
+      "status": "match",
+      "reference": 0.9665423000017007,
+      "reference_ns": 1218500,
+      "wall_ns": 409155100,
+      "score": 0.9665423000017007,
+      "symbolic_ns": 245047400,
+      "preprocessing_ns": 9809000,
+      "reduced_input_sha256": "15fade940f36c453a10b90a78816a892de4f66c7fe7fa1947d403595f36dc9c5"
+    },
+    "7/factor:3600224000": {
+      "status": "match",
+      "reference": 0.9592143913808647,
+      "reference_ns": 1350400,
+      "wall_ns": 302471500,
+      "score": 0.9592143913808647,
+      "symbolic_ns": 129058000,
+      "preprocessing_ns": 9819100,
+      "reduced_input_sha256": "d94aa57ad386e42cbf78bc45d28536bc115e90aa4876e7c3c61d1ddf174ecd23"
+    },
+    "7/factor:600350000": {
+      "status": "match",
+      "reference": 0.9595250652872347,
+      "reference_ns": 1241700,
+      "wall_ns": 294300900,
+      "score": 0.9595250652872348,
+      "symbolic_ns": 130112500,
+      "preprocessing_ns": 9374700,
+      "reduced_input_sha256": "d1de6155b65adf35baa1b696451e830d841d52ccf350ff974ec044fba40ef168"
+    },
+    "7/factor:9500110000": {
+      "status": "error",
+      "reference": 0.9666205886139257,
+      "reference_ns": 20918800,
+      "wall_ns": 18123690700,
+      "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:381)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.getINodeCanonApplyTrick(XADD.java:418)\n\tat xadd.XADD.getINodeCanon(XADD.java:396)\n\tat xadd.XADD.reduceSub(XADD.java:607)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n",
+      "preprocessing_ns": 90375600,
+      "reduced_input_sha256": "45702f35ae4dbb1005706f04c24e7a214675ddee511a412c2eaed47133f81e0c"
+    },
+    "7/factor:9500362000": {
+      "status": "match",
+      "reference": 0.9609505478049647,
+      "reference_ns": 1289100,
+      "wall_ns": 457994100,
+      "score": 0.9609505478049647,
+      "symbolic_ns": 270134700,
+      "preprocessing_ns": 11172300,
+      "reduced_input_sha256": "32b5b9a3586e99a0887fbd2abd01490c775403acaddf11eed069b1c205f68756"
+    },
+    "3/share:A:4": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 466100,
+      "wall_ns": 184468000,
+      "score": 0.0,
+      "symbolic_ns": 28426800,
+      "preprocessing_ns": 543600,
+      "reduced_input_sha256": "c34f667742342b24b0037704eab17cd5776f9c322bde2e97ae113317473f46ff"
+    },
+    "3/share:B:5": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 404700,
+      "wall_ns": 222636200,
+      "score": 0.0,
+      "symbolic_ns": 33753700,
+      "preprocessing_ns": 649900,
+      "reduced_input_sha256": "d0df76a9d4cee8058366b6044e2cb3fefec783fce433cba18fb1b344bf9604db"
+    },
+    "3/factor:103299000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1269500,
+      "wall_ns": 200813600,
+      "score": 0.0,
+      "symbolic_ns": 28651000,
+      "preprocessing_ns": 310200,
+      "reduced_input_sha256": "7dfb48e17e7033232657d57da2d229f15572d7964f82b70b504df06693de1b09"
+    },
+    "3/factor:103366000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1240800,
+      "wall_ns": 192821400,
+      "score": 0.0,
+      "symbolic_ns": 28630500,
+      "preprocessing_ns": 360700,
+      "reduced_input_sha256": "55128d26fef2f64fdc5701f8e4fa3e98378c88ac77b925e9b243bb398ef61921"
+    },
+    "3/factor:1500125000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 2349100,
+      "wall_ns": 230398100,
+      "score": 0.0,
+      "symbolic_ns": 38430100,
+      "preprocessing_ns": 432300,
+      "reduced_input_sha256": "141b7bd1bd91306f5eb6eecabe3d1faa6cef47c825c6d9827496ed677e9aacc9"
+    },
+    "3/factor:2001319000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1288800,
+      "wall_ns": 206841200,
+      "score": 0.0,
+      "symbolic_ns": 30251900,
+      "preprocessing_ns": 314700,
+      "reduced_input_sha256": "ec9ac98d754eb734e6d2297ea136edd5d494e26955b7cf643fa4f454d3df34af"
+    },
+    "3/factor:2002330000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1291400,
+      "wall_ns": 223388300,
+      "score": 0.0,
+      "symbolic_ns": 30718900,
+      "preprocessing_ns": 330500,
+      "reduced_input_sha256": "1a32cf31180950ab31c620b2c19f494f269e1fe67d026ee387146603c4cd9e44"
+    },
+    "3/factor:2002365000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1235400,
+      "wall_ns": 224420900,
+      "score": 0.0,
+      "symbolic_ns": 40155000,
+      "preprocessing_ns": 326100,
+      "reduced_input_sha256": "39eee893102aaadb2761d8c97e800335b4199df9db4dc5f82f2850f732262d21"
+    },
+    "3/factor:2003128000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1249600,
+      "wall_ns": 209041600,
+      "score": 0.0,
+      "symbolic_ns": 30062000,
+      "preprocessing_ns": 316600,
+      "reduced_input_sha256": "bd8cf2bef966e81d4b8d5982b8e9ec91131a40edad01d39042afcc338147b2a4"
+    },
+    "3/factor:3600222000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1239600,
+      "wall_ns": 202128800,
+      "score": 0.0,
+      "symbolic_ns": 29133900,
+      "preprocessing_ns": 335600,
+      "reduced_input_sha256": "5cbca31170bf6ea1229451642c044cc8469e94d09024b6a4e51d9a6070667e1f"
+    },
+    "3/factor:3600223000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1269000,
+      "wall_ns": 194750100,
+      "score": 0.0,
+      "symbolic_ns": 29517800,
+      "preprocessing_ns": 336900,
+      "reduced_input_sha256": "9e9643b5215c11b8e22764568297197f7aac48cb64cb7b80cc4e06288e45580c"
+    },
+    "3/factor:3600224000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1343600,
+      "wall_ns": 206002800,
+      "score": 0.0,
+      "symbolic_ns": 30620300,
+      "preprocessing_ns": 319000,
+      "reduced_input_sha256": "2b8ed548f191c799026cf4ae91bdade3da2d7081c068afbb9775a685ff2a9557"
+    },
+    "3/factor:600350000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1243800,
+      "wall_ns": 201527200,
+      "score": 0.0,
+      "symbolic_ns": 32159800,
+      "preprocessing_ns": 378200,
+      "reduced_input_sha256": "39b13d21196320132638e0bf41f40c63bb55832272e0bd8cbd5d46c58ea35977"
+    },
+    "2/share:A:1": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 505400,
+      "wall_ns": 213251200,
+      "score": 0.0,
+      "symbolic_ns": 32632600,
+      "preprocessing_ns": 702700,
+      "reduced_input_sha256": "8f1b045bfcb5a2db8d4f971ecb4399887972ce00d48a6c89410640eeb5779e81"
+    },
+    "2/share:B:1": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 521100,
+      "wall_ns": 225803000,
+      "score": 0.0,
+      "symbolic_ns": 33323700,
+      "preprocessing_ns": 769100,
+      "reduced_input_sha256": "cd2499fff86e905738ad3ab41d6787d101b2f58e8d9f3459ae4e62829f0333e2"
+    },
+    "2/factor:1500125000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1564800,
+      "wall_ns": 204985600,
+      "score": 0.0,
+      "symbolic_ns": 31309900,
+      "preprocessing_ns": 477100,
+      "reduced_input_sha256": "42504746d243834b63ac9c7b5ebbdae446092ae334204278b0c76a13a0dfd5b7"
+    },
+    "2/factor:2001319000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1493000,
+      "wall_ns": 191965200,
+      "score": 0.0,
+      "symbolic_ns": 28558200,
+      "preprocessing_ns": 380700,
+      "reduced_input_sha256": "071bf8e139211a03abdf0849ae389b761a6274d0b2c8331ac4c6919b9066c96b"
+    },
+    "2/factor:2002330000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1532500,
+      "wall_ns": 221539900,
+      "score": 0.0,
+      "symbolic_ns": 38027600,
+      "preprocessing_ns": 367900,
+      "reduced_input_sha256": "95f64a7f3c53c983dd33a890a2998fe6a4f491013f84ee4ac68dfa0975cd6006"
+    },
+    "2/factor:2002365000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1505000,
+      "wall_ns": 198239200,
+      "score": 0.0,
+      "symbolic_ns": 31718300,
+      "preprocessing_ns": 376100,
+      "reduced_input_sha256": "ec9e12fd0d7905cdd4c93df86f9fd8867371e3f7c33ed4fa4664232d4eb90960"
+    },
+    "2/factor:2003128000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1496600,
+      "wall_ns": 195487600,
+      "score": 0.0,
+      "symbolic_ns": 31116200,
+      "preprocessing_ns": 373600,
+      "reduced_input_sha256": "fb959cf6fbaa39eb5ec8c227bf5465fd88216e703e9a89655367a618705bb66f"
+    },
+    "2/factor:2100228000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1996600,
+      "wall_ns": 205041800,
+      "score": 0.0,
+      "symbolic_ns": 32615400,
+      "preprocessing_ns": 389800,
+      "reduced_input_sha256": "8c4dc7bc6760c74d0ce0179775f22ee655c73a0b4bacfaba86006f7e6ad9f6b2"
+    },
+    "2/factor:301237000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1796900,
+      "wall_ns": 204235100,
+      "score": 0.0,
+      "symbolic_ns": 31431100,
+      "preprocessing_ns": 391500,
+      "reduced_input_sha256": "675435185d2a9619e07d89b26bf322448a23e3ca5596f9108b6d3a9351b1a331"
+    },
+    "2/factor:3600222000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1493500,
+      "wall_ns": 209511800,
+      "score": 0.0,
+      "symbolic_ns": 31410200,
+      "preprocessing_ns": 373300,
+      "reduced_input_sha256": "392097426d36b34d578b1d2a535a6a78348565b84e1b94c3487abbbd7e7fe175"
+    },
+    "2/factor:3600223000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1517000,
+      "wall_ns": 212952300,
+      "score": 0.0,
+      "symbolic_ns": 33016000,
+      "preprocessing_ns": 381700,
+      "reduced_input_sha256": "d56efb515a528b0a73d0988d84566b9fdf44304c3534ef4f6ab62d05c2005293"
+    },
+    "2/factor:3600224000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1487500,
+      "wall_ns": 207653600,
+      "score": 0.0,
+      "symbolic_ns": 31755000,
+      "preprocessing_ns": 391700,
+      "reduced_input_sha256": "5043d96e685c67da136a15b36e33005d5833fb30ef160b3acd17f820314b22a2"
+    },
+    "2/factor:4000093000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1602200,
+      "wall_ns": 200316700,
+      "score": 0.0,
+      "symbolic_ns": 31864100,
+      "preprocessing_ns": 585700,
+      "reduced_input_sha256": "2f19479886a6cce03b670e1c518e14a10ac0d509114a91099d6d1433bb54557d"
+    },
+    "2/factor:4000096000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1481800,
+      "wall_ns": 200797400,
+      "score": 0.0,
+      "symbolic_ns": 31562100,
+      "preprocessing_ns": 424500,
+      "reduced_input_sha256": "73ff75d32678841e3667ce39a6ecbc8dcdc14a8730ad9dd098baf221a5bb37fc"
+    },
+    "2/factor:600350000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1592200,
+      "wall_ns": 227319000,
+      "score": 0.0,
+      "symbolic_ns": 36405400,
+      "preprocessing_ns": 387400,
+      "reduced_input_sha256": "5b4c36251c902e3f65c2bda03bb0ec617bf47df2a62f3a4eef50fa2a58589882"
+    },
+    "2/factor:7000145000": {
+      "status": "match",
+      "reference": 0.0,
+      "reference_ns": 1522400,
+      "wall_ns": 198329100,
+      "score": 0.0,
+      "symbolic_ns": 30761000,
+      "preprocessing_ns": 417700,
+      "reduced_input_sha256": "ce64154365a40417af2da41bc797e3683ee126864803771ee0ec77199f84ca6a"
+    }
+  },
+  "cases": {
+    "7": {
+      "counts": {
+        "match": 9,
+        "error": 1
+      },
+      "total_actions": 10
+    },
+    "3": {
+      "counts": {
+        "match": 13
+      },
+      "total_actions": 13,
+      "reference_choice": null,
+      "symbolic_choice": null,
+      "first_choice_agrees": true,
+      "conditional_loss_pp": 0.0,
+      "max_score_difference": 0.0,
+      "choice_sensitive_to_tolerance": false
+    },
+    "2": {
+      "counts": {
+        "match": 16
+      },
+      "total_actions": 16,
+      "reference_choice": null,
+      "symbolic_choice": null,
+      "first_choice_agrees": true,
+      "conditional_loss_pp": 0.0,
+      "max_score_difference": 0.0,
+      "choice_sensitive_to_tolerance": false
+    }
+  }
+}

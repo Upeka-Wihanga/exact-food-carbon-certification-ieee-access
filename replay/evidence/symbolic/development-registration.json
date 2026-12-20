@@ -1,0 +1,121 @@
+{
+  "archived_result_sha256": "b57c8a287310b071fa0b5643757e28d30833d851487679cdae1c2110e78a6e7a",
+  "eligible_positive_cases": 145,
+  "cases": {
+    "92306000-92306040": {
+      "recipe_ids": [
+        "92306000",
+        "92306040"
+      ],
+      "actions": [
+        "share:A:2",
+        "share:B:2",
+        "factor:101052000",
+        "factor:1901184000",
+        "factor:9500362000"
+      ],
+      "factor_actions": 3,
+      "archived_selected": 4
+    },
+    "91621000-91707000": {
+      "recipe_ids": [
+        "91621000",
+        "91707000"
+      ],
+      "actions": [
+        "share:A:3",
+        "share:B:1",
+        "factor:1002207000",
+        "factor:101052000",
+        "factor:9500362000"
+      ],
+      "factor_actions": 3,
+      "archived_selected": 3
+    },
+    "63141130-63135110": {
+      "recipe_ids": [
+        "63141130",
+        "63135110"
+      ],
+      "actions": [
+        "share:A:1",
+        "share:B:2",
+        "factor:101052000",
+        "factor:1202260000",
+        "factor:2403279000",
+        "factor:9500362000"
+      ],
+      "factor_actions": 4,
+      "archived_selected": 4
+    },
+    "57303100-57316200": {
+      "recipe_ids": [
+        "57303100",
+        "57316200"
+      ],
+      "actions": [
+        "share:A:1",
+        "share:B:2",
+        "factor:101052000",
+        "factor:1500026000",
+        "factor:1500121000",
+        "factor:1500233000",
+        "factor:1500401000",
+        "factor:1500402000",
+        "factor:9500362000"
+      ],
+      "factor_actions": 7,
+      "archived_selected": 6
+    },
+    "53391000-53228000": {
+      "recipe_ids": [
+        "53391000",
+        "53228000"
+      ],
+      "actions": [
+        "share:A:2",
+        "share:B:2",
+        "factor:1002200000",
+        "factor:101052000",
+        "factor:1500402000",
+        "factor:2003128000",
+        "factor:3400293000",
+        "factor:3600222000",
+        "factor:3600223000",
+        "factor:3600224000",
+        "factor:600350000",
+        "factor:7000146000",
+        "factor:9500362000"
+      ],
+      "factor_actions": 11,
+      "archived_selected": 11
+    },
+    "54210010-54403070": {
+      "recipe_ids": [
+        "54210010",
+        "54403070"
+      ],
+      "actions": [
+        "share:A:2",
+        "share:B:4",
+        "factor:1500125000",
+        "factor:1500126000",
+        "factor:1500401000",
+        "factor:2001319000",
+        "factor:2002330000",
+        "factor:2002365000",
+        "factor:2003128000",
+        "factor:600350000"
+      ],
+      "factor_actions": 8,
+      "archived_selected": 3
+    }
+  },
+  "action_count": 48,
+  "event_sha256": "732299e896b71552aaa2eed6fade357d6ead0d08b7b01c13bd349e9e178b4f13",
+  "input_sha256": {
+    "Recipes_WWEIA_FCID_0510.csv": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+    "fcid-pair-index.csv": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+    "factors.csv": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b"
+  }
+}

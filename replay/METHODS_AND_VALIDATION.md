@@ -1,0 +1,48 @@
+# Methods and validation supplement
+
+The manuscript defines the model and propositions. This supplement collects the scoring procedure, the selected-rank observation diagnostic and the replay receipts for the supplementary evidence. [Primary replay](PRIMARY_REPLAY.md)
+
+## Scoring procedure
+
+```text
+For each eligible first action:
+    For a share action, enumerate feasible atoms under the current conditional law.
+    For a factor action, eliminate unrevealed factors by box extrema.
+    Construct the directional resolving intervals and polygons for each continuation.
+    Refine the factor-reply axis at interval endpoints, polygon projections and density breaks.
+    Form the stop score and each legal continuation score on each piece.
+    Integrate the pointwise maximum under the factor law or sum it over share atoms.
+Select the first action by the stated stop and tie rules.
+```
+
+Proposition 3 computes the maximum of affine continuations by sorting their slopes after the coefficients are available. Section IV-D accounts separately for geometry, continuation evaluation, crossings and eligible first actions. The 633 recipe comparisons use 211 decision states under three factor laws. The 687 sorted-envelope comparisons include those recipe states and 18 constructed states under the same three laws. The controlled symbolic comparison separately includes process startup, geometry and encoding. Its incomplete runs remain visible. [Controlled comparison protocol](evidence/end-to-end/protocol.md)
+
+| Decision layer | Rule |
+| --- | --- |
+| Mathematical certificate | Certify if the upper gap is strictly negative or the lower gap strictly positive. A positive emissions margin shifts both thresholds. |
+| Ideal acquisition | Select a query if the maximum score is positive. Use the fixed order among exact ties. With no eligible continuation, return the current certificate indicator. |
+| Matched implementation | Apply a 10⁻¹² emissions margin. On the probability scale, stop at a maximum of 10⁻¹² or below and use canonical order among candidates within 10⁻¹² of that maximum. The independent six-state tolerance is 2 × 10⁻¹⁰. |
+| Deployment verification | Use the larger of the configured emissions margin and the estimated roundoff margin. Numerical cushions and measured agreement support the registered checks. Analytical decision guarantees require valid score enclosures. |
+
+## Selected-rank observations in the fresh FCID comparison
+
+The two representative quarter-point atoms specify the expected value of possible queries. The feasible starting share band governs which replies are admissible. When the policy observes a share, the implementation intersects that band with the actual reply. The following check reconstructed every frozen start state and tested each legal initial share action using the recorded mass.
+
+| Recipe split | Selected shares | Equal to a scoring atom | Outside the feasible band | Initial share updates checked |
+| --- | ---: | ---: | ---: | ---: |
+| Development | 96 | 2 | 0 | 96 |
+| Holdout | 288 | 4 | 0 | 287 |
+
+Allowing a tolerance of 10⁻¹² leaves the atom counts unchanged. One selected share was already a point. The denominator is one selected rank per food, irrespective of which action the policy chose. The last column checks that the reported share became a point observation, decremented the budget and allowed the certificate to be recomputed. The frozen coverage results were unchanged. [Input hashes and outcomes](evidence/checks/fcid-share-support.json)
+
+From the extracted handoff root on Windows PowerShell, run the primary replay first and then use a fresh output filename.
+
+```powershell
+$replay = (Resolve-Path -LiteralPath 'fresh-extraction').Path
+$env:PYTHONPATH = @("$replay/src", "$replay/scripts/stage26", "$replay/scripts") -join [IO.Path]::PathSeparator
+python scripts/check_fcid_share_support.py $replay "$replay/data/raw/Recipes_WWEIA_FCID_0510.csv" "$replay/compact-inputs/fcid-pair-index.csv" "$replay/compact-inputs/factors.csv" fcid-share-support-check.json
+```
+
+The Table IV reconciliation verifies that every archived confirmed loss has a positive conservative gap above the threshold. The estimated direct-score loss and the independent bound are separate fields. [Grid reconciliation](evidence/checks/grid-closeout-reconciliation.json)
+
+The local replay regenerated the original six-state checks, the fresh FCID results and the dependent-factor results from the archived methods. The Guan61 claims in that replay were recalculated from saved arrays and bootstrap draws. [Fresh replay receipt](evidence/checks/primary-replay-receipt.json)

@@ -1,0 +1,26 @@
+{
+  "registered_design_sha256": "5ee35a1d4cfe0e2250b49abec4e57bc958a4a0d8299b656f234867acdd4ca3a9",
+  "reference_recipe_sha256": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+  "regenerated_index_sha256": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+  "regenerated_factor_table_sha256": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b",
+  "starting_regime": "PLUS_MINUS_1PP",
+  "cohorts": {
+    "development": {
+      "selected_ranks": 96,
+      "outside_public_band": 0,
+      "at_an_atom_binary64": 2,
+      "within_1e_12_of_atom": 2,
+      "beyond_atom_span_by_1e_12": 53,
+      "legal_share_actions_conditioned": 96
+    },
+    "heldout": {
+      "selected_ranks": 288,
+      "outside_public_band": 0,
+      "at_an_atom_binary64": 4,
+      "within_1e_12_of_atom": 4,
+      "beyond_atom_span_by_1e_12": 146,
+      "legal_share_actions_conditioned": 287
+    }
+  },
+  "scope": "Retrospective diagnostic of registered starting states, once per food. Counts concern the selected rank regardless of which query was executed. The conditioning check uses each legal initial share action. No policy reranking or coverage rerun."
+}

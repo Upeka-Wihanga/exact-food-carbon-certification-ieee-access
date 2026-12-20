@@ -1,18 +1,32 @@
 # Exact Scoring and Adaptive Query Limits for Robust Food Carbon Certification
 
-This private companion preview contains the project software, a Windows desktop demonstration and a synthetic worked example for checking a saved ranking. The tagged journal replay release is pending approval.
+The software compares modeled upstream food ingredient emissions under incomplete disclosure and evaluates which observations can resolve a ranking. This is the v1.0.0 software and reproducibility release for the research manuscript.
 
-## Run the desktop demonstration
+## Reproduce the manuscript claims
 
-Use Python 3.12 with Tcl/Tk on Windows. Install the pinned dependencies in requirements-windows.lock into a virtual environment. Open the desktop and try the bundled synthetic recipe pair.
+1. Install the pinned dependencies using Python 3.12 and [the Windows lock file](software/requirements-windows.lock).
+2. Obtain the exact files in the [provider input manifest](software/data/manifests/source_files.json). The source data are acquired separately.
+3. Use a short writable Windows path for the checkout and replay output. From this directory, run the portable replay and cohort checks below. The first command uses the verified provider archive's recorded source base for provenance. It checks the same frozen outputs independently of the enclosing Git checkout. The archived [primary replay guide](replay/PRIMARY_REPLAY.md) describes the underlying checks and provider inputs.
 
-    python -m pip install -r requirements-windows.lock
-    python -m app
+```powershell
+python replay/tools/verify_portable_replay.py replay/evidence/Provider_Replay_Fresh_Review_2026-12-12.zip path/to/providers fresh-extraction
+python replay/scripts/verify_review_cohorts.py fresh-extraction
+```
 
-To produce a proof with uniform scoring, enter an oats factor of 2.2 and an oat share of 0.95 when prompted. Save the evidence from the app.
+The [methods and validation guide](replay/METHODS_AND_VALIDATION.md) explains the decision rules and the independent checks. Additional replay guides cover [three-query scoring](replay/THREE_QUERY_REPLAY.md), [additive factor results](replay/ADDITIVE_FACTOR_REPLAY.md), and [ranking proof verification](replay/RANKING_PROOF_REPLAY.md).
 
-## Verify the supplied synthetic evidence
+## Windows desktop demonstration
 
-    python -m app --verify-evidence examples/verified-recipe-comparison.json
+Start the local desktop from the `replay/ranking-proof` directory after installing its pinned Python dependencies. The app uses a constructed recipe comparison and opens a window through Tcl/Tk.
 
-The command checks the ranking under the supplied observations and declared model. See SOURCE-PREVIEW.json for the exact source and file hashes. The software license is in LICENSE.
+```powershell
+Set-Location replay/ranking-proof
+python -m app
+python -m app --verify-evidence ../evidence/ranking-proof/verified-demo-evidence.json
+```
+
+The second command independently checks the supplied example evidence under its declared model and margin. The desktop demonstration is optional for experiment replay.
+
+## Snapshot
+
+See [provenance and permissions](PROVENANCE.md) for exact input sources, checksums, and license scope. The [release manifest](RELEASE-MANIFEST.json) records the checked files. The software license is in [LICENSE](LICENSE).

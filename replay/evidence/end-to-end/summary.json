@@ -1,0 +1,1132 @@
+{
+  "registration_sha256": "6f059a56b810e7ef52ab982dcce8f4bc284d6a039f8c2feb77acfdaa4589e480",
+  "case_count": 12,
+  "action_count": 98,
+  "run_count": 72,
+  "common_symbolic_input_hash_matches": 183,
+  "arms": {
+    "analytical": {
+      "complete_runs": 24,
+      "attempted_runs": 24,
+      "cases_complete_both_repetitions": 12,
+      "action_statuses": {
+        "match": 196
+      },
+      "maximum_absolute_score_error": 0.0,
+      "canonical_choices_agree": 24,
+      "near_tie_cases_complete_at_least_once": 4,
+      "maximum_conditional_loss_pp": 0.0,
+      "outer_case_timeouts": 0,
+      "wall_all_runs_s": {
+        "min": 2.0703327,
+        "median": 2.3043186,
+        "max": 5.0322554
+      },
+      "wall_complete_runs_s": {
+        "min": 2.0703327,
+        "median": 2.3043186,
+        "max": 5.0322554
+      },
+      "job_commit_all_runs_mib": {
+        "min": 60.47265625,
+        "median": 92.775390625,
+        "max": 93.1328125
+      }
+    },
+    "unpartitioned": {
+      "complete_runs": 8,
+      "attempted_runs": 24,
+      "cases_complete_both_repetitions": 4,
+      "action_statuses": {
+        "match": 155,
+        "timeout": 28,
+        "case_timeout": 13
+      },
+      "maximum_absolute_score_error": 1.0484835222257516e-11,
+      "canonical_choices_agree": 8,
+      "near_tie_cases_complete_at_least_once": 4,
+      "maximum_conditional_loss_pp": 0.0,
+      "outer_case_timeouts": 10,
+      "wall_all_runs_s": {
+        "min": 3.7573168,
+        "median": 38.44452125,
+        "max": 60.0315551
+      },
+      "wall_complete_runs_s": {
+        "min": 3.7573168,
+        "median": 4.7764197,
+        "max": 5.8980116
+      },
+      "job_commit_all_runs_mib": {
+        "min": 348.52734375,
+        "median": 2150.79296875,
+        "max": 2166.8828125
+      }
+    },
+    "partitioned": {
+      "complete_runs": 24,
+      "attempted_runs": 24,
+      "cases_complete_both_repetitions": 12,
+      "action_statuses": {
+        "match": 196
+      },
+      "maximum_absolute_score_error": 1.0484835222257516e-11,
+      "canonical_choices_agree": 24,
+      "near_tie_cases_complete_at_least_once": 4,
+      "maximum_conditional_loss_pp": 0.0,
+      "outer_case_timeouts": 0,
+      "wall_all_runs_s": {
+        "min": 3.761775,
+        "median": 6.408349,
+        "max": 20.9270729
+      },
+      "wall_complete_runs_s": {
+        "min": 3.761775,
+        "median": 6.408349,
+        "max": 20.9270729
+      },
+      "job_commit_all_runs_mib": {
+        "min": 348.421875,
+        "median": 370.021484375,
+        "max": 1638.09765625
+      }
+    }
+  },
+  "paired_complete_case_timing": {
+    "partitioned_over_analytical": {
+      "cases": [
+        "11211400-11460200",
+        "13210280-13110210",
+        "22101510-22107000",
+        "24133220-24201030",
+        "24150220-24132210",
+        "41420200-41810250",
+        "51503000-51105010",
+        "57319500-57301505",
+        "57336000-57416010",
+        "63115110-63101320",
+        "75101000-75315110",
+        "75302020-75315310"
+      ],
+      "wall_ratio": {
+        "min": 1.0782096638474565,
+        "median": 2.886916048005323,
+        "max": 9.021563764100454
+      }
+    },
+    "unpartitioned_over_partitioned": {
+      "cases": [
+        "11211400-11460200",
+        "22101510-22107000",
+        "24150220-24132210",
+        "51503000-51105010"
+      ],
+      "wall_ratio": {
+        "min": 1.0035075844857129,
+        "median": 1.0371797407116334,
+        "max": 1.2192341636540047
+      }
+    },
+    "unpartitioned_over_analytical": {
+      "cases": [
+        "11211400-11460200",
+        "22101510-22107000",
+        "24150220-24132210",
+        "51503000-51105010"
+      ],
+      "wall_ratio": {
+        "min": 1.3145900577447192,
+        "median": 1.7988524007594968,
+        "max": 2.274052708889533
+      }
+    }
+  },
+  "per_case": {
+    "24150220-24132210": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 5032255400,
+          "peak_job_commit_bytes": 97382400,
+          "status_counts": {
+            "match": 5
+          },
+          "choice": "factor:4000093000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2339951200,
+          "peak_job_commit_bytes": 97226752,
+          "status_counts": {
+            "match": 5
+          },
+          "choice": "factor:4000093000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": true,
+          "wall_ns": 5898011600,
+          "peak_job_commit_bytes": 371601408,
+          "status_counts": {
+            "match": 5
+          },
+          "choice": "factor:4000093000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 3793417900,
+          "peak_job_commit_bytes": 371961856,
+          "status_counts": {
+            "match": 5
+          },
+          "choice": "factor:4000093000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 3919081400,
+          "peak_job_commit_bytes": 370892800,
+          "status_counts": {
+            "match": 5
+          },
+          "choice": "factor:4000093000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 4029703000,
+          "peak_job_commit_bytes": 371089408,
+          "status_counts": {
+            "match": 5
+          },
+          "choice": "factor:4000093000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "24133220-24201030": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2070332700,
+          "peak_job_commit_bytes": 97656832,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:5000382000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2270365600,
+          "peak_job_commit_bytes": 97267712,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:5000382000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 45095409700,
+          "peak_job_commit_bytes": 2272141312,
+          "status_counts": {
+            "match": 5,
+            "timeout": 2
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 44993539800,
+          "peak_job_commit_bytes": 2271817728,
+          "status_counts": {
+            "match": 5,
+            "timeout": 2
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 6021677700,
+          "peak_job_commit_bytes": 386260992,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:5000382000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 6329883800,
+          "peak_job_commit_bytes": 387346432,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:5000382000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "57336000-57416010": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2384835600,
+          "peak_job_commit_bytes": 97411072,
+          "status_counts": {
+            "match": 9
+          },
+          "choice": "factor:9500362000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2306587700,
+          "peak_job_commit_bytes": 97370112,
+          "status_counts": {
+            "match": 9
+          },
+          "choice": "factor:9500362000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 60018112400,
+          "peak_job_commit_bytes": 2255302656,
+          "status_counts": {
+            "match": 6,
+            "timeout": 2,
+            "case_timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 60020113800,
+          "peak_job_commit_bytes": 2255405056,
+          "status_counts": {
+            "match": 5,
+            "timeout": 2,
+            "case_timeout": 2
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 17622402900,
+          "peak_job_commit_bytes": 537849856,
+          "status_counts": {
+            "match": 9
+          },
+          "choice": "factor:9500362000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 16925837700,
+          "peak_job_commit_bytes": 532807680,
+          "status_counts": {
+            "match": 9
+          },
+          "choice": "factor:9500362000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "51503000-51105010": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2400903200,
+          "peak_job_commit_bytes": 63868928,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "share:B:3",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2488602200,
+          "peak_job_commit_bytes": 63885312,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "share:B:3",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": true,
+          "wall_ns": 5545298800,
+          "peak_job_commit_bytes": 365625344,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "share:B:3",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 5573694200,
+          "peak_job_commit_bytes": 365666304,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "share:B:3",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 4604139900,
+          "peak_job_commit_bytes": 365572096,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "share:B:3",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 5899028000,
+          "peak_job_commit_bytes": 365461504,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "share:B:3",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "75101000-75315110": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2239890900,
+          "peak_job_commit_bytes": 97316864,
+          "status_counts": {
+            "match": 6
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2334450300,
+          "peak_job_commit_bytes": 97480704,
+          "status_counts": {
+            "match": 6
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 60014383300,
+          "peak_job_commit_bytes": 2254561280,
+          "status_counts": {
+            "match": 3,
+            "timeout": 2,
+            "case_timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 60015617800,
+          "peak_job_commit_bytes": 2257842176,
+          "status_counts": {
+            "match": 3,
+            "timeout": 2,
+            "case_timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 4260897400,
+          "peak_job_commit_bytes": 390320128,
+          "status_counts": {
+            "match": 6
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 5238337800,
+          "peak_job_commit_bytes": 388644864,
+          "status_counts": {
+            "match": 6
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "63115110-63101320": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2293620700,
+          "peak_job_commit_bytes": 97034240,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:1100007000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2293509800,
+          "peak_job_commit_bytes": 97611776,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:1100007000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 60027574700,
+          "peak_job_commit_bytes": 2255052800,
+          "status_counts": {
+            "match": 4,
+            "timeout": 2,
+            "case_timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 60020962900,
+          "peak_job_commit_bytes": 2255237120,
+          "status_counts": {
+            "match": 4,
+            "timeout": 2,
+            "case_timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 20927072900,
+          "peak_job_commit_bytes": 1557786624,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:1100007000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 20456017400,
+          "peak_job_commit_bytes": 1717669888,
+          "status_counts": {
+            "match": 7
+          },
+          "choice": "factor:1100007000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "57319500-57301505": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2347244200,
+          "peak_job_commit_bytes": 97382400,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:1500323000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2272245400,
+          "peak_job_commit_bytes": 97153024,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:1500323000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 31895502700,
+          "peak_job_commit_bytes": 2262876160,
+          "status_counts": {
+            "match": 9,
+            "timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 31559389700,
+          "peak_job_commit_bytes": 2257108992,
+          "status_counts": {
+            "match": 9,
+            "timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 11619690600,
+          "peak_job_commit_bytes": 526462976,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:1500323000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 11578632000,
+          "peak_job_commit_bytes": 507633664,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:1500323000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "13210280-13110210": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2236360400,
+          "peak_job_commit_bytes": 97443840,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "factor:9500110000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2335349300,
+          "peak_job_commit_bytes": 97230848,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "factor:9500110000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 28990627500,
+          "peak_job_commit_bytes": 2255450112,
+          "status_counts": {
+            "match": 7,
+            "timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 29429507100,
+          "peak_job_commit_bytes": 2255605760,
+          "status_counts": {
+            "match": 7,
+            "timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 6486814200,
+          "peak_job_commit_bytes": 373231616,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "factor:9500110000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 6900560000,
+          "peak_job_commit_bytes": 373870592,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "factor:9500110000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "22101510-22107000": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2498243200,
+          "peak_job_commit_bytes": 97255424,
+          "status_counts": {
+            "match": 4
+          },
+          "choice": "factor:3400290000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2236002500,
+          "peak_job_commit_bytes": 97169408,
+          "status_counts": {
+            "match": 4
+          },
+          "choice": "factor:3400290000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": true,
+          "wall_ns": 3757316800,
+          "peak_job_commit_bytes": 367423488,
+          "status_counts": {
+            "match": 4
+          },
+          "choice": "factor:3400290000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 3805872600,
+          "peak_job_commit_bytes": 367747072,
+          "status_counts": {
+            "match": 4
+          },
+          "choice": "factor:3400290000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 3761775000,
+          "peak_job_commit_bytes": 370892800,
+          "status_counts": {
+            "match": 4
+          },
+          "choice": "factor:3400290000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 3774978600,
+          "peak_job_commit_bytes": 371191808,
+          "status_counts": {
+            "match": 4
+          },
+          "choice": "factor:3400290000",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "11211400-11460200": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2472111800,
+          "peak_job_commit_bytes": 63410176,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "share:B:5",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2303935800,
+          "peak_job_commit_bytes": 63614976,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "share:B:5",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": true,
+          "wall_ns": 4775464500,
+          "peak_job_commit_bytes": 365457408,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "share:B:5",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 4777374900,
+          "peak_job_commit_bytes": 365608960,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "share:B:5",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 4666855100,
+          "peak_job_commit_bytes": 365346816,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "share:B:5",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 4738071500,
+          "peak_job_commit_bytes": 365432832,
+          "status_counts": {
+            "match": 8
+          },
+          "choice": "share:B:5",
+          "agrees": true,
+          "near_tie": true,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "41420200-41810250": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2281621700,
+          "peak_job_commit_bytes": 97484800,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:600347000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2271154400,
+          "peak_job_commit_bytes": 97296384,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:600347000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 60012350700,
+          "peak_job_commit_bytes": 2265690112,
+          "status_counts": {
+            "match": 6,
+            "timeout": 2,
+            "case_timeout": 2
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 60021422800,
+          "peak_job_commit_bytes": 2254036992,
+          "status_counts": {
+            "match": 6,
+            "timeout": 2,
+            "case_timeout": 2
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 11237490300,
+          "peak_job_commit_bytes": 389308416,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:600347000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 11357269800,
+          "peak_job_commit_bytes": 391028736,
+          "status_counts": {
+            "match": 10
+          },
+          "choice": "factor:600347000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    },
+    "75302020-75315310": {
+      "analytical": [
+        {
+          "complete": true,
+          "wall_ns": 2290317700,
+          "peak_job_commit_bytes": 97165312,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 2304701400,
+          "peak_job_commit_bytes": 97353728,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ],
+      "unpartitioned": [
+        {
+          "complete": false,
+          "wall_ns": 60027211100,
+          "peak_job_commit_bytes": 2255765504,
+          "status_counts": {
+            "match": 9,
+            "timeout": 2,
+            "case_timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        },
+        {
+          "complete": false,
+          "wall_ns": 60031555100,
+          "peak_job_commit_bytes": 2255470592,
+          "status_counts": {
+            "match": 9,
+            "timeout": 2,
+            "case_timeout": 1
+          },
+          "choice": null,
+          "agrees": null,
+          "near_tie": null,
+          "conditional_loss_pp": null
+        }
+      ],
+      "partitioned": [
+        {
+          "complete": true,
+          "wall_ns": 11265729100,
+          "peak_job_commit_bytes": 392282112,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        },
+        {
+          "complete": true,
+          "wall_ns": 10554901500,
+          "peak_job_commit_bytes": 389435392,
+          "status_counts": {
+            "match": 12
+          },
+          "choice": "factor:602255000",
+          "agrees": true,
+          "near_tie": false,
+          "conditional_loss_pp": 0.0
+        }
+      ]
+    }
+  }
+}

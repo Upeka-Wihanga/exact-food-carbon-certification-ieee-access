@@ -1,0 +1,6763 @@
+[
+  {
+    "pair": [
+      "63143140",
+      "63135660"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1203285000",
+        "answer": 0.2159830673559664
+      },
+      {
+        "query": "factor:1202260000",
+        "answer": 0.19223359102888107
+      }
+    ],
+    "normalized_input_sha256": "d62cd92c676144ec9e8d72f10120dca2a50071607840fdc14dc33e7131d26879",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "51105040",
+      "51186020"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "6a9d6a707d9cbd8ddfab29142d032b84072413fbe59d8493046fcb600754fe7a",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "81103060",
+      "81101110"
+    ],
+    "group": "81",
+    "observations": [],
+    "normalized_input_sha256": "a09522f2425bf2a97a1c39be303699788bf8d7def810ed93c686c8d27ab4700b",
+    "numeric_ns": [
+      1117400,
+      1179600,
+      1080800
+    ],
+    "generate_ns": [
+      464500,
+      448900,
+      414400
+    ],
+    "verify_ns": [
+      246900,
+      237500,
+      240300
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      406400,
+      430900,
+      405200
+    ],
+    "first_export_ns": 687700,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-17455370224559150999/3000000000000000000"
+  },
+  {
+    "pair": [
+      "22400120",
+      "22201110"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "57cc22a9597f19f081060ac32291193f214c112a93d6bb40812f95af66513a60",
+    "numeric_ns": [
+      480700,
+      444600,
+      572900
+    ],
+    "generate_ns": [
+      268400,
+      225900,
+      307200
+    ],
+    "verify_ns": [
+      153100,
+      143000,
+      162800
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      213400,
+      211500,
+      229000
+    ],
+    "first_export_ns": 290500,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-2053850763823293/50000000000000000"
+  },
+  {
+    "pair": [
+      "27112000",
+      "27311320"
+    ],
+    "group": "27",
+    "observations": [],
+    "normalized_input_sha256": "8e52ce639dd4072247e9fd814b34d7381a189080b4c777bc4b34cf39530323f0",
+    "numeric_ns": [
+      1367200,
+      1379800,
+      1453900
+    ],
+    "generate_ns": [
+      1026200,
+      1273100,
+      1057700
+    ],
+    "verify_ns": [
+      334500,
+      357000,
+      346200
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      1019900,
+      1036100,
+      1158300
+    ],
+    "first_export_ns": 1123400,
+    "proof_bytes": 386,
+    "proof_nodes": 3,
+    "proof_bound": "-3844606786179401463/1250000000000000000"
+  },
+  {
+    "pair": [
+      "12120110",
+      "12220200"
+    ],
+    "group": "12",
+    "observations": [],
+    "normalized_input_sha256": "f84f29c0daf213cf5c778a49c7ac64c970ab5abd46891436f7a4d1841daea78e",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "58157210",
+      "58103250"
+    ],
+    "group": "58",
+    "observations": [],
+    "normalized_input_sha256": "8f92bfbbd00aa8b77f8df65769aec4ea77d9adc0a6c1d5efbbc36d8a0e59d343",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "53391000",
+      "53228000"
+    ],
+    "group": "53",
+    "observations": [
+      {
+        "query": "factor:7000146000",
+        "answer": 5.203639537072214
+      }
+    ],
+    "normalized_input_sha256": "bd7a005642d67694afbbc91d4fffb2e8cb97905a0c70d9b88f6e5c9d13bc842b",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "54337000",
+      "54408010"
+    ],
+    "group": "54",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.5000506625132763
+      },
+      {
+        "query": "factor:600350000",
+        "answer": 1.2193435648807907
+      }
+    ],
+    "normalized_input_sha256": "f7593bbff864e11d5833e5f72292e6c176df52e3849df18a275f955a943cacc5",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "14410380",
+      "14132000"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "141bd7de6a0c47f6200627c86b17153a8463b06774bea6c6304989cdf24a381f",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24162100",
+      "24100020"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      },
+      {
+        "query": "factor:4000097000",
+        "answer": 2.4373783670629763
+      }
+    ],
+    "normalized_input_sha256": "8df66ead3bb3ad4cae5504c39982cddfd145d76c29a535119c55c27a6329efdb",
+    "numeric_ns": [
+      588100,
+      513000,
+      500200
+    ],
+    "generate_ns": [
+      301400,
+      299000,
+      302200
+    ],
+    "verify_ns": [
+      182300,
+      177600,
+      167800
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      312800,
+      297500,
+      240300
+    ],
+    "first_export_ns": 362400,
+    "proof_bytes": 254,
+    "proof_nodes": 1,
+    "proof_bound": "-560367587620749507/2000000000000000000"
+  },
+  {
+    "pair": [
+      "75505000",
+      "75511040"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:2100228000",
+        "answer": 2.251684423070916
+      },
+      {
+        "query": "factor:802272000",
+        "answer": 2.1324532655812543
+      }
+    ],
+    "normalized_input_sha256": "25bf5a0ab7a4f36f1f1c9f1597064af815f136c3567dc28e5ecf84f400950893",
+    "numeric_ns": [
+      760600,
+      665900,
+      627100
+    ],
+    "generate_ns": [
+      414700,
+      361000,
+      335900
+    ],
+    "verify_ns": [
+      254500,
+      204200,
+      194600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      327600,
+      351500,
+      325500
+    ],
+    "first_export_ns": 410200,
+    "proof_bytes": 258,
+    "proof_nodes": 1,
+    "proof_bound": "-427921804569577/2500000000000000"
+  },
+  {
+    "pair": [
+      "57336000",
+      "57416010"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 1.7170959718853476
+      },
+      {
+        "query": "factor:1500325000",
+        "answer": 1.523643778909506
+      }
+    ],
+    "normalized_input_sha256": "4de0e1c0647f118db8afdf579c729ba7345361190d44ed44435ac4438f3ec873",
+    "numeric_ns": [
+      1878900,
+      1401300,
+      1246300
+    ],
+    "generate_ns": [
+      753400,
+      471500,
+      538900
+    ],
+    "verify_ns": [
+      350000,
+      280100,
+      388900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      659600,
+      438800,
+      664900
+    ],
+    "first_export_ns": 711200,
+    "proof_bytes": 262,
+    "proof_nodes": 1,
+    "proof_bound": "-335271901958162601/1250000000000000000"
+  },
+  {
+    "pair": [
+      "56205060",
+      "56133010"
+    ],
+    "group": "56",
+    "observations": [],
+    "normalized_input_sha256": "73995b26f05f0fe05486239ff5990619ee942c33c32b5f88309504d1dcda9a17",
+    "numeric_ns": [
+      800200,
+      1079400,
+      1011300
+    ],
+    "generate_ns": [
+      324800,
+      452300,
+      551900
+    ],
+    "verify_ns": [
+      214900,
+      233400,
+      305300
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      300200,
+      419000,
+      325900
+    ],
+    "first_export_ns": 377800,
+    "proof_bytes": 219,
+    "proof_nodes": 1,
+    "proof_bound": "-170246669294012481/400000000000000000"
+  },
+  {
+    "pair": [
+      "92301180",
+      "92302800"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 1.7170959718853476
+      },
+      {
+        "query": "share:A:3",
+        "answer": 0.024955436720142606
+      }
+    ],
+    "normalized_input_sha256": "d037e2ef8e5c7ad0768feae6bcc264385aaa370eb097991bbb18ebe541085c80",
+    "numeric_ns": [
+      894400,
+      957400,
+      1009500
+    ],
+    "generate_ns": [
+      978200,
+      928200,
+      859300
+    ],
+    "verify_ns": [
+      369400,
+      383600,
+      365000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      820700,
+      919100,
+      844300
+    ],
+    "first_export_ns": 984500,
+    "proof_bytes": 407,
+    "proof_nodes": 3,
+    "proof_bound": "-173205166939388933807614590076687/12500000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "91621000",
+      "91707000"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:101052000",
+        "answer": 0.27603958592155964
+      },
+      {
+        "query": "factor:9500362000",
+        "answer": 1.6343653078328633
+      }
+    ],
+    "normalized_input_sha256": "ecc2d82206b60fbf1f1fd3aaf1bbb565caf13af35558cdbf689bc16469e28b76",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "71405020",
+      "71101150"
+    ],
+    "group": "71",
+    "observations": [
+      {
+        "query": "factor:103299000",
+        "answer": 0.31373232502730314
+      }
+    ],
+    "normalized_input_sha256": "42ca9f73d47c47e44e79c6ccf775e3386c63e80ed2ebb54f61f75a30cb206b81",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "21407110",
+      "21000110"
+    ],
+    "group": "21",
+    "observations": [],
+    "normalized_input_sha256": "63d815856f2f22ec5fbc2c09af1827b3c90b4f10beffe59db040a73573600ee2",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "13140900",
+      "13230120"
+    ],
+    "group": "13",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 5.6303725340228326
+      }
+    ],
+    "normalized_input_sha256": "21b9233c0bb2d4c2babfeb0a009528087cc0c1fc1b55c5e722ba25b29b65e6f0",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "93301060",
+      "93301190"
+    ],
+    "group": "93",
+    "observations": [
+      {
+        "query": "share:B:1",
+        "answer": 0.48205741626794263
+      },
+      {
+        "query": "factor:9500362000",
+        "answer": 0.225910269643585
+      }
+    ],
+    "normalized_input_sha256": "b5af6adc19b6bd7312f713c3e30b81aad6a9deb5ff30220fffcbe17bddaa1b2f",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "41107000",
+      "41420350"
+    ],
+    "group": "41",
+    "observations": [],
+    "normalized_input_sha256": "8dd037e7344bbad736b914d9583b2b9ae2b1d2bd114df22f63148dd5c124f1a1",
+    "numeric_ns": [
+      490900,
+      553100,
+      433900
+    ],
+    "generate_ns": [
+      647900,
+      430600,
+      381800
+    ],
+    "verify_ns": [
+      205000,
+      218300,
+      201600
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      417900,
+      428100,
+      373000
+    ],
+    "first_export_ns": 476200,
+    "proof_bytes": 360,
+    "proof_nodes": 3,
+    "proof_bound": "-401575972909815621/5000000000000000000"
+  },
+  {
+    "pair": [
+      "11111160",
+      "11830140"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "74e511726c70add0e5bebe6570d649278225cc2808e23a2949bf58c834af6b76",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "63115170",
+      "63115140"
+    ],
+    "group": "63",
+    "observations": [],
+    "normalized_input_sha256": "d73368046b8df2a5f51a8425bdb401a8cd5ba7f63b87921e1d9b8f5d99af4ee1",
+    "numeric_ns": [
+      569900,
+      583700,
+      625900
+    ],
+    "generate_ns": [
+      543700,
+      620600,
+      610300
+    ],
+    "verify_ns": [
+      243300,
+      253000,
+      254500
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      612400,
+      586200,
+      597600
+    ],
+    "first_export_ns": 693100,
+    "proof_bytes": 451,
+    "proof_nodes": 3,
+    "proof_bound": "-56298949731670011/500000000000000000"
+  },
+  {
+    "pair": [
+      "51501040",
+      "51303070"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "b8b35782d7fb2146561fe3f97e9427bd20c4af6e1642aa32e2e0588b4a71a911",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "81101010",
+      "81103040"
+    ],
+    "group": "81",
+    "observations": [],
+    "normalized_input_sha256": "a2dd03a8d60ad67ae30af1410477740d4ed3e81b7e06ddd2a3dc7e09c88ce25a",
+    "numeric_ns": [
+      859600,
+      901800,
+      844200
+    ],
+    "generate_ns": [
+      438500,
+      406000,
+      421900
+    ],
+    "verify_ns": [
+      249200,
+      247500,
+      233500
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      391000,
+      407000,
+      428600
+    ],
+    "first_export_ns": 457500,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-6093429774630825151/1000000000000000000"
+  },
+  {
+    "pair": [
+      "22210400",
+      "22107020"
+    ],
+    "group": "22",
+    "observations": [],
+    "normalized_input_sha256": "a3f15a18d959347fa58244f3ca10f18050fb004349930731cbc1a2e8d206fd64",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "27450180",
+      "27150350"
+    ],
+    "group": "27",
+    "observations": [
+      {
+        "query": "factor:8000161000",
+        "answer": 40.986256800035825
+      }
+    ],
+    "normalized_input_sha256": "ca6d10712953395bbc43b1016cd2ab729298234779bd03ff07ff07c8ac0fe668",
+    "numeric_ns": [
+      899100,
+      882900,
+      958400
+    ],
+    "generate_ns": [
+      466700,
+      445800,
+      474800
+    ],
+    "verify_ns": [
+      292300,
+      256900,
+      246600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      400300,
+      417200,
+      534400
+    ],
+    "first_export_ns": 482900,
+    "proof_bytes": 256,
+    "proof_nodes": 1,
+    "proof_bound": "-77471808590620123971/20000000000000000000"
+  },
+  {
+    "pair": [
+      "12210505",
+      "12220100"
+    ],
+    "group": "12",
+    "observations": [
+      {
+        "query": "factor:1400114000",
+        "answer": 1.9972541301821485
+      }
+    ],
+    "normalized_input_sha256": "e4904bc7518af2978a14df484cc24bc72c0a36fecf609efbfbc4f68f22ad6cc5",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "58160322",
+      "58160302"
+    ],
+    "group": "58",
+    "observations": [
+      {
+        "query": "factor:602255000",
+        "answer": 0.7461345557263328
+      },
+      {
+        "query": "factor:801375000",
+        "answer": 0.1853535948574748
+      }
+    ],
+    "normalized_input_sha256": "a88cef8b4729e23d52283eeb7b4c4adff19fdb52edb61a0f3c1f1e053f1d3c7b",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "53204800",
+      "53118300"
+    ],
+    "group": "53",
+    "observations": [
+      {
+        "query": "factor:7000145000",
+        "answer": 4.466678060289139
+      }
+    ],
+    "normalized_input_sha256": "81a7c45f7ed735273ba735db67c930bfce999d94fcd0ad399bd722b7c56df4fd",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "54202010",
+      "54338100"
+    ],
+    "group": "54",
+    "observations": [],
+    "normalized_input_sha256": "bd0b5a08bbedbe63e2983f05d992f3450e35c12a8901f45dd46486a3042eba9b",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14410300",
+      "14410400"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "7a40e572f07cf964a8337486eda7160241fb670c2d73482372563a7aea33d292",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24201520",
+      "24163110"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "01ab14caac59df48db73076242325c13bb3fed2132237044ee62261b5e978a0e",
+    "numeric_ns": [
+      545600,
+      494400,
+      500000
+    ],
+    "generate_ns": [
+      306800,
+      298100,
+      261100
+    ],
+    "verify_ns": [
+      176900,
+      175400,
+      182000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      266500,
+      255700,
+      255400
+    ],
+    "first_export_ns": 358400,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-56718463102605939/200000000000000000"
+  },
+  {
+    "pair": [
+      "75501010",
+      "75511020"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:802270000",
+        "answer": 1.1004253108106803
+      }
+    ],
+    "normalized_input_sha256": "d603114f6443f1f1f9e521218942f7e6ee89313a7263f38ec3c82adab6b86029",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "57323050",
+      "57127000"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1500323000",
+        "answer": 2.733580212655275
+      }
+    ],
+    "normalized_input_sha256": "1b0122baa801be92645c6b93f5cfc9f133e4c186801e150752cb9a1821ce85b8",
+    "numeric_ns": [
+      1073300,
+      1002400,
+      1191700
+    ],
+    "generate_ns": [
+      807200,
+      900000,
+      847600
+    ],
+    "verify_ns": [
+      346100,
+      352500,
+      348100
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      841100,
+      815900,
+      879100
+    ],
+    "first_export_ns": 908000,
+    "proof_bytes": 451,
+    "proof_nodes": 3,
+    "proof_bound": "-10736394978340063/1000000000000000000"
+  },
+  {
+    "pair": [
+      "56205050",
+      "56205150"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "share:A:2",
+        "answer": 0.14023840528899129
+      },
+      {
+        "query": "factor:1500323000",
+        "answer": 2.8700327420607987
+      }
+    ],
+    "normalized_input_sha256": "dac89dec7c600663c24cfc923ae1095c62d5f6edeb233266d42975102b0f21c7",
+    "numeric_ns": [
+      753900,
+      586200,
+      558400
+    ],
+    "generate_ns": [
+      355500,
+      324200,
+      279300
+    ],
+    "verify_ns": [
+      326800,
+      185800,
+      192800
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      364200,
+      268100,
+      253800
+    ],
+    "first_export_ns": 330700,
+    "proof_bytes": 189,
+    "proof_nodes": 1,
+    "proof_bound": "-315019370641402387815539025256677/1000000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "92301100",
+      "92101910"
+    ],
+    "group": "92",
+    "observations": [],
+    "normalized_input_sha256": "4506c5a7bfdfee80db8e603407d0e205492730133267e4b3336610fb9e0862ac",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "91745010",
+      "91510100"
+    ],
+    "group": "91",
+    "observations": [],
+    "normalized_input_sha256": "c120cab2dce622942ecc8e7db18aecb8ff079b8450b38e1a1f211acc5d647bd5",
+    "numeric_ns": [
+      1087600,
+      1165100,
+      1073400
+    ],
+    "generate_ns": [
+      425300,
+      467700,
+      448400
+    ],
+    "verify_ns": [
+      244700,
+      270200,
+      256800
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      403800,
+      498500,
+      424300
+    ],
+    "first_export_ns": 502700,
+    "proof_bytes": 233,
+    "proof_nodes": 1,
+    "proof_bound": "-12594023026832267819/1500000000000000000"
+  },
+  {
+    "pair": [
+      "71980200",
+      "71401020"
+    ],
+    "group": "71",
+    "observations": [
+      {
+        "query": "factor:2003128000",
+        "answer": 2.7938571559735
+      },
+      {
+        "query": "factor:600350000",
+        "answer": 1.2688738846132175
+      }
+    ],
+    "normalized_input_sha256": "ce6c8edf5a785fd96e80d5464772b832364878f59dccfeac49c107e4ae52d4d6",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "21000120",
+      "21401110"
+    ],
+    "group": "21",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 43.3851816910917
+      },
+      {
+        "query": "factor:3100047000",
+        "answer": 27.087935400278358
+      }
+    ],
+    "normalized_input_sha256": "da140cd1aec2f5b33a99de1b1b1860d8abd1bcb36749d0a5fa8e5854f32ccb54",
+    "numeric_ns": [
+      515700,
+      455700,
+      440000
+    ],
+    "generate_ns": [
+      273100,
+      223100,
+      258900
+    ],
+    "verify_ns": [
+      160000,
+      155300,
+      154100
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      222600,
+      228100,
+      235100
+    ],
+    "first_export_ns": 339900,
+    "proof_bytes": 248,
+    "proof_nodes": 1,
+    "proof_bound": "-24445869436220013/25000000000000000"
+  },
+  {
+    "pair": [
+      "13110110",
+      "13220245"
+    ],
+    "group": "13",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 50.63864539245048
+      }
+    ],
+    "normalized_input_sha256": "d5f33e3578721d16d492236b014569f168beb35a55d7c8b5e3da18b17f106f85",
+    "numeric_ns": [
+      1262100,
+      1270400,
+      1311300
+    ],
+    "generate_ns": [
+      396000,
+      607500,
+      438800
+    ],
+    "verify_ns": [
+      223000,
+      244200,
+      246100
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      396400,
+      416600,
+      427000
+    ],
+    "first_export_ns": 495900,
+    "proof_bytes": 220,
+    "proof_nodes": 1,
+    "proof_bound": "-1086467667375634291/1000000000000000000"
+  },
+  {
+    "pair": [
+      "93301200",
+      "93301450"
+    ],
+    "group": "93",
+    "observations": [],
+    "normalized_input_sha256": "6f9c3f9e2c97f5a7e3a92556f04d985c8568eb3e88403eb2099981378c049388",
+    "numeric_ns": [
+      871400,
+      816500,
+      793300
+    ],
+    "generate_ns": [
+      419200,
+      401500,
+      383100
+    ],
+    "verify_ns": [
+      232000,
+      223900,
+      215000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      408500,
+      381100,
+      374700
+    ],
+    "first_export_ns": 405000,
+    "proof_bytes": 217,
+    "proof_nodes": 1,
+    "proof_bound": "-1228603622240033547/1000000000000000000"
+  },
+  {
+    "pair": [
+      "41420200",
+      "41810250"
+    ],
+    "group": "41",
+    "observations": [
+      {
+        "query": "factor:600347000",
+        "answer": 1.762865303799402
+      }
+    ],
+    "normalized_input_sha256": "5f2882efd55257cf408f710743d58bbc8de0aebad878aecd6283e1f77e03a52e",
+    "numeric_ns": [
+      1109000,
+      1023800,
+      1082000
+    ],
+    "generate_ns": [
+      414700,
+      359700,
+      525700
+    ],
+    "verify_ns": [
+      251700,
+      242000,
+      253200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      403100,
+      362200,
+      384000
+    ],
+    "first_export_ns": 480800,
+    "proof_bytes": 225,
+    "proof_nodes": 1,
+    "proof_bound": "-8902895959343614769/30000000000000000000"
+  },
+  {
+    "pair": [
+      "11830260",
+      "11641020"
+    ],
+    "group": "11",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 35.4576816999277
+      }
+    ],
+    "normalized_input_sha256": "d69d77185ce7c9ad61c99806294af13688891f79401ae834e84e7059aa6744f4",
+    "numeric_ns": [
+      1090100,
+      1017900,
+      1044300
+    ],
+    "generate_ns": [
+      498200,
+      545600,
+      590500
+    ],
+    "verify_ns": [
+      267700,
+      277800,
+      297600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      488700,
+      500800,
+      488100
+    ],
+    "first_export_ns": 570100,
+    "proof_bytes": 224,
+    "proof_nodes": 1,
+    "proof_bound": "-2521333643469384303/2000000000000000000"
+  },
+  {
+    "pair": [
+      "63103140",
+      "63135630"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1202012000",
+        "answer": 0.28583601761671545
+      }
+    ],
+    "normalized_input_sha256": "a2b97e77a2bd53de23d5e89c65790b903edb7c11c118fbe056c6b89aa2552320",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "51108100",
+      "51166000"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "476135f3b826ae094e19fef1a47191416c08274d713df419ea5fc66991cc3f01",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "81203000",
+      "81204000"
+    ],
+    "group": "81",
+    "observations": [],
+    "normalized_input_sha256": "7d0b9f8b47aea8469e5d1b54c79858dcb5b792058f9f9c574f3d3e22de9d6227",
+    "numeric_ns": [
+      886300,
+      846200,
+      830500
+    ],
+    "generate_ns": [
+      361800,
+      388400,
+      393500
+    ],
+    "verify_ns": [
+      207000,
+      213000,
+      204600
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      368000,
+      400300,
+      358800
+    ],
+    "first_export_ns": 421500,
+    "proof_bytes": 253,
+    "proof_nodes": 1,
+    "proof_bound": "-13640764883162017163/3000000000000000000"
+  },
+  {
+    "pair": [
+      "22411000",
+      "22000120"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "1b27695c1f36c1d5757400c7e3d040a6d1b71f3c19925d0c52028d35f5223fad",
+    "numeric_ns": [
+      446900,
+      434600,
+      488900
+    ],
+    "generate_ns": [
+      257500,
+      248200,
+      254900
+    ],
+    "verify_ns": [
+      154900,
+      179000,
+      237200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      243100,
+      223200,
+      231900
+    ],
+    "first_export_ns": 283300,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-2053850763823293/10000000000000000"
+  },
+  {
+    "pair": [
+      "27336310",
+      "27420270"
+    ],
+    "group": "27",
+    "observations": [],
+    "normalized_input_sha256": "decba8ed057594d953cff53618e757d7f9bea4eafc8df30bf0c2d67388755ebe",
+    "numeric_ns": [
+      1387600,
+      1341000,
+      1401500
+    ],
+    "generate_ns": [
+      545400,
+      486700,
+      569900
+    ],
+    "verify_ns": [
+      269200,
+      257700,
+      266600
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      501200,
+      471800,
+      506300
+    ],
+    "first_export_ns": 551900,
+    "proof_bytes": 261,
+    "proof_nodes": 1,
+    "proof_bound": "-5253950702559312741/20000000000000000000"
+  },
+  {
+    "pair": [
+      "12110300",
+      "12350020"
+    ],
+    "group": "12",
+    "observations": [],
+    "normalized_input_sha256": "e3c1a01808bd9a36d449cb63534c6d6a097f60da81ebbab63215e39fe242b690",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "58105100",
+      "58164110"
+    ],
+    "group": "58",
+    "observations": [
+      {
+        "query": "factor:1500323000",
+        "answer": 0.3778493339118736
+      },
+      {
+        "query": "factor:1304178000",
+        "answer": 1.0732871377863582
+      }
+    ],
+    "normalized_input_sha256": "aa3412f9bca92979cb46be930e680354a17ad720ff9415e7bcd236cc91bab07d",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "53106500",
+      "53222010"
+    ],
+    "group": "53",
+    "observations": [],
+    "normalized_input_sha256": "c829256df82bccd0bf59f2ef0224f1079a6de64f7b4c1a729116df25768c6711",
+    "numeric_ns": [
+      1961800,
+      2011700,
+      2090200
+    ],
+    "generate_ns": [
+      560900,
+      517400,
+      602300
+    ],
+    "verify_ns": [
+      275800,
+      271700,
+      321000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      516600,
+      510100,
+      656500
+    ],
+    "first_export_ns": 627900,
+    "proof_bytes": 256,
+    "proof_nodes": 1,
+    "proof_bound": "-296985380568115329/5000000000000000000"
+  },
+  {
+    "pair": [
+      "54401080",
+      "54402080"
+    ],
+    "group": "54",
+    "observations": [
+      {
+        "query": "factor:9500265000",
+        "answer": 7.321725634254298
+      }
+    ],
+    "normalized_input_sha256": "36c51bc150e2ae00f2e6ab9f65f05e55a5934fe4decac1a71f6eeb26f74cb5fc",
+    "numeric_ns": [
+      1136900,
+      1016500,
+      1021800
+    ],
+    "generate_ns": [
+      421100,
+      405700,
+      414300
+    ],
+    "verify_ns": [
+      253300,
+      237900,
+      242400
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      434700,
+      426100,
+      377900
+    ],
+    "first_export_ns": 553800,
+    "proof_bytes": 254,
+    "proof_nodes": 1,
+    "proof_bound": "-34362652726752949/93750000000000000"
+  },
+  {
+    "pair": [
+      "14107250",
+      "14010100"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "6b34f740cb4b7eaba956ec068b7f79531c8a766fb33686bccf64a1e2d82a2a90",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24142200",
+      "24143220"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      },
+      {
+        "query": "factor:4000096000",
+        "answer": 3.090602566594046
+      }
+    ],
+    "normalized_input_sha256": "49162a5052313b515bfbf9d8af8f47c7536f657296fe3686ccbc060c79ee9866",
+    "numeric_ns": [
+      519800,
+      496700,
+      494600
+    ],
+    "generate_ns": [
+      284400,
+      252700,
+      304400
+    ],
+    "verify_ns": [
+      171900,
+      162000,
+      173900
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      237000,
+      257600,
+      270500
+    ],
+    "first_export_ns": 314100,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-2966713961070573/50000000000000000"
+  },
+  {
+    "pair": [
+      "75216253",
+      "75511100"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:902135000",
+        "answer": 0.6536460732892952
+      },
+      {
+        "query": "factor:1500127000",
+        "answer": 0.40320694676584257
+      }
+    ],
+    "normalized_input_sha256": "61763932d09f3c390e5f176c54a21a738cf82737d92bb3832b627e3ea6139440",
+    "numeric_ns": [
+      704400,
+      773700,
+      737300
+    ],
+    "generate_ns": [
+      378800,
+      452200,
+      420300
+    ],
+    "verify_ns": [
+      223000,
+      278600,
+      236700
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      373300,
+      426000,
+      390300
+    ],
+    "first_export_ns": 443100,
+    "proof_bytes": 252,
+    "proof_nodes": 1,
+    "proof_bound": "-1115358981241933633/10000000000000000000"
+  },
+  {
+    "pair": [
+      "57111000",
+      "57305170"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 67.34901642997026
+      }
+    ],
+    "normalized_input_sha256": "90874306a2b55ceb8fc6183fe9438bb3d03106d5b9b3f33bfb88ae8e524c8b29",
+    "numeric_ns": [
+      1136000,
+      1130600,
+      1144800
+    ],
+    "generate_ns": [
+      446000,
+      437900,
+      394700
+    ],
+    "verify_ns": [
+      251000,
+      262800,
+      246200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      382000,
+      379900,
+      399300
+    ],
+    "first_export_ns": 515200,
+    "proof_bytes": 262,
+    "proof_nodes": 1,
+    "proof_bound": "-10566280057765665707/4000000000000000000"
+  },
+  {
+    "pair": [
+      "56201010",
+      "56201210"
+    ],
+    "group": "56",
+    "observations": [],
+    "normalized_input_sha256": "e4ad011eceefaecbafa5f4fa46e085fcf5d18dd795aba1eefe25d823f3102a37",
+    "numeric_ns": [
+      481600,
+      445900,
+      480300
+    ],
+    "generate_ns": [
+      398000,
+      361100,
+      520900
+    ],
+    "verify_ns": [
+      183200,
+      174800,
+      187500
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      361900,
+      376600,
+      377900
+    ],
+    "first_export_ns": 433500,
+    "proof_bytes": 320,
+    "proof_nodes": 3,
+    "proof_bound": "-4571256746106973/250000000000000000"
+  },
+  {
+    "pair": [
+      "92130000",
+      "92301060"
+    ],
+    "group": "92",
+    "observations": [],
+    "normalized_input_sha256": "6a6e8dcf25102d3bbe4c548f63368c1ddf9c3b59478be740f3c6067a7cd1211e",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "91304010",
+      "91700010"
+    ],
+    "group": "91",
+    "observations": [],
+    "normalized_input_sha256": "f1aa4092d7c47be32bc743b9a4619ffd237b4ae5f20899a4afbd2bd06256e4bc",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "21101120",
+      "21304120"
+    ],
+    "group": "21",
+    "observations": [],
+    "normalized_input_sha256": "4315aa06e9d33d75a9678b44bfe1333db1c16898e2c7836115db0fdfd56a0747",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "13412000",
+      "13161630"
+    ],
+    "group": "13",
+    "observations": [],
+    "normalized_input_sha256": "c428f31c7ec4ec220a2816944181b893b11ab52960b0e852dfc5c72669309e17",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "11321200",
+      "11112120"
+    ],
+    "group": "11",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 56.14085977493444
+      }
+    ],
+    "normalized_input_sha256": "e926293d772ee55cd85a3ea2025d6194924ef6143eda76aafee3defd4c57e64a",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "63137110",
+      "63135130"
+    ],
+    "group": "63",
+    "observations": [],
+    "normalized_input_sha256": "9c5f70acd5c40c1f5b1278fa38d62f1733810b0f43d099e25c67f8b71c5a0f52",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "51503000",
+      "51105010"
+    ],
+    "group": "51",
+    "observations": [
+      {
+        "query": "share:B:3",
+        "answer": 0.013144496899009536
+      }
+    ],
+    "normalized_input_sha256": "dbe844a7112325b9ab437f4bf76a1297049988990e01582193b1c221723d6383",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "81103090",
+      "81103140"
+    ],
+    "group": "81",
+    "observations": [
+      {
+        "query": "factor:2001319000",
+        "answer": 1.5136810890202343
+      },
+      {
+        "query": "factor:9500186000",
+        "answer": 5.9859157956931694
+      }
+    ],
+    "normalized_input_sha256": "6c536773c6b315495637c83061c3f8952ca9434169e79d33406781abc5fb9c61",
+    "numeric_ns": [
+      1588800,
+      1624800,
+      1550500
+    ],
+    "generate_ns": [
+      12136800,
+      12144400,
+      11690900
+    ],
+    "verify_ns": [
+      2868400,
+      3161100,
+      2729000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      12222100,
+      12338900,
+      11752100
+    ],
+    "first_export_ns": 12005200,
+    "proof_bytes": 4973,
+    "proof_nodes": 47,
+    "proof_bound": "-91833504880969909/5000000000000000000"
+  },
+  {
+    "pair": [
+      "22101510",
+      "22107000"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "2a0b05b92503e12293d3410d3f62fd6647ed09526c4aa29ec85cd45d2c732a4a",
+    "numeric_ns": [
+      463700,
+      536800,
+      445600
+    ],
+    "generate_ns": [
+      260700,
+      270600,
+      258800
+    ],
+    "verify_ns": [
+      176700,
+      163300,
+      171800
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      210300,
+      351600,
+      250500
+    ],
+    "first_export_ns": 289200,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-6161552291469879/50000000000000000"
+  },
+  {
+    "pair": [
+      "27250520",
+      "27440130"
+    ],
+    "group": "27",
+    "observations": [
+      {
+        "query": "factor:8000160000",
+        "answer": 6.956550888327128
+      }
+    ],
+    "normalized_input_sha256": "123c2615e8be680bd5d51e2428f2aa04382e5b1ee3b23357f8fbab72a97e20a4",
+    "numeric_ns": [
+      1450500,
+      1581900,
+      1575400
+    ],
+    "generate_ns": [
+      427000,
+      549800,
+      476700
+    ],
+    "verify_ns": [
+      252300,
+      272700,
+      244300
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      400500,
+      550700,
+      416300
+    ],
+    "first_export_ns": 551800,
+    "proof_bytes": 222,
+    "proof_nodes": 1,
+    "proof_bound": "-1777097374764089683/800000000000000000"
+  },
+  {
+    "pair": [
+      "12110100",
+      "12210500"
+    ],
+    "group": "12",
+    "observations": [],
+    "normalized_input_sha256": "ab8e07ccd7c589ea76f30f34ca200976b880f29a2ee670f065bac1f01b46a88a",
+    "numeric_ns": [
+      916400,
+      1007500,
+      1040600
+    ],
+    "generate_ns": [
+      393900,
+      443200,
+      475500
+    ],
+    "verify_ns": [
+      218700,
+      243900,
+      271400
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      371600,
+      365400,
+      414500
+    ],
+    "first_export_ns": 450300,
+    "proof_bytes": 217,
+    "proof_nodes": 1,
+    "proof_bound": "-69288605897954779/125000000000000000"
+  },
+  {
+    "pair": [
+      "53260400",
+      "53420400"
+    ],
+    "group": "53",
+    "observations": [],
+    "normalized_input_sha256": "a96298ac7ebc4cb5ab8fd86390aef09c50f379a9ef64694d71d0db2c501e8b51",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "54205010",
+      "54339000"
+    ],
+    "group": "54",
+    "observations": [],
+    "normalized_input_sha256": "a48f14fa0a948cea55933fbcd25cbc64f8bb4c6ec99699176928cc1cbe15170a",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14204010",
+      "14109020"
+    ],
+    "group": "14",
+    "observations": [
+      {
+        "query": "share:A:2",
+        "answer": 0.165
+      },
+      {
+        "query": "share:B:2",
+        "answer": 0.3481
+      }
+    ],
+    "normalized_input_sha256": "4af17e4e7905160e4a86efef1c67dfa711b2392a26daa376ab8d2b31ae029fc2",
+    "numeric_ns": [
+      622700,
+      609900,
+      637800
+    ],
+    "generate_ns": [
+      2028100,
+      2033500,
+      2205700
+    ],
+    "verify_ns": [
+      585200,
+      616100,
+      636200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      1895900,
+      1810300,
+      1821300
+    ],
+    "first_export_ns": 2057500,
+    "proof_bytes": 1224,
+    "proof_nodes": 13,
+    "proof_bound": "-7924459429140694257/100000000000000000000"
+  },
+  {
+    "pair": [
+      "24140220",
+      "24201410"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "5e8d1a5dfb326aaa1a72e81bf7135688a343ad9cbb7cab6287483c16b9e4d12a",
+    "numeric_ns": [
+      574900,
+      552400,
+      454700
+    ],
+    "generate_ns": [
+      366200,
+      254800,
+      264700
+    ],
+    "verify_ns": [
+      194400,
+      180600,
+      172000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      264100,
+      273500,
+      264500
+    ],
+    "first_export_ns": 329900,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-357292213533610671/200000000000000000"
+  },
+  {
+    "pair": [
+      "75101000",
+      "75315110"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:602255000",
+        "answer": 0.34092880595132574
+      },
+      {
+        "query": "factor:600347000",
+        "answer": 0.6750923229262518
+      }
+    ],
+    "normalized_input_sha256": "58cc45b4be6d85fd731f213d3fa75d233e08f9fb5462074f7cafbc6896f12f08",
+    "numeric_ns": [
+      678600,
+      496900,
+      464800
+    ],
+    "generate_ns": [
+      265600,
+      300900,
+      285600
+    ],
+    "verify_ns": [
+      189700,
+      194600,
+      172900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      255700,
+      308700,
+      241300
+    ],
+    "first_export_ns": 350300,
+    "proof_bytes": 249,
+    "proof_nodes": 1,
+    "proof_bound": "-184069167825605777/5000000000000000000"
+  },
+  {
+    "pair": [
+      "57309100",
+      "57332050"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1400114000",
+        "answer": 3.8478784264663766
+      },
+      {
+        "query": "factor:1500233000",
+        "answer": 0.5806131283504284
+      }
+    ],
+    "normalized_input_sha256": "ed2e7f19f14c690e142c9f24578e92770df873bfb6475446d7855e5d655abef3",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "56113990",
+      "56102010"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:7000145000",
+        "answer": 4.946298066724678
+      }
+    ],
+    "normalized_input_sha256": "71c2937d1d9e290d3575c07356d2de5565a0449f520dba1ffa6b58c04b7e0d38",
+    "numeric_ns": [
+      628100,
+      604900,
+      739900
+    ],
+    "generate_ns": [
+      298000,
+      277200,
+      340700
+    ],
+    "verify_ns": [
+      181600,
+      172000,
+      210300
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      308600,
+      250400,
+      361600
+    ],
+    "first_export_ns": 341800,
+    "proof_bytes": 189,
+    "proof_nodes": 1,
+    "proof_bound": "-26432791378693063/156250000000000000"
+  },
+  {
+    "pair": [
+      "92306000",
+      "92306040"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 1.6343653078328633
+      }
+    ],
+    "normalized_input_sha256": "a81a0f7b276c6350441e4bcb3ccb3ccd6ef1a65456a1d294a7746c0f77ee3a32",
+    "numeric_ns": [
+      562200,
+      558400,
+      656500
+    ],
+    "generate_ns": [
+      265400,
+      381400,
+      317500
+    ],
+    "verify_ns": [
+      174900,
+      187800,
+      186100
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      266300,
+      272000,
+      291100
+    ],
+    "first_export_ns": 342800,
+    "proof_bytes": 190,
+    "proof_nodes": 1,
+    "proof_bound": "-783444991863662937/10000000000000000000"
+  },
+  {
+    "pair": [
+      "91501030",
+      "91760500"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500109000",
+        "answer": 12.141066122807324
+      }
+    ],
+    "normalized_input_sha256": "8d2fb20e2a020aa18aef355b9d6456eba7db34fb533a4b8fd9a5483f226c2117",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "21304110",
+      "21407120"
+    ],
+    "group": "21",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 43.3851816910917
+      },
+      {
+        "query": "factor:3100047000",
+        "answer": 27.087935400278358
+      }
+    ],
+    "normalized_input_sha256": "846c596e202a3207b1cf01e8cd0e4c9e2f7f875706916a1317f0a1de458d0c64",
+    "numeric_ns": [
+      578700,
+      439500,
+      433300
+    ],
+    "generate_ns": [
+      261000,
+      221300,
+      244300
+    ],
+    "verify_ns": [
+      150400,
+      153200,
+      151600
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      317700,
+      220600,
+      224200
+    ],
+    "first_export_ns": 402500,
+    "proof_bytes": 248,
+    "proof_nodes": 1,
+    "proof_bound": "-57040362017846697/12500000000000000"
+  },
+  {
+    "pair": [
+      "13220235",
+      "13161520"
+    ],
+    "group": "13",
+    "observations": [],
+    "normalized_input_sha256": "ff04f89e5693aad426e6b8fbd0aca61318e18e6d518ab0fa7fe8fb69568c8d61",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "11830810",
+      "11512500"
+    ],
+    "group": "11",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 25.2606846541641
+      }
+    ],
+    "normalized_input_sha256": "86544bb6ac034e6b9cfaceec23bf0f84ef2318d0dbe5c77312b9e159b6e97dd6",
+    "numeric_ns": [
+      1960600,
+      2068900,
+      2025800
+    ],
+    "generate_ns": [
+      673300,
+      732700,
+      578700
+    ],
+    "verify_ns": [
+      312900,
+      327000,
+      308700
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      585700,
+      597900,
+      606400
+    ],
+    "first_export_ns": 659000,
+    "proof_bytes": 258,
+    "proof_nodes": 1,
+    "proof_bound": "-792247494896538863/1000000000000000000"
+  },
+  {
+    "pair": [
+      "63115120",
+      "63223130"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1307359000",
+        "answer": 0.3161973919055527
+      },
+      {
+        "query": "factor:1201090000",
+        "answer": 0.39407864447543584
+      }
+    ],
+    "normalized_input_sha256": "79897f1a0a3f89a38122dedb30f8dc3310534e9a4c5fbd6dee20fe0c24b33e9e",
+    "numeric_ns": [
+      721600,
+      698900,
+      594000
+    ],
+    "generate_ns": [
+      355800,
+      302900,
+      330400
+    ],
+    "verify_ns": [
+      216400,
+      211300,
+      229000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      362300,
+      291400,
+      341800
+    ],
+    "first_export_ns": 364500,
+    "proof_bytes": 191,
+    "proof_nodes": 1,
+    "proof_bound": "-138238586319225671/5000000000000000000"
+  },
+  {
+    "pair": [
+      "51157000",
+      "51320020"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "b93509a637985850eaab7331d7f4d6b25df0fb4fb9366dd8678a2258396fcda6",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "22701010",
+      "22401010"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "3eed74aeaa626f2fca51755fb55d18153348c6e2ac80076e70a3602d3ae4fc94",
+    "numeric_ns": [
+      478900,
+      444800,
+      444900
+    ],
+    "generate_ns": [
+      267500,
+      248500,
+      222300
+    ],
+    "verify_ns": [
+      157000,
+      161900,
+      147300
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      233500,
+      212400,
+      207000
+    ],
+    "first_export_ns": 315800,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-14376955346763051/50000000000000000"
+  },
+  {
+    "pair": [
+      "27311420",
+      "27416500"
+    ],
+    "group": "27",
+    "observations": [],
+    "normalized_input_sha256": "47b5847247d02619ff64e90370b3a1cbf0275b500cb4b942e7f3475fe02b2237",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "12220000",
+      "12310370"
+    ],
+    "group": "12",
+    "observations": [
+      {
+        "query": "factor:1400114000",
+        "answer": 1.9972541301821485
+      }
+    ],
+    "normalized_input_sha256": "c7a4087f2935c9fa0be309a129ccbec2f43a72cbb49cd3209f8ec0eee3b2b1bc",
+    "numeric_ns": [
+      866400,
+      813700,
+      777400
+    ],
+    "generate_ns": [
+      331000,
+      358600,
+      352400
+    ],
+    "verify_ns": [
+      202300,
+      243100,
+      231300
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      329600,
+      372900,
+      314300
+    ],
+    "first_export_ns": 392700,
+    "proof_bytes": 221,
+    "proof_nodes": 1,
+    "proof_bound": "-563556979928126233/3000000000000000000"
+  },
+  {
+    "pair": [
+      "53307050",
+      "53200100"
+    ],
+    "group": "53",
+    "observations": [
+      {
+        "query": "factor:7000145000",
+        "answer": 5.089466240353106
+      }
+    ],
+    "normalized_input_sha256": "642f146660b0d42d94b0ac34d4320806615f9960d2e3a9817ad408dc2dfa9dc8",
+    "numeric_ns": [
+      1755800,
+      1883800,
+      1711400
+    ],
+    "generate_ns": [
+      5090000,
+      5070500,
+      5111400
+    ],
+    "verify_ns": [
+      1378400,
+      1290200,
+      1301200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      4957000,
+      4928800,
+      4904100
+    ],
+    "first_export_ns": 5112200,
+    "proof_bytes": 2102,
+    "proof_nodes": 19,
+    "proof_bound": "-208750084260078891/10000000000000000000"
+  },
+  {
+    "pair": [
+      "54325050",
+      "54001000"
+    ],
+    "group": "54",
+    "observations": [],
+    "normalized_input_sha256": "70f2d9de1ac9a46f5ca60050adac3a09e0d1e50003136ec1a2d44bcfc4ad883a",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14102010",
+      "14104010"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "764cea97e9f777b10817e8b36ec223a5b47069969dfcd0666c88a85da7fb7718",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24201220",
+      "24102000"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "184db7fe0eaeba33e8b9ff5a7295e74ef7b18970935586d3e642507813b8f9a5",
+    "numeric_ns": [
+      622300,
+      566600,
+      667500
+    ],
+    "generate_ns": [
+      314300,
+      313900,
+      292800
+    ],
+    "verify_ns": [
+      200300,
+      203400,
+      206200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      307800,
+      292600,
+      274600
+    ],
+    "first_export_ns": 397700,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-156909713246274183/200000000000000000"
+  },
+  {
+    "pair": [
+      "75216050",
+      "75302040"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:601043000",
+        "answer": 1.2714085198167289
+      },
+      {
+        "query": "factor:1500127000",
+        "answer": 1.0959200442524748
+      }
+    ],
+    "normalized_input_sha256": "988fc6e6f02cb2e678a370c3c1486eef7ddf249e40cc57948b2da9fcbb596aa3",
+    "numeric_ns": [
+      597800,
+      594300,
+      960200
+    ],
+    "generate_ns": [
+      354700,
+      303000,
+      432600
+    ],
+    "verify_ns": [
+      205300,
+      197400,
+      259700
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      315700,
+      298800,
+      337500
+    ],
+    "first_export_ns": 381100,
+    "proof_bytes": 249,
+    "proof_nodes": 1,
+    "proof_bound": "-64649808578445973/1000000000000000000"
+  },
+  {
+    "pair": [
+      "57137000",
+      "57341000"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.4434285489872386
+      }
+    ],
+    "normalized_input_sha256": "389260e9023ce68d9113528c789c3ecf5fa2354740b32b46cf1146ec73847d99",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "56112000",
+      "56103010"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:7000145000",
+        "answer": 2.5089196440470647
+      },
+      {
+        "query": "factor:401355000",
+        "answer": 0.25154476394500785
+      }
+    ],
+    "normalized_input_sha256": "f57957dfafae4c12ea0dc0b4bdbd9522791d23c6b1552121a3ad8babb099c9b9",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "92121020",
+      "92306030"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "share:A:3",
+        "answer": 0.009054166501565162
+      }
+    ],
+    "normalized_input_sha256": "4788aece47b9acabaf8d4b8137573774965821c304e5de16bf9a1084f0363d90",
+    "numeric_ns": [
+      733400,
+      934600,
+      807100
+    ],
+    "generate_ns": [
+      395300,
+      369400,
+      402600
+    ],
+    "verify_ns": [
+      229100,
+      305100,
+      288600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      351100,
+      339700,
+      408800
+    ],
+    "first_export_ns": 418100,
+    "proof_bytes": 160,
+    "proof_nodes": 1,
+    "proof_bound": "-175370016795632591/50000000000000000000"
+  },
+  {
+    "pair": [
+      "91101000",
+      "91734400"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500109000",
+        "answer": 19.223193904414877
+      }
+    ],
+    "normalized_input_sha256": "4d57e7b23a82502b3fb648b1eaa3349d21f89fa23c1ffeebafe8f86d7198956b",
+    "numeric_ns": [
+      1539200,
+      1646700,
+      1060600
+    ],
+    "generate_ns": [
+      353500,
+      453800,
+      377900
+    ],
+    "verify_ns": [
+      217600,
+      294000,
+      217200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      343900,
+      491100,
+      351300
+    ],
+    "first_export_ns": 415500,
+    "proof_bytes": 219,
+    "proof_nodes": 1,
+    "proof_bound": "-967279676419951163/1000000000000000000"
+  },
+  {
+    "pair": [
+      "21501360",
+      "21417110"
+    ],
+    "group": "21",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 43.3851816910917
+      },
+      {
+        "query": "factor:3100047000",
+        "answer": 23.505684926525284
+      }
+    ],
+    "normalized_input_sha256": "4e5ef9231b63c1d5ce451758b34f0c1109dc69cea55615383c2a9b5291c237de",
+    "numeric_ns": [
+      505800,
+      500500,
+      588700
+    ],
+    "generate_ns": [
+      296600,
+      291400,
+      273200
+    ],
+    "verify_ns": [
+      179800,
+      199400,
+      172100
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      237800,
+      255700,
+      257900
+    ],
+    "first_export_ns": 315900,
+    "proof_bytes": 249,
+    "proof_nodes": 1,
+    "proof_bound": "-347281922355149389/100000000000000000"
+  },
+  {
+    "pair": [
+      "13210410",
+      "13120810"
+    ],
+    "group": "13",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 35.4576816999277
+      }
+    ],
+    "normalized_input_sha256": "139fcd89efbf3fa64216a31dbde1740e1aea41942e7513e5514c119bea7a7f1a",
+    "numeric_ns": [
+      1470100,
+      1677800,
+      1459100
+    ],
+    "generate_ns": [
+      484300,
+      442700,
+      501200
+    ],
+    "verify_ns": [
+      264300,
+      286000,
+      283000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      434000,
+      444900,
+      510200
+    ],
+    "first_export_ns": 525300,
+    "proof_bytes": 227,
+    "proof_nodes": 1,
+    "proof_bound": "-1483385893459470091/3000000000000000000"
+  },
+  {
+    "pair": [
+      "11836000",
+      "11830900"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "29ceb8eaedc86a0b9ba696d5379e43fe1ad23abb08271cbe2dcff07e50aedc79",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "63141110",
+      "63311130"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:2403281000",
+        "answer": 2.4690218952370735
+      }
+    ],
+    "normalized_input_sha256": "6d31d3051e6180b7894bdd3bb05e113890ab1be72d7e82635ed235ef9af51f7a",
+    "numeric_ns": [
+      2578900,
+      2697600,
+      2240300
+    ],
+    "generate_ns": [
+      830200,
+      831600,
+      1113900
+    ],
+    "verify_ns": [
+      383300,
+      524500,
+      579000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      698700,
+      650400,
+      785500
+    ],
+    "first_export_ns": 838500,
+    "proof_bytes": 259,
+    "proof_nodes": 1,
+    "proof_bound": "-8816469758695673/2000000000000000000"
+  },
+  {
+    "pair": [
+      "51154550",
+      "51158100"
+    ],
+    "group": "51",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 0.904010862321149
+      },
+      {
+        "query": "share:B:2",
+        "answer": 0.004609514260249555
+      }
+    ],
+    "normalized_input_sha256": "5b82fe8d6a46204b1fc6f4b61fc55d086e6e82e13277145b6c18d5001acdc648",
+    "numeric_ns": [
+      1330100,
+      1057100,
+      1354600
+    ],
+    "generate_ns": [
+      630400,
+      499600,
+      852600
+    ],
+    "verify_ns": [
+      391300,
+      278600,
+      467300
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      803200,
+      498000,
+      716500
+    ],
+    "first_export_ns": 710200,
+    "proof_bytes": 252,
+    "proof_nodes": 1,
+    "proof_bound": "-2025923475207384522357642397513/250000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "22000100",
+      "22400110"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "43268999ab88b6458347761e4450ec95e94b2ad73ac8aa78e3eb10198fd45980",
+    "numeric_ns": [
+      602300,
+      542900,
+      696000
+    ],
+    "generate_ns": [
+      340400,
+      366800,
+      328500
+    ],
+    "verify_ns": [
+      199500,
+      173900,
+      189900
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      222600,
+      290200,
+      275400
+    ],
+    "first_export_ns": 315000,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-2053850763823293/50000000000000000"
+  },
+  {
+    "pair": [
+      "27420110",
+      "27410250"
+    ],
+    "group": "27",
+    "observations": [],
+    "normalized_input_sha256": "325285ce4b2ce3cb17be89970fae4dced4ed7887afd1fcfa2710aa2d39c28349",
+    "numeric_ns": [
+      1620000,
+      1761600,
+      1620000
+    ],
+    "generate_ns": [
+      573500,
+      620700,
+      536800
+    ],
+    "verify_ns": [
+      310000,
+      301900,
+      320300
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      533600,
+      545500,
+      500900
+    ],
+    "first_export_ns": 588300,
+    "proof_bytes": 259,
+    "proof_nodes": 1,
+    "proof_bound": "-9969315244006269951/2500000000000000000"
+  },
+  {
+    "pair": [
+      "53222100",
+      "53101100"
+    ],
+    "group": "53",
+    "observations": [
+      {
+        "query": "factor:7000146000",
+        "answer": 4.352191458424846
+      }
+    ],
+    "normalized_input_sha256": "b62f42cd7dfb43b80c6aa60e66498923d581219a926fc8a80017de9ea847b9b8",
+    "numeric_ns": [
+      1044900,
+      1098500,
+      1006900
+    ],
+    "generate_ns": [
+      1060400,
+      935200,
+      1035000
+    ],
+    "verify_ns": [
+      380300,
+      343400,
+      334100
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      923600,
+      945100,
+      935000
+    ],
+    "first_export_ns": 990000,
+    "proof_bytes": 423,
+    "proof_nodes": 3,
+    "proof_bound": "-369722865730535483/1875000000000000000"
+  },
+  {
+    "pair": [
+      "54408040",
+      "54301000"
+    ],
+    "group": "54",
+    "observations": [],
+    "normalized_input_sha256": "27e5122bb6471bb7f55bb644f115560ddd429153efb4ac76184c449852c4039f",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14010000",
+      "14108420"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "d4f86e77a03d9cc9c4ff31e615217b5326378ad2dca2de374d399fabbc745dfe",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24203000",
+      "24150200"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "4194bcc88b015ce1495b3c67d8a63df48b754687d66a76b30827b4d86e750328",
+    "numeric_ns": [
+      840700,
+      595300,
+      568400
+    ],
+    "generate_ns": [
+      371100,
+      296900,
+      320600
+    ],
+    "verify_ns": [
+      221500,
+      188900,
+      195900
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      285700,
+      311800,
+      298600
+    ],
+    "first_export_ns": 369000,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-41401067663621661/40000000000000000"
+  },
+  {
+    "pair": [
+      "75340140",
+      "75143200"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:2100228000",
+        "answer": 1.7510418467754993
+      },
+      {
+        "query": "factor:601043000",
+        "answer": 1.5838409493063108
+      }
+    ],
+    "normalized_input_sha256": "0c36c600ec9a991306f1aa72d27b5af427bac2933c6ed275103f4ec37b88ce8c",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "57144000",
+      "57410000"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 1.3572137550844783
+      },
+      {
+        "query": "factor:1500401000",
+        "answer": 0.4434285489872386
+      }
+    ],
+    "normalized_input_sha256": "f6f336fe15500918f95168613fd8795663b256845149ad80bbbfa5ebb1f56b0b",
+    "numeric_ns": [
+      828300,
+      810000,
+      960900
+    ],
+    "generate_ns": [
+      439200,
+      417600,
+      541500
+    ],
+    "verify_ns": [
+      224700,
+      234800,
+      261900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      370700,
+      379900,
+      391600
+    ],
+    "first_export_ns": 479600,
+    "proof_bytes": 256,
+    "proof_nodes": 1,
+    "proof_bound": "-26153507557240473/500000000000000000"
+  },
+  {
+    "pair": [
+      "56205010",
+      "56114000"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:1500323000",
+        "answer": 2.8700327420607987
+      }
+    ],
+    "normalized_input_sha256": "4b37282b02f5ba02e7848d93813f0a4927ba5ad2743969f2fb1706ad4a28d295",
+    "numeric_ns": [
+      515700,
+      626300,
+      595400
+    ],
+    "generate_ns": [
+      377300,
+      327300,
+      316100
+    ],
+    "verify_ns": [
+      194700,
+      179600,
+      193900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      255600,
+      283200,
+      311700
+    ],
+    "first_export_ns": 337500,
+    "proof_bytes": 183,
+    "proof_nodes": 1,
+    "proof_bound": "-145338535969663989/200000000000000000"
+  },
+  {
+    "pair": [
+      "92101500",
+      "92560100"
+    ],
+    "group": "92",
+    "observations": [],
+    "normalized_input_sha256": "a1045c13d6889436a2b602fb0fdee6751eb37e91f20b43969b06530748323357",
+    "numeric_ns": [
+      650500,
+      582200,
+      527800
+    ],
+    "generate_ns": [
+      261800,
+      303800,
+      270800
+    ],
+    "verify_ns": [
+      160500,
+      198900,
+      174400
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      241700,
+      300400,
+      264800
+    ],
+    "first_export_ns": 287600,
+    "proof_bytes": 156,
+    "proof_nodes": 1,
+    "proof_bound": "-139682720141507/50000000000000000"
+  },
+  {
+    "pair": [
+      "91101020",
+      "91709000"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500109000",
+        "answer": 18.22768135877827
+      }
+    ],
+    "normalized_input_sha256": "339ca7d6da7682b02c6f25b644e75d359cafded44ae1cc4074a0ab132c8fafaf",
+    "numeric_ns": [
+      1429900,
+      1158700,
+      1007900
+    ],
+    "generate_ns": [
+      515100,
+      427300,
+      372000
+    ],
+    "verify_ns": [
+      223300,
+      237600,
+      216800
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      351900,
+      451100,
+      363400
+    ],
+    "first_export_ns": 442300,
+    "proof_bytes": 217,
+    "proof_nodes": 1,
+    "proof_bound": "-108755791136061453/1000000000000000000"
+  },
+  {
+    "pair": [
+      "21101130",
+      "21500100"
+    ],
+    "group": "21",
+    "observations": [],
+    "normalized_input_sha256": "aa5fbcd1e07035c1e7d4f2b1dcccd39d1522e70c11db2bba5f805b1e6d57f09c",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "13252200",
+      "13210300"
+    ],
+    "group": "13",
+    "observations": [],
+    "normalized_input_sha256": "4c863e177a41d06bc647be0a30f1760c3e3d9a9d73599c197d93fabc7fe97d05",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "11830200",
+      "11514500"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "20cf4c0d6bcfa396ce937842e21c785075a83b4ff826fd772d51d0fdcc6dc265",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "63223600",
+      "63143170"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1307359000",
+        "answer": 0.898638293174512
+      },
+      {
+        "query": "factor:1203285000",
+        "answer": 0.35030597574825295
+      }
+    ],
+    "normalized_input_sha256": "d99a92b7bf773b513b99ad654fdef7621a714cfeec43af7deeacc03902cebc03",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "51119040",
+      "51107010"
+    ],
+    "group": "51",
+    "observations": [
+      {
+        "query": "factor:7000145000",
+        "answer": 4.466678060289139
+      }
+    ],
+    "normalized_input_sha256": "1aa507fd14c286ada4490281b27949dfe635b4655ddaf94e8bbdbadf31ab5a50",
+    "numeric_ns": [
+      1134000,
+      1015100,
+      1067100
+    ],
+    "generate_ns": [
+      1508700,
+      1522000,
+      1643500
+    ],
+    "verify_ns": [
+      523200,
+      533800,
+      531100
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      1495900,
+      1643900,
+      1535800
+    ],
+    "first_export_ns": 1618600,
+    "proof_bytes": 880,
+    "proof_nodes": 7,
+    "proof_bound": "-18317579273907703/375000000000000000"
+  },
+  {
+    "pair": [
+      "22311020",
+      "22311500"
+    ],
+    "group": "22",
+    "observations": [],
+    "normalized_input_sha256": "b98cb400a7ef7e3578724c49d873d5bf153a3d5c1940263fc6f81a7e5db7d505",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "27446310",
+      "27420520"
+    ],
+    "group": "27",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 4.3502733735079735
+      }
+    ],
+    "normalized_input_sha256": "8638ba96125a1e73be4ea56d8eebc5f37394955fc6954a0785208a8ac1856642",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "53101200",
+      "53305080"
+    ],
+    "group": "53",
+    "observations": [
+      {
+        "query": "factor:7000146000",
+        "answer": 5.089466240353106
+      }
+    ],
+    "normalized_input_sha256": "cccf4791f0713e5c2b90e536383dc6766613723b9be5586f94c89eb016b32712",
+    "numeric_ns": [
+      1536000,
+      1482400,
+      1432700
+    ],
+    "generate_ns": [
+      475200,
+      517600,
+      601500
+    ],
+    "verify_ns": [
+      278800,
+      272700,
+      314600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      461900,
+      505700,
+      469300
+    ],
+    "first_export_ns": 556400,
+    "proof_bytes": 216,
+    "proof_nodes": 1,
+    "proof_bound": "-17925775744157809/200000000000000000"
+  },
+  {
+    "pair": [
+      "54402600",
+      "54430010"
+    ],
+    "group": "54",
+    "observations": [],
+    "normalized_input_sha256": "8a5e94cc5c540276d74565a20a813c1eadf2a145d1819171d13565137ecbc6d3",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14131500",
+      "14104400"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "db3f726cdcf4d577a1c861b98fefe188ead0b75d42e6097668cf5cf618f4d307",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24133220",
+      "24201030"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:5000382000",
+        "answer": 1.4966025010150115
+      },
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "cc644d064e1ddd5539f7d26dd6fde767564ac1f3dffadf1ad6cd6ac68555c492",
+    "numeric_ns": [
+      611700,
+      698000,
+      717100
+    ],
+    "generate_ns": [
+      291100,
+      343900,
+      474500
+    ],
+    "verify_ns": [
+      193200,
+      231000,
+      253700
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      273000,
+      477100,
+      310600
+    ],
+    "first_export_ns": 372900,
+    "proof_bytes": 253,
+    "proof_nodes": 1,
+    "proof_bound": "-941819725454788177/250000000000000000"
+  },
+  {
+    "pair": [
+      "75302020",
+      "75315310"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:602255000",
+        "answer": 0.21663477190411776
+      },
+      {
+        "query": "factor:601043000",
+        "answer": 0.8030015711723294
+      }
+    ],
+    "normalized_input_sha256": "a5d317d9cb37af6d8a572c88a2d53425eb2aa4765656efd83a1a1a2ee1c55b7c",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "57305210",
+      "57327450"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1500231000",
+        "answer": 0.5291518484135445
+      }
+    ],
+    "normalized_input_sha256": "3eb54385e5a1182787110c59900ec18fec0215a9f88b6a2efa180f1b5d7440bc",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "56202970",
+      "56205000"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:1500323000",
+        "answer": 0.8269364159568173
+      }
+    ],
+    "normalized_input_sha256": "c7dd44f2e38d8deea010862fa5e15bf7e358941f73321fc757d1401d84375551",
+    "numeric_ns": [
+      549000,
+      437900,
+      436000
+    ],
+    "generate_ns": [
+      284000,
+      250300,
+      243000
+    ],
+    "verify_ns": [
+      176000,
+      158000,
+      151300
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      324800,
+      250400,
+      220800
+    ],
+    "first_export_ns": 285200,
+    "proof_bytes": 186,
+    "proof_nodes": 1,
+    "proof_bound": "-167197109307168273/1000000000000000000"
+  },
+  {
+    "pair": [
+      "92193000",
+      "92302500"
+    ],
+    "group": "92",
+    "observations": [],
+    "normalized_input_sha256": "ee7fbcfcf35c48fc4ce479f6ce609f6a09f871660dc9d953bbaa92fa29c23165",
+    "numeric_ns": [
+      1108800,
+      965700,
+      1163500
+    ],
+    "generate_ns": [
+      373600,
+      368600,
+      338700
+    ],
+    "verify_ns": [
+      252700,
+      225800,
+      213200
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      346700,
+      338000,
+      322200
+    ],
+    "first_export_ns": 403200,
+    "proof_bytes": 184,
+    "proof_nodes": 1,
+    "proof_bound": "-23928538997177607/125000000000000000"
+  },
+  {
+    "pair": [
+      "91703020",
+      "91760700"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "share:A:4",
+        "answer": 0.07960919273978721
+      }
+    ],
+    "normalized_input_sha256": "784046e5f295e31a8c4c316eda4a09947dafa122cccef48265837e2a910640aa",
+    "numeric_ns": [
+      716200,
+      776300,
+      705300
+    ],
+    "generate_ns": [
+      1104000,
+      976400,
+      1143400
+    ],
+    "verify_ns": [
+      408100,
+      378600,
+      393200
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      956100,
+      1003600,
+      991500
+    ],
+    "first_export_ns": 1050800,
+    "proof_bytes": 534,
+    "proof_nodes": 5,
+    "proof_bound": "-71863261522739298184588075433161/1000000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "21602010",
+      "21501300"
+    ],
+    "group": "21",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 43.3851816910917
+      }
+    ],
+    "normalized_input_sha256": "7317e460db2936898052fa847ad1a1082cd9fbec593e1049e42a303c027e1368",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "13210280",
+      "13110210"
+    ],
+    "group": "13",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 53.23349014080007
+      }
+    ],
+    "normalized_input_sha256": "c51d6dc018d60d20e12ccd591104c1f63dff4c65e5d70357d57f6102010c058a",
+    "numeric_ns": [
+      1140600,
+      1047400,
+      1264300
+    ],
+    "generate_ns": [
+      476200,
+      492400,
+      434900
+    ],
+    "verify_ns": [
+      275100,
+      245700,
+      235300
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      537300,
+      442300,
+      437400
+    ],
+    "first_export_ns": 770800,
+    "proof_bytes": 221,
+    "proof_nodes": 1,
+    "proof_bound": "-1135341083369835233/1000000000000000000"
+  },
+  {
+    "pair": [
+      "11811000",
+      "11115100"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "2751e1d1bbd5b47c9c3c876cdb0c2c373947e35fad732d0317751c4ed4404662",
+    "numeric_ns": [
+      520000,
+      501800,
+      608800
+    ],
+    "generate_ns": [
+      308400,
+      272400,
+      318200
+    ],
+    "verify_ns": [
+      163800,
+      154300,
+      172900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      258300,
+      262700,
+      284400
+    ],
+    "first_export_ns": 327300,
+    "proof_bytes": 251,
+    "proof_nodes": 1,
+    "proof_bound": "-3140483127557780423/500000000000000000"
+  },
+  {
+    "pair": [
+      "63137150",
+      "63137170"
+    ],
+    "group": "63",
+    "observations": [],
+    "normalized_input_sha256": "031f625cd3eb89ac48769d56096bab913648c1c39ee1c348d8090f5d88318469",
+    "numeric_ns": [
+      575500,
+      605900,
+      619800
+    ],
+    "generate_ns": [
+      558900,
+      668400,
+      601400
+    ],
+    "verify_ns": [
+      235600,
+      241800,
+      256200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      552700,
+      599700,
+      600400
+    ],
+    "first_export_ns": 611700,
+    "proof_bytes": 455,
+    "proof_nodes": 3,
+    "proof_bound": "-34737637629216411/1000000000000000000"
+  },
+  {
+    "pair": [
+      "51300140",
+      "51320010"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "e067f8753882764372b1fb94d5045968c2589c764138588cb00cea379b9c9336",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "22210300",
+      "22101110"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "edc0fe69ce85d632c76ac759776efeb1b7d45ff025d0b0a8b55de2f1113d6f5d",
+    "numeric_ns": [
+      441900,
+      431200,
+      452000
+    ],
+    "generate_ns": [
+      251300,
+      224900,
+      292500
+    ],
+    "verify_ns": [
+      151300,
+      155100,
+      151900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      212400,
+      208700,
+      228600
+    ],
+    "first_export_ns": 302300,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-2053850763823293/12500000000000000"
+  },
+  {
+    "pair": [
+      "27420010",
+      "27150210"
+    ],
+    "group": "27",
+    "observations": [
+      {
+        "query": "factor:8000160000",
+        "answer": 6.617456654763673
+      }
+    ],
+    "normalized_input_sha256": "85c522aae29499316ff5545a868d22252f679efad570f69409cf3d4d056cd2d4",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "54210010",
+      "54403070"
+    ],
+    "group": "54",
+    "observations": [
+      {
+        "query": "factor:1500126000",
+        "answer": 0.2963594991114205
+      }
+    ],
+    "normalized_input_sha256": "edb3a4bddffab135c523877842b5971d97b0a53050d46443e2715d71835d8a9b",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "14120010",
+      "14131000"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "95f49ea9d676790016aed39e4f5b0c94820bcc3e0484146f9460895846589c99",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24201330",
+      "24132220"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:5000382000",
+        "answer": 1.4966025010150115
+      },
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "8eb96f86355822a09858809f210e00ae2ceba423b0b432a11108eb94529d4208",
+    "numeric_ns": [
+      660500,
+      558400,
+      591700
+    ],
+    "generate_ns": [
+      323200,
+      338800,
+      359400
+    ],
+    "verify_ns": [
+      205900,
+      205500,
+      224400
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      303400,
+      324000,
+      285800
+    ],
+    "first_export_ns": 381800,
+    "proof_bytes": 253,
+    "proof_nodes": 1,
+    "proof_bound": "-1858768239552899773/500000000000000000"
+  },
+  {
+    "pair": [
+      "75302045",
+      "75221022"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:601043000",
+        "answer": 0.8030015711723294
+      }
+    ],
+    "normalized_input_sha256": "d4345d887789d458897a005d1169bdef231374dfe499b592bb137d9f705e99e7",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "57325000",
+      "57407110"
+    ],
+    "group": "57",
+    "observations": [],
+    "normalized_input_sha256": "7b8f4ed74b0cf924e572f9548c372b15351bcd36ade5557a67c460b2c3f32553",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "56201081",
+      "56207190"
+    ],
+    "group": "56",
+    "observations": [],
+    "normalized_input_sha256": "22e773665184b4e5a67ce3802f85fd20e34d55420600d63bc68b2b121ca75a11",
+    "numeric_ns": [
+      889800,
+      881800,
+      811900
+    ],
+    "generate_ns": [
+      300800,
+      360500,
+      322700
+    ],
+    "verify_ns": [
+      195100,
+      215800,
+      198900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      295600,
+      359800,
+      301000
+    ],
+    "first_export_ns": 360900,
+    "proof_bytes": 185,
+    "proof_nodes": 1,
+    "proof_bound": "-419407511119973/8000000000000000"
+  },
+  {
+    "pair": [
+      "92162000",
+      "92550040"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "factor:1400114000",
+        "answer": 3.980321815548579
+      },
+      {
+        "query": "factor:9500116000",
+        "answer": 20.233175243548146
+      }
+    ],
+    "normalized_input_sha256": "999d353a187bc33e5159c5092d043971cdc6e313035ffc0936aa6974debee6b1",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "91705200",
+      "91705060"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500109000",
+        "answer": 17.339180471022935
+      }
+    ],
+    "normalized_input_sha256": "4ea03bd6745f0cc7909b142ae846d266e6e5ab5e46f27c2f8d80ee13c90b6967",
+    "numeric_ns": [
+      1084100,
+      1075800,
+      1071800
+    ],
+    "generate_ns": [
+      430900,
+      415600,
+      428900
+    ],
+    "verify_ns": [
+      228500,
+      216700,
+      247000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      380400,
+      382600,
+      423100
+    ],
+    "first_export_ns": 459800,
+    "proof_bytes": 220,
+    "proof_nodes": 1,
+    "proof_bound": "-78946632844530227/2500000000000000000"
+  },
+  {
+    "pair": [
+      "21501350",
+      "21401000"
+    ],
+    "group": "21",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 43.3851816910917
+      },
+      {
+        "query": "factor:3100047000",
+        "answer": 23.505684926525284
+      }
+    ],
+    "normalized_input_sha256": "1705bf3ccd7ea2474013f542c612ce2dac6a3bf4323c581525b69e859f14ce8f",
+    "numeric_ns": [
+      586800,
+      559000,
+      505000
+    ],
+    "generate_ns": [
+      258000,
+      297800,
+      283100
+    ],
+    "verify_ns": [
+      168200,
+      203300,
+      181000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      240800,
+      349500,
+      245800
+    ],
+    "first_export_ns": 320000,
+    "proof_bytes": 249,
+    "proof_nodes": 1,
+    "proof_bound": "-102699950090611769/100000000000000000"
+  },
+  {
+    "pair": [
+      "11541500",
+      "11121300"
+    ],
+    "group": "11",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 50.63864539245048
+      }
+    ],
+    "normalized_input_sha256": "4bb3ab17d09f917ef2a0c95ec50dda7940abfba56f8aa5b5006005602eb191ad",
+    "numeric_ns": [
+      987600,
+      1098200,
+      940800
+    ],
+    "generate_ns": [
+      469300,
+      441400,
+      381700
+    ],
+    "verify_ns": [
+      240400,
+      226900,
+      232400
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      395200,
+      355700,
+      381100
+    ],
+    "first_export_ns": 446100,
+    "proof_bytes": 192,
+    "proof_nodes": 1,
+    "proof_bound": "-1678513952749048693/1000000000000000000"
+  },
+  {
+    "pair": [
+      "63141130",
+      "63135110"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:2403279000",
+        "answer": 1.4614489947975724
+      }
+    ],
+    "normalized_input_sha256": "4bccfc3ab70d319348fbe2e6832827e0868c5e5112d496b476ba76ed704612cc",
+    "numeric_ns": [
+      737200,
+      799900,
+      672600
+    ],
+    "generate_ns": [
+      399200,
+      403000,
+      373300
+    ],
+    "verify_ns": [
+      219500,
+      212700,
+      202600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      323800,
+      427300,
+      369700
+    ],
+    "first_export_ns": 408900,
+    "proof_bytes": 222,
+    "proof_nodes": 1,
+    "proof_bound": "-216341029769354771/750000000000000000"
+  },
+  {
+    "pair": [
+      "51303050",
+      "51119010"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "cadb6cd98e6046b67ddff78670fd8211e4bf5e06579ab74d1fa065c3dea26613",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "22701000",
+      "22101520"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "73a6970578de34ed54f8d73e6272c2d88e85546c63a824ef3ccc4a97cac6dbe3",
+    "numeric_ns": [
+      445400,
+      433200,
+      428100
+    ],
+    "generate_ns": [
+      257100,
+      248400,
+      228400
+    ],
+    "verify_ns": [
+      166100,
+      152300,
+      143600
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      214700,
+      216000,
+      218300
+    ],
+    "first_export_ns": 290200,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-18484656874409637/50000000000000000"
+  },
+  {
+    "pair": [
+      "27315220",
+      "27336200"
+    ],
+    "group": "27",
+    "observations": [],
+    "normalized_input_sha256": "e8fd353295a9528a3e3004cedbcc96c80db6a0bdbe913b2e32d50b0897ae3210",
+    "numeric_ns": [
+      2302400,
+      1787800,
+      1788400
+    ],
+    "generate_ns": [
+      553800,
+      507000,
+      587900
+    ],
+    "verify_ns": [
+      275400,
+      271500,
+      335000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      807100,
+      496900,
+      644800
+    ],
+    "first_export_ns": 574200,
+    "proof_bytes": 214,
+    "proof_nodes": 1,
+    "proof_bound": "-334614172336843561/120000000000000000"
+  },
+  {
+    "pair": [
+      "54207010",
+      "54325000"
+    ],
+    "group": "54",
+    "observations": [
+      {
+        "query": "factor:600350000",
+        "answer": 1.2193435648807907
+      }
+    ],
+    "normalized_input_sha256": "46a5e2896fdcbd6681916a1cab4265d66cd480fd15ccab6369c70a37e34e9d98",
+    "numeric_ns": [
+      576700,
+      669500,
+      675000
+    ],
+    "generate_ns": [
+      563800,
+      674300,
+      646100
+    ],
+    "verify_ns": [
+      243600,
+      256700,
+      268500
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      573400,
+      589200,
+      580700
+    ],
+    "first_export_ns": 679900,
+    "proof_bytes": 460,
+    "proof_nodes": 3,
+    "proof_bound": "-200567622730817297/5000000000000000000"
+  },
+  {
+    "pair": [
+      "14120020",
+      "14105200"
+    ],
+    "group": "14",
+    "observations": [
+      {
+        "query": "share:A:2",
+        "answer": 0.324
+      }
+    ],
+    "normalized_input_sha256": "ce055544d5f690171ad1b171a733633b4312f24ab68ae54f739a28b3312f4ca7",
+    "numeric_ns": [
+      505300,
+      550800,
+      565700
+    ],
+    "generate_ns": [
+      2149200,
+      2332200,
+      2314400
+    ],
+    "verify_ns": [
+      622500,
+      633800,
+      651200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      2163200,
+      2239700,
+      2072200
+    ],
+    "first_export_ns": 2185500,
+    "proof_bytes": 1501,
+    "proof_nodes": 15,
+    "proof_bound": "-24850842090830157/5000000000000000000"
+  },
+  {
+    "pair": [
+      "24107060",
+      "24122120"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000096000",
+        "answer": 2.4373783670629763
+      }
+    ],
+    "normalized_input_sha256": "22c1292b6230e2e0fddac5255cd98e792ed945cd4a71669a25ed6802101f540c",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "75216250",
+      "75207011"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:600347000",
+        "answer": 2.2316335090061563
+      }
+    ],
+    "normalized_input_sha256": "13ba6a800c36080401a2f118d26bbcebe219a991b942daf2a945a38997bcaeac",
+    "numeric_ns": [
+      557100,
+      738500,
+      662700
+    ],
+    "generate_ns": [
+      312400,
+      399000,
+      361400
+    ],
+    "verify_ns": [
+      224800,
+      198300,
+      196300
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      305400,
+      322900,
+      333400
+    ],
+    "first_export_ns": 375500,
+    "proof_bytes": 253,
+    "proof_nodes": 1,
+    "proof_bound": "-257569883889914919/1000000000000000000"
+  },
+  {
+    "pair": [
+      "57306700",
+      "57132000"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1500233000",
+        "answer": 0.5806131283504284
+      },
+      {
+        "query": "factor:1500120000",
+        "answer": 0.5977338283451878
+      }
+    ],
+    "normalized_input_sha256": "a300201505ed291510750586550e3f61b832be78a8029f5627da79f27b10512d",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "56207020",
+      "56203230"
+    ],
+    "group": "56",
+    "observations": [],
+    "normalized_input_sha256": "cc79ab56985b85f1937773f2573256c3350f8550bb38be1f06a955c51c656c73",
+    "numeric_ns": [
+      741700,
+      684700,
+      680700
+    ],
+    "generate_ns": [
+      381200,
+      310000,
+      340500
+    ],
+    "verify_ns": [
+      218600,
+      191100,
+      224500
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      333300,
+      308700,
+      349400
+    ],
+    "first_export_ns": 395000,
+    "proof_bytes": 188,
+    "proof_nodes": 1,
+    "proof_bound": "-3277759217566096227/5000000000000000000"
+  },
+  {
+    "pair": [
+      "92610010",
+      "92304000"
+    ],
+    "group": "92",
+    "observations": [],
+    "normalized_input_sha256": "40135502bd3a0d90835447b51c416cd6f552045aa5c088cf34079e655c7c97da",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "91702010",
+      "91745040"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500244000",
+        "answer": 11.35487177645898
+      }
+    ],
+    "normalized_input_sha256": "1810256f9253634f868063189d923aea8b6006c9897b8ec50487af4fb0673fb0",
+    "numeric_ns": [
+      1614000,
+      1600300,
+      1657700
+    ],
+    "generate_ns": [
+      1038300,
+      953000,
+      909300
+    ],
+    "verify_ns": [
+      367800,
+      379500,
+      478600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      908900,
+      923600,
+      894200
+    ],
+    "first_export_ns": 1017000,
+    "proof_bytes": 416,
+    "proof_nodes": 3,
+    "proof_bound": "-263225500451708013/1000000000000000000"
+  },
+  {
+    "pair": [
+      "21501200",
+      "21410120"
+    ],
+    "group": "21",
+    "observations": [],
+    "normalized_input_sha256": "421b9527a33e927edd88a7bda1524b65fa427f93527d5b457137a1ac20aa8640",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "11211400",
+      "11460200"
+    ],
+    "group": "11",
+    "observations": [
+      {
+        "query": "share:B:5",
+        "answer": 0.05200104002080042
+      }
+    ],
+    "normalized_input_sha256": "75807e6ac20ab0c357967f7171b43618727d081e27ecb1e77f383b8cdec9312e",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "63101210",
+      "63143110"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1100008000",
+        "answer": 0.16441028908311922
+      },
+      {
+        "query": "factor:1203285000",
+        "answer": 0.2159830673559664
+      }
+    ],
+    "normalized_input_sha256": "c0b5904b3492f31ba6b7a07541d704320e162264a4a62ce2a9d22f90220aa176",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "51108010",
+      "51109100"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "0bce0e080191a0f7ccfd373640f2ecf773919ae2608553116e442dd8bb0de8a8",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "22000110",
+      "22301120"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "993fbbacbf03a3dee9c0b1f81fb865f2152b16b1552c24d0304ecd64fc5ee2b3",
+    "numeric_ns": [
+      539300,
+      448200,
+      426800
+    ],
+    "generate_ns": [
+      227900,
+      254900,
+      248200
+    ],
+    "verify_ns": [
+      259800,
+      188400,
+      152000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      213700,
+      255000,
+      212700
+    ],
+    "first_export_ns": 299700,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-6161552291469879/50000000000000000"
+  },
+  {
+    "pair": [
+      "27211100",
+      "27416450"
+    ],
+    "group": "27",
+    "observations": [],
+    "normalized_input_sha256": "8326aa9fe09f5ff486c9e008222914bc3611483915ea9fad62f7f03b57e9a8d3",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "54408020",
+      "54337100"
+    ],
+    "group": "54",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.5000506625132763
+      },
+      {
+        "query": "factor:600350000",
+        "answer": 1.0977927486054257
+      }
+    ],
+    "normalized_input_sha256": "5ff8ab4bc83af3e8c0da5c903d3643cea456081c096134a318e49216aebf709a",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "14202020",
+      "14108020"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "f51489737f38141742a2bdaacca9ec0f51da85fe9d1205d83e16616b240015ca",
+    "numeric_ns": [
+      949700,
+      924700,
+      1083600
+    ],
+    "generate_ns": [
+      443600,
+      495700,
+      501600
+    ],
+    "verify_ns": [
+      226000,
+      234000,
+      246200
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      440200,
+      470200,
+      483500
+    ],
+    "first_export_ns": 521600,
+    "proof_bytes": 248,
+    "proof_nodes": 1,
+    "proof_bound": "-211870566078630633/100000000000000000"
+  },
+  {
+    "pair": [
+      "24150210",
+      "24120100"
+    ],
+    "group": "24",
+    "observations": [],
+    "normalized_input_sha256": "61baf3a7e3f5eefbb0d1b76ae916dec1d1262fa5b67437bcb290ed20f4a2560d",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "75535000",
+      "75142500"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:902356000",
+        "answer": 1.3588659441154936
+      }
+    ],
+    "normalized_input_sha256": "b646550f40dfaa38660c39306d5ab7016e1017a36da83bd0681d4dd293a58b03",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "57303100",
+      "57316200"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.41551999437281273
+      }
+    ],
+    "normalized_input_sha256": "437279a49032b9854741be45caa1388deca474b5a3ae858ae26c3a277f6e3c32",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "56133000",
+      "56204990"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:1500323000",
+        "answer": 2.8700327420607987
+      }
+    ],
+    "normalized_input_sha256": "dfa058bc992c94f920cf69a8eb58400cf58b762ba53f78e2d4c2d435e51d9a5f",
+    "numeric_ns": [
+      451500,
+      425900,
+      427300
+    ],
+    "generate_ns": [
+      245000,
+      253000,
+      219800
+    ],
+    "verify_ns": [
+      147700,
+      149400,
+      144600
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      207300,
+      209500,
+      207800
+    ],
+    "first_export_ns": 285400,
+    "proof_bytes": 188,
+    "proof_nodes": 1,
+    "proof_bound": "-50413625126225291/62500000000000000"
+  },
+  {
+    "pair": [
+      "92301130",
+      "92900110"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 0.14354908966543273
+      }
+    ],
+    "normalized_input_sha256": "85d8123cf4abcb10b6827e68493268d58fb11ca3abcc64c08ee60a591fef362f",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "91742010",
+      "91723010"
+    ],
+    "group": "91",
+    "observations": [],
+    "normalized_input_sha256": "aa55f6293bac47baa5f427f5235116117d95389dfd55d736962969adaeecb324",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "21401120",
+      "21000100"
+    ],
+    "group": "21",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 43.3851816910917
+      },
+      {
+        "query": "factor:3100047000",
+        "answer": 27.087935400278358
+      }
+    ],
+    "normalized_input_sha256": "2f772288e505eadb105213040ccf3c6e568ba5f515f44e060bf2647cd71c3b16",
+    "numeric_ns": [
+      536600,
+      440900,
+      429600
+    ],
+    "generate_ns": [
+      265100,
+      253900,
+      224500
+    ],
+    "verify_ns": [
+      206200,
+      152100,
+      158400
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      237300,
+      225600,
+      210300
+    ],
+    "first_export_ns": 321200,
+    "proof_bytes": 248,
+    "proof_nodes": 1,
+    "proof_bound": "-8148623145406671/5000000000000000"
+  },
+  {
+    "pair": [
+      "11411010",
+      "11526000"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "0f0f50c21168f88e451ce4f347959e4ee2e855225c407598ca354456ea236d83",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "63123110",
+      "63101330"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1304175000",
+        "answer": 0.7120859496173356
+      },
+      {
+        "query": "share:B:2",
+        "answer": 0.06472870542589149
+      }
+    ],
+    "normalized_input_sha256": "6c9e89802407c5c6938032f9951d9816ea212595ea7304d5c2f2b5203c5e886f",
+    "numeric_ns": [
+      781900,
+      786100,
+      703300
+    ],
+    "generate_ns": [
+      1297400,
+      1333900,
+      1409600
+    ],
+    "verify_ns": [
+      418700,
+      469400,
+      528700
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      1294900,
+      1461700,
+      1283500
+    ],
+    "first_export_ns": 1452600,
+    "proof_bytes": 648,
+    "proof_nodes": 5,
+    "proof_bound": "-3829438159507446661437042384959/1000000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "51152000",
+      "51000110"
+    ],
+    "group": "51",
+    "observations": [
+      {
+        "query": "share:B:5",
+        "answer": 0.008071025020177564
+      },
+      {
+        "query": "factor:600350000",
+        "answer": 1.2688738846132175
+      }
+    ],
+    "normalized_input_sha256": "4bb7b78fcd53eff792a18ff97864bd4dce390c76335917e13a510b03c270d022",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "22210350",
+      "22411020"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.855575121162285
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 4.801724357338992
+      }
+    ],
+    "normalized_input_sha256": "93bb89dfbcba0595bcfde30af23834565104183921a4e736c3964649f82fb675",
+    "numeric_ns": [
+      470200,
+      490700,
+      427700
+    ],
+    "generate_ns": [
+      255400,
+      226000,
+      247300
+    ],
+    "verify_ns": [
+      158500,
+      145700,
+      155200
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      217500,
+      213500,
+      232700
+    ],
+    "first_export_ns": 321800,
+    "proof_bytes": 244,
+    "proof_nodes": 1,
+    "proof_bound": "-2053850763823293/50000000000000000"
+  },
+  {
+    "pair": [
+      "27211000",
+      "27360000"
+    ],
+    "group": "27",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 42.29673546840827
+      }
+    ],
+    "normalized_input_sha256": "8d069df198842cbee2876dae38b1d8660a5669ec974108c890bcd22da630f313",
+    "numeric_ns": [
+      1216400,
+      1411600,
+      1255700
+    ],
+    "generate_ns": [
+      433300,
+      513100,
+      471000
+    ],
+    "verify_ns": [
+      229400,
+      238800,
+      244800
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      424700,
+      445600,
+      432300
+    ],
+    "first_export_ns": 523600,
+    "proof_bytes": 257,
+    "proof_nodes": 1,
+    "proof_bound": "-309919625476389169/100000000000000000"
+  },
+  {
+    "pair": [
+      "54204010",
+      "54338000"
+    ],
+    "group": "54",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.20361268695392287
+      },
+      {
+        "query": "factor:600350000",
+        "answer": 1.0977927486054257
+      }
+    ],
+    "normalized_input_sha256": "f5460cbf5617dcee69d16f51632beb82f3dd56ece13c0a5e581c60f0c70f79b2",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "14107010",
+      "14201500"
+    ],
+    "group": "14",
+    "observations": [
+      {
+        "query": "share:A:2",
+        "answer": 0.3430797076087717
+      },
+      {
+        "query": "share:B:2",
+        "answer": 0.16510000000000002
+      }
+    ],
+    "normalized_input_sha256": "cbba5139fff17c72559be3a096b0fddaced2477660152cf6f64f9f1831c674bd",
+    "numeric_ns": [
+      648600,
+      654700,
+      651300
+    ],
+    "generate_ns": [
+      2669600,
+      2567100,
+      2809500
+    ],
+    "verify_ns": [
+      767400,
+      745200,
+      788200
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      2622800,
+      2549400,
+      2997200
+    ],
+    "first_export_ns": 2908900,
+    "proof_bytes": 1224,
+    "proof_nodes": 13,
+    "proof_bound": "-12543149947845511854125250953931/500000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "24120110",
+      "24143210"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      },
+      {
+        "query": "factor:4000097000",
+        "answer": 2.4373783670629763
+      }
+    ],
+    "normalized_input_sha256": "fae36d898809b8b99ef2113d332aaf611e913103b37aee99c06a6a9fd8068a20",
+    "numeric_ns": [
+      627700,
+      545700,
+      585400
+    ],
+    "generate_ns": [
+      540900,
+      557200,
+      627500
+    ],
+    "verify_ns": [
+      241000,
+      246400,
+      265500
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      554300,
+      551600,
+      514400
+    ],
+    "first_export_ns": 768500,
+    "proof_bytes": 460,
+    "proof_nodes": 3,
+    "proof_bound": "-31995169846299057/250000000000000000"
+  },
+  {
+    "pair": [
+      "75233012",
+      "75440300"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:902356000",
+        "answer": 2.58105664016235
+      }
+    ],
+    "normalized_input_sha256": "c7b138f235c9d351d9c7af137d880690fa2cd3bb7e04a9d40e4062731706dc74",
+    "numeric_ns": [
+      1364800,
+      1219300,
+      1132600
+    ],
+    "generate_ns": [
+      534600,
+      487300,
+      412200
+    ],
+    "verify_ns": [
+      268000,
+      248800,
+      239800
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      447400,
+      456900,
+      421400
+    ],
+    "first_export_ns": 489700,
+    "proof_bytes": 258,
+    "proof_nodes": 1,
+    "proof_bound": "-1190444573494490793/1250000000000000000"
+  },
+  {
+    "pair": [
+      "57128880",
+      "57306800"
+    ],
+    "group": "57",
+    "observations": [],
+    "normalized_input_sha256": "aeea2e8eb6fcf1cd2606eb03bc7f2c3d1870b01088f0d830ade550c620347ebe",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "56203080",
+      "56205070"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:9500186000",
+        "answer": 5.69751095586572
+      }
+    ],
+    "normalized_input_sha256": "55913f5d7492d48a45de3171de138a3986d0818edd62be4f50febdc8fe6cbf7e",
+    "numeric_ns": [
+      516700,
+      493000,
+      489700
+    ],
+    "generate_ns": [
+      240400,
+      265900,
+      264700
+    ],
+    "verify_ns": [
+      156800,
+      172200,
+      164100
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      229400,
+      246400,
+      225300
+    ],
+    "first_export_ns": 309100,
+    "proof_bytes": 182,
+    "proof_nodes": 1,
+    "proof_bound": "-45372268617278879/500000000000000000"
+  },
+  {
+    "pair": [
+      "92416010",
+      "92301000"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "share:B:3",
+        "answer": 0.003891050583657588
+      }
+    ],
+    "normalized_input_sha256": "e5ae9bc9914a3bb1d4260bdc2260859513972d769a49e785912a08394c922571",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "91734450",
+      "91601000"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500109000",
+        "answer": 17.339180471022935
+      }
+    ],
+    "normalized_input_sha256": "1cacf8d48029fa0228c1f572187a0119ceee7fe9d05c176112e3fd4823a967d6",
+    "numeric_ns": [
+      1117400,
+      1311000,
+      1200600
+    ],
+    "generate_ns": [
+      391600,
+      343400,
+      410800
+    ],
+    "verify_ns": [
+      228300,
+      235600,
+      278000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      345300,
+      338300,
+      422400
+    ],
+    "first_export_ns": 424000,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-414752035316690987/1000000000000000000"
+  },
+  {
+    "pair": [
+      "21417100",
+      "21407000"
+    ],
+    "group": "21",
+    "observations": [
+      {
+        "query": "factor:3100044000",
+        "answer": 43.3851816910917
+      },
+      {
+        "query": "factor:3100047000",
+        "answer": 27.087935400278358
+      }
+    ],
+    "normalized_input_sha256": "bb49ca79bc0908d7c1e8c56be3cbd414e26fbf4072bfa402b6e344bca0d04705",
+    "numeric_ns": [
+      440700,
+      424700,
+      425200
+    ],
+    "generate_ns": [
+      232200,
+      260100,
+      250200
+    ],
+    "verify_ns": [
+      148200,
+      154800,
+      150400
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      237900,
+      232800,
+      209300
+    ],
+    "first_export_ns": 288400,
+    "proof_bytes": 248,
+    "proof_nodes": 1,
+    "proof_bound": "-8148623145406671/12500000000000000"
+  },
+  {
+    "pair": [
+      "11114330",
+      "11114320"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "7377bd49f2715bf7d1cd3565ca3cf6d2069448f5b48a7694a0fe914264186582",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "63223030",
+      "63311150"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1307359000",
+        "answer": 0.7566693706762726
+      },
+      {
+        "query": "factor:2403279000",
+        "answer": 1.5272336782479825
+      }
+    ],
+    "normalized_input_sha256": "f40cf904e8780a4bba758cb1fa6a4b775d3775877e2f56d921f679ee83743374",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "51501050",
+      "51133010"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "80f5dc2a615ece407e66ce960e68bf4ad5df15150dd447daa09799f10a1b7315",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "22301000",
+      "22101130"
+    ],
+    "group": "22",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 4.3502733735079735
+      },
+      {
+        "query": "factor:3400293000",
+        "answer": 6.718404333782145
+      }
+    ],
+    "normalized_input_sha256": "85ceb152a8f4096ca38e3632e77cceb91cd4cdaab17c851268719482e8489d94",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "27320410",
+      "27420350"
+    ],
+    "group": "27",
+    "observations": [
+      {
+        "query": "factor:3400290000",
+        "answer": 6.718404333782145
+      }
+    ],
+    "normalized_input_sha256": "1de2d2bb7c61bf1839d5ba532ade3ff53a12a9278bc6cdf5070c963fb8f19fc4",
+    "numeric_ns": [
+      1024600,
+      1072000,
+      959600
+    ],
+    "generate_ns": [
+      549200,
+      448700,
+      445700
+    ],
+    "verify_ns": [
+      255900,
+      233200,
+      253400
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      398700,
+      434400,
+      440200
+    ],
+    "first_export_ns": 485900,
+    "proof_bytes": 258,
+    "proof_nodes": 1,
+    "proof_bound": "-860674054936951457/5000000000000000000"
+  },
+  {
+    "pair": [
+      "54205030",
+      "54420200"
+    ],
+    "group": "54",
+    "observations": [],
+    "normalized_input_sha256": "4052e8710cd361a1998e3ebecea854c26830c7d2d7fd8eacab0b2a711e8e6cac",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14104600",
+      "14104200"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "a719634a4edff00c806fcbdd83fd4cc3ca329498b2488dcef5ed8b2fe5ea33cf",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24400020",
+      "24201020"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "bac068d1681c360bdee2445f256735b087ac9ac1ea197046f9fb16b15bc71fdb",
+    "numeric_ns": [
+      441600,
+      550900,
+      455400
+    ],
+    "generate_ns": [
+      265700,
+      230100,
+      266000
+    ],
+    "verify_ns": [
+      163700,
+      205700,
+      174400
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      227400,
+      225600,
+      272500
+    ],
+    "first_export_ns": 312700,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-74798151044844409/40000000000000000"
+  },
+  {
+    "pair": [
+      "75219022",
+      "75515010"
+    ],
+    "group": "75",
+    "observations": [],
+    "normalized_input_sha256": "2a6c53e7048c6324f387afb6b43b7ec79021503ae5f5a3f74e72a3b8bb93c6c0",
+    "numeric_ns": [
+      1113900,
+      830800,
+      776500
+    ],
+    "generate_ns": [
+      423100,
+      464700,
+      457600
+    ],
+    "verify_ns": [
+      235700,
+      276000,
+      242500
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      425300,
+      509400,
+      431200
+    ],
+    "first_export_ns": 463700,
+    "proof_bytes": 250,
+    "proof_nodes": 1,
+    "proof_bound": "-9397997128438653/100000000000000000"
+  },
+  {
+    "pair": [
+      "57214000",
+      "57316750"
+    ],
+    "group": "57",
+    "observations": [],
+    "normalized_input_sha256": "31bddecfa0d838caa060b9e0ca25d38df95cdd3aa0c4da6f542a886267b3ab2b",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "56207110",
+      "56201510"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.2570302905764991
+      }
+    ],
+    "normalized_input_sha256": "39157001706f8ddedfe7be0b9a59ea68d41ddf1102c06c6d8fa7e6d3c3700fa3",
+    "numeric_ns": [
+      552800,
+      468000,
+      430800
+    ],
+    "generate_ns": [
+      277200,
+      216100,
+      243100
+    ],
+    "verify_ns": [
+      156000,
+      145700,
+      154000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      247200,
+      212100,
+      229200
+    ],
+    "first_export_ns": 310900,
+    "proof_bytes": 187,
+    "proof_nodes": 1,
+    "proof_bound": "-14730711381214811/500000000000000000"
+  },
+  {
+    "pair": [
+      "92101600",
+      "92103000"
+    ],
+    "group": "92",
+    "observations": [],
+    "normalized_input_sha256": "bf5c7e35755f205a94c6fb3cf6088d6584163d219fce73dafe805489df2c5e20",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "91301080",
+      "91501060"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 67.34901642997026
+      }
+    ],
+    "normalized_input_sha256": "d4e17c9e28476ecbecc77b08a1a458d1f5223500612b16766a47a0109e6f2a23",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "11460170",
+      "11513700"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "158d893c656428fbdd98bdd7ed1a82fc78a2b7695ed2ed6c07766ddd64b91009",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "63135610",
+      "63311120"
+    ],
+    "group": "63",
+    "observations": [],
+    "normalized_input_sha256": "414ae4574ac564f4dc00a9cd328595267ab5e92599b1cd3fff52f6531399aa8c",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "51111040",
+      "51300180"
+    ],
+    "group": "51",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.20361268695392287
+      }
+    ],
+    "normalized_input_sha256": "91c4a10ff53b0c365600ca9a3afe9a3f3f62e9fa8af110c84c76d99ccd46c503",
+    "numeric_ns": [
+      1312100,
+      1494800,
+      1303500
+    ],
+    "generate_ns": [
+      842100,
+      918700,
+      821000
+    ],
+    "verify_ns": [
+      364000,
+      378300,
+      361200
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      802600,
+      879000,
+      807400
+    ],
+    "first_export_ns": 893100,
+    "proof_bytes": 471,
+    "proof_nodes": 3,
+    "proof_bound": "-26752884549377513/2000000000000000000"
+  },
+  {
+    "pair": [
+      "27135010",
+      "27311110"
+    ],
+    "group": "27",
+    "observations": [],
+    "normalized_input_sha256": "9ff75ea62e5e28277ef0c4d5c6a31192848039d1ea138cb8f90737a4d41871d9",
+    "numeric_ns": [
+      1252500,
+      1144400,
+      1146300
+    ],
+    "generate_ns": [
+      1122800,
+      945300,
+      1041900
+    ],
+    "verify_ns": [
+      369000,
+      339700,
+      362900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      955600,
+      968600,
+      995600
+    ],
+    "first_export_ns": 1043900,
+    "proof_bytes": 388,
+    "proof_nodes": 3,
+    "proof_bound": "-2763725605864249063/1250000000000000000"
+  },
+  {
+    "pair": [
+      "14201010",
+      "14101010"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "bb6f069937f7030875555e41ef76d844a087ddebb13bdfbc7348cd5776ff1d5b",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24123110",
+      "24123100"
+    ],
+    "group": "24",
+    "observations": [],
+    "normalized_input_sha256": "b126b16dfad53f4f725b1774a857c70d066da6385ec4a313759f27637ec5b4f6",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "75303010",
+      "75503010"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:902135000",
+        "answer": 0.7246689215040052
+      },
+      {
+        "query": "factor:1500127000",
+        "answer": 1.1360445148179776
+      }
+    ],
+    "normalized_input_sha256": "57cefd9ed397e31cd86d80d1d959d60ca7aa704df3dbbca9667386953929ae42",
+    "numeric_ns": [
+      572400,
+      559100,
+      841200
+    ],
+    "generate_ns": [
+      332500,
+      297200,
+      462900
+    ],
+    "verify_ns": [
+      200100,
+      189800,
+      334400
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      289000,
+      283500,
+      357000
+    ],
+    "first_export_ns": 361200,
+    "proof_bytes": 245,
+    "proof_nodes": 1,
+    "proof_bound": "-61477608397183751/250000000000000000"
+  },
+  {
+    "pair": [
+      "57319500",
+      "57301505"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1500323000",
+        "answer": 2.3940050280081433
+      }
+    ],
+    "normalized_input_sha256": "e8c8484866cc509d4d56b537ef1dbd0c60c99b1fb6fd834f20501221791394fe",
+    "numeric_ns": [
+      1215900,
+      1235400,
+      1141900
+    ],
+    "generate_ns": [
+      871600,
+      902600,
+      897700
+    ],
+    "verify_ns": [
+      352100,
+      358800,
+      368700
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      773900,
+      851600,
+      803800
+    ],
+    "first_export_ns": 882200,
+    "proof_bytes": 462,
+    "proof_nodes": 3,
+    "proof_bound": "-77735587641528777/5000000000000000000"
+  },
+  {
+    "pair": [
+      "56207150",
+      "56203200"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:1500233000",
+        "answer": 0.3568592975327871
+      },
+      {
+        "query": "factor:1500401000",
+        "answer": 0.20361268695392287
+      }
+    ],
+    "normalized_input_sha256": "f8afbb3f456aa3e5b33ee1853ba8f5fa710007150ec36cd00ef584d7440f4f91",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "92100000",
+      "92101630"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "share:A:3",
+        "answer": 0.0019244553104166054
+      },
+      {
+        "query": "factor:9500115000",
+        "answer": 3.6188836851354025
+      }
+    ],
+    "normalized_input_sha256": "eeaddaa30417a2e948675ecd2246f0ba3d09ca39f7f9b2612b273456d2e6ff17",
+    "numeric_ns": [
+      480900,
+      451300,
+      473300
+    ],
+    "generate_ns": [
+      287000,
+      260900,
+      317900
+    ],
+    "verify_ns": [
+      177500,
+      169300,
+      185100
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      238200,
+      237200,
+      264800
+    ],
+    "first_export_ns": 311900,
+    "proof_bytes": 246,
+    "proof_nodes": 1,
+    "proof_bound": "-5333613812096053640290884738033243/4000000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "91705020",
+      "91745020"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500109000",
+        "answer": 18.22768135877827
+      }
+    ],
+    "normalized_input_sha256": "813d2849b9697bf418a6015017bcf9504aed597fa092aed00cbbdae330d1b0eb",
+    "numeric_ns": [
+      1113700,
+      1052400,
+      1527100
+    ],
+    "generate_ns": [
+      397300,
+      419100,
+      672500
+    ],
+    "verify_ns": [
+      249000,
+      239100,
+      353800
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      396100,
+      422200,
+      386000
+    ],
+    "first_export_ns": 482900,
+    "proof_bytes": 247,
+    "proof_nodes": 1,
+    "proof_bound": "-7728317736767125811/2000000000000000000"
+  },
+  {
+    "pair": [
+      "11831500",
+      "11460430"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "c54833889a3bad267a580b608bb7c673d5dd296c020358f8338a970561ee3c91",
+    "numeric_ns": [
+      900200,
+      840000,
+      814400
+    ],
+    "generate_ns": [
+      457800,
+      429100,
+      398200
+    ],
+    "verify_ns": [
+      283200,
+      245000,
+      235000
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      445200,
+      400600,
+      386600
+    ],
+    "first_export_ns": 436900,
+    "proof_bytes": 260,
+    "proof_nodes": 1,
+    "proof_bound": "-9345692426550626847/5000000000000000000"
+  },
+  {
+    "pair": [
+      "63115110",
+      "63101320"
+    ],
+    "group": "63",
+    "observations": [
+      {
+        "query": "factor:1100007000",
+        "answer": 0.06394639121221111
+      }
+    ],
+    "normalized_input_sha256": "491e20ab8bba05ce7cac7f22eb7a9ba4e8dc4f0ba0ae7a12d86608315b5a7631",
+    "numeric_ns": [
+      606700,
+      1031000,
+      658900
+    ],
+    "generate_ns": [
+      374300,
+      373200,
+      379800
+    ],
+    "verify_ns": [
+      214700,
+      228800,
+      252600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      335100,
+      353400,
+      416400
+    ],
+    "first_export_ns": 419700,
+    "proof_bytes": 226,
+    "proof_nodes": 1,
+    "proof_bound": "-5046549925928841659/30000000000000000000"
+  },
+  {
+    "pair": [
+      "51129020",
+      "51109040"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "2517f109a8da40d06386d5ca5aa5291c56a9a6cdfc7c765a1ff8cb94f0377ea8",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14107030",
+      "14107020"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "302f43409cc7c9cfc66d3668ec0ad5809178af524d580e0fa0bd8f0c3cf00c8f",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24163120",
+      "24401010"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "41347c1dbe7a1a86010f04600485448ea70e28dde073d89bbde42a7a92e0d0fb",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "75330140",
+      "75418030"
+    ],
+    "group": "75",
+    "observations": [],
+    "normalized_input_sha256": "fc3e65c4ba299cfa3f594a9c59aaadd4bf29d0d51e01cf76bfd59e5ca47dfc52",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "57135000",
+      "57355000"
+    ],
+    "group": "57",
+    "observations": [],
+    "normalized_input_sha256": "3f8afe2a19649d5bbeef4b09dc22b72bc9c624872948cc7f2e924486c24f2e95",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "56102020",
+      "56203020"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:1500233000",
+        "answer": 0.6736452101010562
+      }
+    ],
+    "normalized_input_sha256": "cb71301c361a30ca2b0a8a350fa7d782b2a059f74a4a7cca4c1f588b55339a6e",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "92302400",
+      "92410810"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 1.2910569245731986
+      },
+      {
+        "query": "factor:101052000",
+        "answer": 0.9580454245482788
+      }
+    ],
+    "normalized_input_sha256": "ce0ce177d2cdebe400e329ad3a141fe5861ae1c6f9d1cb3e7909877397d9bab1",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "91723000",
+      "91511010"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "share:A:5",
+        "answer": 0.00987332534014492
+      }
+    ],
+    "normalized_input_sha256": "095d1ba2ff2383129b7b2aaf6b19629bb8387768760f1046c23fca76a7599fbc",
+    "numeric_ns": [
+      836800,
+      1043300,
+      870500
+    ],
+    "generate_ns": [
+      538900,
+      596200,
+      494800
+    ],
+    "verify_ns": [
+      278900,
+      297900,
+      287900
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      477200,
+      473000,
+      490100
+    ],
+    "first_export_ns": 559400,
+    "proof_bytes": 191,
+    "proof_nodes": 1,
+    "proof_bound": "-15222870022545317534823095631/2500000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "11512510",
+      "11830100"
+    ],
+    "group": "11",
+    "observations": [
+      {
+        "query": "factor:9500110000",
+        "answer": 5.6303725340228326
+      }
+    ],
+    "normalized_input_sha256": "4a565ed43034cd5d62b9b79661de4c935795465e78b6e42abaab5d3efc5c204e",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "51150000",
+      "51000300"
+    ],
+    "group": "51",
+    "observations": [],
+    "normalized_input_sha256": "380b9d8ae5189c49c402545f813c5f600b5ab23d516dbb8c1945de8c72fdad26",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "14104250",
+      "14109010"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "9a199f71ec7e26b29a55fe0641bd3f631d0019d5d651dd9a22cbefa2cd1acc72",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24198720",
+      "24201210"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "df5050ccf259b020620f48beca561390824dc36fedc638589372d703be0e04e0",
+    "numeric_ns": [
+      684300,
+      675300,
+      1013900
+    ],
+    "generate_ns": [
+      369500,
+      338700,
+      612600
+    ],
+    "verify_ns": [
+      219300,
+      207600,
+      218600
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      322000,
+      326200,
+      344400
+    ],
+    "first_export_ns": 408900,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-156909713246274183/200000000000000000"
+  },
+  {
+    "pair": [
+      "75114000",
+      "75142600"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "factor:902135000",
+        "answer": 0.45768946288904444
+      }
+    ],
+    "normalized_input_sha256": "a54a10d4ec52b94adbd6af7042532bb72aae5cfe61e27059cfd83e5447c54c8b",
+    "numeric_ns": [
+      1160700,
+      1134900,
+      1238100
+    ],
+    "generate_ns": [
+      485600,
+      518700,
+      670200
+    ],
+    "verify_ns": [
+      266400,
+      283700,
+      330900
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      478900,
+      499400,
+      475500
+    ],
+    "first_export_ns": 574600,
+    "proof_bytes": 252,
+    "proof_nodes": 1,
+    "proof_bound": "-239353693073225163/5000000000000000000"
+  },
+  {
+    "pair": [
+      "57101000",
+      "57231000"
+    ],
+    "group": "57",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.20361268695392287
+      },
+      {
+        "query": "factor:1500404000",
+        "answer": 0.4019394600050279
+      }
+    ],
+    "normalized_input_sha256": "9be65fc0aa8f18d43a91281d0a78dfda55c2513997bfd56965b9189bfca60ef0",
+    "numeric_ns": [
+      829700,
+      1004700,
+      839600
+    ],
+    "generate_ns": [
+      1367500,
+      1500700,
+      1351400
+    ],
+    "verify_ns": [
+      457000,
+      468000,
+      441100
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      1413300,
+      1339200,
+      1348700
+    ],
+    "first_export_ns": 1523500,
+    "proof_bytes": 876,
+    "proof_nodes": 7,
+    "proof_bound": "-77147118056226703/10000000000000000000"
+  },
+  {
+    "pair": [
+      "56113010",
+      "56203010"
+    ],
+    "group": "56",
+    "observations": [
+      {
+        "query": "factor:1500401000",
+        "answer": 0.2570302905764991
+      },
+      {
+        "query": "factor:1500233000",
+        "answer": 0.6736452101010562
+      }
+    ],
+    "normalized_input_sha256": "27db258c9938a2c71bf6cd3c6bfff933b0ac56aecbc541b5795711fbd57bed88",
+    "numeric_ns": [
+      577900,
+      526800,
+      468400
+    ],
+    "generate_ns": [
+      281900,
+      233600,
+      254300
+    ],
+    "verify_ns": [
+      182000,
+      159300,
+      167900
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      244000,
+      228300,
+      241700
+    ],
+    "first_export_ns": 322400,
+    "proof_bytes": 186,
+    "proof_nodes": 1,
+    "proof_bound": "-5945574001853763/1000000000000000000"
+  },
+  {
+    "pair": [
+      "92291300",
+      "92305010"
+    ],
+    "group": "92",
+    "observations": [],
+    "normalized_input_sha256": "199e6b752f67292175944976aab440c9e61a3ecaa67a8485780f0fa952a87ee9",
+    "numeric_ns": [
+      1329100,
+      789400,
+      968000
+    ],
+    "generate_ns": [
+      467100,
+      408700,
+      482900
+    ],
+    "verify_ns": [
+      266500,
+      270900,
+      250300
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      516800,
+      446500,
+      514500
+    ],
+    "first_export_ns": 634200,
+    "proof_bytes": 222,
+    "proof_nodes": 1,
+    "proof_bound": "-67596692888835951/500000000000000000"
+  },
+  {
+    "pair": [
+      "91101010",
+      "91611100"
+    ],
+    "group": "91",
+    "observations": [
+      {
+        "query": "factor:9500362000",
+        "answer": 1.7170959718853476
+      }
+    ],
+    "normalized_input_sha256": "eeffc7d885e519ccd1061c121b807a56175577391cf938cd9c957191735f4d4d",
+    "numeric_ns": [
+      1132400,
+      896100,
+      866600
+    ],
+    "generate_ns": [
+      520600,
+      421600,
+      378300
+    ],
+    "verify_ns": [
+      400700,
+      253900,
+      223100
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 1,
+    "export_ns": [
+      385700,
+      390900,
+      373100
+    ],
+    "first_export_ns": 439300,
+    "proof_bytes": 218,
+    "proof_nodes": 1,
+    "proof_bound": "-56145648899661047/800000000000000000"
+  },
+  {
+    "pair": [
+      "11531500",
+      "11121210"
+    ],
+    "group": "11",
+    "observations": [],
+    "normalized_input_sha256": "a9b63319adb4f5b2775f824db04ba632c9058884bf47413578247732255610d9",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "51185000",
+      "51109010"
+    ],
+    "group": "51",
+    "observations": [
+      {
+        "query": "share:A:4",
+        "answer": 0.025301618159986276
+      },
+      {
+        "query": "factor:600350000",
+        "answer": 0.7820850269673855
+      }
+    ],
+    "normalized_input_sha256": "8a9bbf03478e93f9a5089c07abd03bf26be6f19558f6990525e7866a41ff3f8b",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 2
+  },
+  {
+    "pair": [
+      "14108400",
+      "14107060"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "11b6b48d5b129d40a438567f1f730ca6fe9cd893362670a91b9b81acfee230d2",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "24150220",
+      "24132210"
+    ],
+    "group": "24",
+    "observations": [
+      {
+        "query": "factor:4000093000",
+        "answer": 6.062409183936422
+      }
+    ],
+    "normalized_input_sha256": "922308a6232f47c9088e24304a8a4cc262e6618cfafe34ac5243f992513fe7f5",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "75657000",
+      "75511010"
+    ],
+    "group": "75",
+    "observations": [
+      {
+        "query": "share:A:4",
+        "answer": 0.002640243523637945
+      }
+    ],
+    "normalized_input_sha256": "b5b572c5c7b3cbcb48c3a0d0f4568392cdd661644b4e11a022df9a253c78c236",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "57407100",
+      "57306500"
+    ],
+    "group": "57",
+    "observations": [],
+    "normalized_input_sha256": "8b81d163c474fb119b3720f183dea21e368f17105dddf19eb4f950da077b5835",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 0
+  },
+  {
+    "pair": [
+      "56201110",
+      "56113000"
+    ],
+    "group": "56",
+    "observations": [],
+    "normalized_input_sha256": "b3c223e460d22052a847e2a17739a7d8daedf2c82c309e9525274eac56700cd0",
+    "numeric_ns": [
+      842000,
+      695500,
+      653600
+    ],
+    "generate_ns": [
+      307500,
+      249900,
+      292700
+    ],
+    "verify_ns": [
+      176000,
+      175000,
+      197400
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      257400,
+      259400,
+      337400
+    ],
+    "first_export_ns": 407600,
+    "proof_bytes": 185,
+    "proof_nodes": 1,
+    "proof_bound": "-6259546780144321/125000000000000000"
+  },
+  {
+    "pair": [
+      "92305090",
+      "92101920"
+    ],
+    "group": "92",
+    "observations": [
+      {
+        "query": "share:A:3",
+        "answer": 0.0010009909810712605
+      },
+      {
+        "query": "share:B:3",
+        "answer": 0.04157392293614285
+      }
+    ],
+    "normalized_input_sha256": "b50c565082fe5b316248ccec6356f7eb4863ad3ff5e84fb89f56e30a284563a3",
+    "numeric_ns": [
+      1381200,
+      1891900,
+      1151500
+    ],
+    "generate_ns": [
+      821500,
+      753400,
+      604100
+    ],
+    "verify_ns": [
+      552000,
+      583500,
+      340700
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      817900,
+      664500,
+      587000
+    ],
+    "first_export_ns": 737200,
+    "proof_bytes": 187,
+    "proof_nodes": 1,
+    "proof_bound": "-61466431188568378262767578591141/1250000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "91104200",
+      "91760100"
+    ],
+    "group": "91",
+    "observations": [],
+    "normalized_input_sha256": "35471ca20b32584e4532576f6c6d68609cf5b93cd9f1d3e304ec97dae46164ab",
+    "numeric_ns": [
+      1590400,
+      1218500,
+      1409400
+    ],
+    "generate_ns": [
+      851800,
+      775800,
+      857400
+    ],
+    "verify_ns": [
+      347900,
+      317000,
+      343400
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      816000,
+      752400,
+      876300
+    ],
+    "first_export_ns": 938800,
+    "proof_bytes": 394,
+    "proof_nodes": 3,
+    "proof_bound": "-18559288763233627/1000000000000000000"
+  },
+  {
+    "pair": [
+      "11560000",
+      "11561010"
+    ],
+    "group": "11",
+    "observations": [
+      {
+        "query": "share:A:4",
+        "answer": 0.02087081684059014
+      },
+      {
+        "query": "factor:9500110000",
+        "answer": 67.34901642997026
+      }
+    ],
+    "normalized_input_sha256": "128e7f79cf427cf0ed4a7011e286869003316db3f9c9058df1ca2bb091d34c6c",
+    "numeric_ns": [
+      1516500,
+      1560000,
+      1269200
+    ],
+    "generate_ns": [
+      659600,
+      809600,
+      569100
+    ],
+    "verify_ns": [
+      457900,
+      406700,
+      336700
+    ],
+    "decision": "B_LOWER",
+    "proof_status": "verified",
+    "queries": 2,
+    "export_ns": [
+      581100,
+      635100,
+      589000
+    ],
+    "first_export_ns": 673500,
+    "proof_bytes": 228,
+    "proof_nodes": 1,
+    "proof_bound": "-31643951304559702984225342682261/125000000000000000000000000000000"
+  },
+  {
+    "pair": [
+      "51303020",
+      "51161250"
+    ],
+    "group": "51",
+    "observations": [
+      {
+        "query": "factor:7000145000",
+        "answer": 5.089466240353106
+      }
+    ],
+    "normalized_input_sha256": "2c6d20efa463b08c65fade341df6f80e66803200d0c338f743439b65befa4ea2",
+    "decision": "ABSTAIN",
+    "proof_status": "not_applicable",
+    "queries": 1
+  },
+  {
+    "pair": [
+      "14203020",
+      "14108010"
+    ],
+    "group": "14",
+    "observations": [],
+    "normalized_input_sha256": "43d53676843815cd7cf791306dd6f1a3c8b758ff6849f3e476c3055e65c69af0",
+    "numeric_ns": [
+      576900,
+      981500,
+      640100
+    ],
+    "generate_ns": [
+      441500,
+      426900,
+      347700
+    ],
+    "verify_ns": [
+      167200,
+      193500,
+      173000
+    ],
+    "decision": "A_LOWER",
+    "proof_status": "verified",
+    "queries": 0,
+    "export_ns": [
+      282300,
+      380200,
+      306000
+    ],
+    "first_export_ns": 362700,
+    "proof_bytes": 251,
+    "proof_nodes": 1,
+    "proof_bound": "-1557583430185271533/500000000000000000"
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "fcid": {
+    "champion": "B4",
+    "recipes": 384,
+    "categories": 33,
+    "paired_trials": 6912,
+    "exact_only": 14,
+    "b4_only": 13,
+    "bootstrap_seed_used": 27601,
+    "inherited_design_field": 27303,
+    "difference_pp": 0.014467592592592591,
+    "95_ci_pp": [
+      -0.24156344792719917,
+      0.2787832404877019
+    ]
+  },
+  "guan_switching": {
+    "coarse": {
+      "factor_first": 14800,
+      "acquisition_denominator": 37500
+    },
+    "tight": {
+      "factor_first": 14400,
+      "acquisition_denominator": 14500
+    }
+  }
+}

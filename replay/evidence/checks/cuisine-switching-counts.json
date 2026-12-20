@@ -1,0 +1,165 @@
+{
+  "fcid": {
+    "recipe_ids_unique": 384,
+    "champion": "B4",
+    "bootstrap_seed_used": 27601,
+    "inherited_field": 27303,
+    "coverage_difference_pp": 0.014467592592593004,
+    "paired_95_ci_pp": [
+      -0.24156344792719917,
+      0.2787832404877019
+    ],
+    "paired_counts": {
+      "0,0": 3494,
+      "1,1": 3391,
+      "0,1": 13,
+      "1,0": 14
+    }
+  },
+  "guan_first_actions": [
+    {
+      "held_out_cuisine": "Chuan Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "100",
+      "acquisition_denominator": "1500"
+    },
+    {
+      "held_out_cuisine": "Chuan Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "1000",
+      "acquisition_denominator": "1000"
+    },
+    {
+      "held_out_cuisine": "Chuan Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "1000",
+      "acquisition_denominator": "1000"
+    },
+    {
+      "held_out_cuisine": "Hui Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "100",
+      "acquisition_denominator": "6600"
+    },
+    {
+      "held_out_cuisine": "Hui Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "4000",
+      "acquisition_denominator": "5100"
+    },
+    {
+      "held_out_cuisine": "Hui Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "4700",
+      "acquisition_denominator": "4700"
+    },
+    {
+      "held_out_cuisine": "Lu Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "0",
+      "acquisition_denominator": "2400"
+    },
+    {
+      "held_out_cuisine": "Lu Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "1800",
+      "acquisition_denominator": "2100"
+    },
+    {
+      "held_out_cuisine": "Lu Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "2100",
+      "acquisition_denominator": "2100"
+    },
+    {
+      "held_out_cuisine": "Min Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "0",
+      "acquisition_denominator": "1000"
+    },
+    {
+      "held_out_cuisine": "Min Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "400",
+      "acquisition_denominator": "500"
+    },
+    {
+      "held_out_cuisine": "Min Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "400",
+      "acquisition_denominator": "400"
+    },
+    {
+      "held_out_cuisine": "Su Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "0",
+      "acquisition_denominator": "1500"
+    },
+    {
+      "held_out_cuisine": "Su Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "900",
+      "acquisition_denominator": "1100"
+    },
+    {
+      "held_out_cuisine": "Su Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "900",
+      "acquisition_denominator": "900"
+    },
+    {
+      "held_out_cuisine": "Xiang Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "200",
+      "acquisition_denominator": "2800"
+    },
+    {
+      "held_out_cuisine": "Xiang Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "2400",
+      "acquisition_denominator": "2400"
+    },
+    {
+      "held_out_cuisine": "Xiang Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "2200",
+      "acquisition_denominator": "2300"
+    },
+    {
+      "held_out_cuisine": "Yue Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "500",
+      "acquisition_denominator": "4500"
+    },
+    {
+      "held_out_cuisine": "Yue Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "1900",
+      "acquisition_denominator": "2000"
+    },
+    {
+      "held_out_cuisine": "Yue Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "1700",
+      "acquisition_denominator": "1700"
+    },
+    {
+      "held_out_cuisine": "Zhe Cuisine",
+      "regime": "ORDER_ONLY",
+      "factor_first": "100",
+      "acquisition_denominator": "1500"
+    },
+    {
+      "held_out_cuisine": "Zhe Cuisine",
+      "regime": "PLUS_MINUS_5PP",
+      "factor_first": "1400",
+      "acquisition_denominator": "1500"
+    },
+    {
+      "held_out_cuisine": "Zhe Cuisine",
+      "regime": "PLUS_MINUS_1PP",
+      "factor_first": "1400",
+      "acquisition_denominator": "1400"
+    }
+  ]
+}

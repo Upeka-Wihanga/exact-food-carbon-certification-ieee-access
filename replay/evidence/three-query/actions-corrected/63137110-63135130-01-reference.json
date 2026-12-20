@@ -1,0 +1,19 @@
+{
+  "pair": [
+    "63137110",
+    "63135130"
+  ],
+  "action": "share:B:2",
+  "arm": "reference",
+  "status": "complete",
+  "scores": {
+    "coarse": 0.0,
+    "fine": 0.0,
+    "midpoint": 0.0,
+    "warnings": [],
+    "evaluations": 2,
+    "compute_seconds": 0.01343219997943379
+  },
+  "wall_seconds": 1.771806499978993,
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd"
+}

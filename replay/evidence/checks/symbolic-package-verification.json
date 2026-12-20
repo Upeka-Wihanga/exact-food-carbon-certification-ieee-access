@@ -1,0 +1,9 @@
+{
+  "fixture_score": 0.75,
+  "panel_matches": 38,
+  "panel_attempted": 39,
+  "positive_case_matches": 10,
+  "positive_case_attempted": 13,
+  "per_action_replay": "Same reference scores, returned scores, input hashes, case results and heap failure types across the runs. Timing fields vary.",
+  "local_tests": 139
+}

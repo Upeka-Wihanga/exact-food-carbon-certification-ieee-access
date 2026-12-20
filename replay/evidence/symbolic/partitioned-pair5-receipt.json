@@ -1,0 +1,159 @@
+{
+  "build": {
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Microsoft-16142590 (build 17.0.21.1+2-LTS)\nOpenJDK 64-Bit Server VM Microsoft-16142590 (build 17.0.21.1+2-LTS, mixed mode, sharing)",
+    "kotlin": "info: kotlinc-jvm 1.9.24 (JRE 17.0.21.1+2-LTS)",
+    "xadd_commit": "eb1dea5e501375145eb7b83a7aa7746f9788398a",
+    "kernel_commit": "d4af4a87e01d6d67b240b0fcac678499bedb6b10",
+    "fixture_score": 0.75,
+    "input_sha256": {
+      "XADD.java": "a5d4fe8b8e9807f96cc599153bb5d16bba84e1d0f077c586a094af45164f5f76",
+      "Variable.java": "7da8e0f32aa3095f84e14d0d75c23eb984818785f95ffbd8acfe1605b1bac092",
+      "Integrator.java": "0fa481b49890babc6eed185bdae9d141a4fa3e8d29a61181e945b4bd09062ee2",
+      "SingleVariableIntegrator.java": "510d5b1210113698dae4e8435a108300b8a6ab3e45d47a9f7f86ad4e69c8c785",
+      "SymbolicResolutionIntegrator.kt": "bb051dbf1a2577cb5c9ff9481ba856bb2b64a46f08426cfca8cef3c784d40202",
+      "FcidPilot.java": "cf4519edbf6fef95b303969c9d4c772334a2b16ede627069b9b19015d7dcad65",
+      "KbPackageMarker.java": "68dde87ab7a3e3f70000cf2bcb6f9df276e656ca2905e652c5c063dd2bfd1b46",
+      "KnownAnswer.java": "ef9f106467e4ef895ae36d3a37f25b57020a3f8255563f4eebae41bd886b4089",
+      "XADDiagram.java": "ecd9cb194120f3e83e1c710179a292b46bd0e51949c0ea6c8c6e42f647615d49"
+    }
+  },
+  "pair": 5,
+  "heap_mib": 2048,
+  "timeout_seconds": 55,
+  "event_sha256": "80300d4cd6b7aad23eec1895e59ca303010956f73bfafec687768d12689e3ebd",
+  "actions": {
+    "5/share:A:3": {
+      "wall_ns": 276093200,
+      "score": 0.2183764490315801,
+      "symbolic_ns": 113378000,
+      "intervals": 1,
+      "reference": 0.2183764490315801,
+      "preprocessing_ns": 37218900,
+      "encoded_sha256": "41c8ae7a69b10f65fac959d7caf896477f64a83cf6efeb3d35e4d61a77c0d373",
+      "status": "match"
+    },
+    "5/share:B:3": {
+      "wall_ns": 271031400,
+      "score": 0.364057946097492,
+      "symbolic_ns": 111905600,
+      "intervals": 1,
+      "reference": 0.364057946097492,
+      "preprocessing_ns": 25211600,
+      "encoded_sha256": "572095e3433b4d2aa22daf7273f36948c4460b1c835d7cd4f01ee05f220ea00c",
+      "status": "match"
+    },
+    "5/factor:1500125000": {
+      "wall_ns": 286358400,
+      "score": 0.16606959041985803,
+      "symbolic_ns": 117189100,
+      "intervals": 1,
+      "reference": 0.16606959041985803,
+      "preprocessing_ns": 53160100,
+      "encoded_sha256": "6e5c3b8efb25bbbcd5285e816e304501791546cc6b84feca45d28bc2df85d055",
+      "status": "match"
+    },
+    "5/factor:1500127000": {
+      "wall_ns": 922216800,
+      "score": 0.6251011354771203,
+      "symbolic_ns": 726863800,
+      "intervals": 24,
+      "reference": 0.6251011354771203,
+      "preprocessing_ns": 7889645000,
+      "encoded_sha256": "f3372f13fd4efc8b1385c152fd612b0be93035856e4f5a9563e5b29982920834",
+      "status": "match"
+    },
+    "5/factor:2001319000": {
+      "wall_ns": 294799800,
+      "score": 0.17498609388637676,
+      "symbolic_ns": 119241600,
+      "intervals": 1,
+      "reference": 0.17498609388637676,
+      "preprocessing_ns": 84670000,
+      "encoded_sha256": "b99a05a76229f3e61aa86e10907389bc0d9cb12f5fd9750dc3dedddf975e7534",
+      "status": "match"
+    },
+    "5/factor:2002330000": {
+      "wall_ns": 291867300,
+      "score": 0.17547515809692588,
+      "symbolic_ns": 115788900,
+      "intervals": 1,
+      "reference": 0.17547515809692588,
+      "preprocessing_ns": 78532800,
+      "encoded_sha256": "a0cfceb7f867ad9b67c8c257c120f47c5659677476efaea471ad266fe41e5964",
+      "status": "match"
+    },
+    "5/factor:2002365000": {
+      "wall_ns": 291924000,
+      "score": 0.17806139595610065,
+      "symbolic_ns": 116501100,
+      "intervals": 1,
+      "reference": 0.1780613959561007,
+      "preprocessing_ns": 80922600,
+      "encoded_sha256": "db43027232ec8da9b42a754261c8ccf4df8487f9aec2e2c6ec59bda66a015004",
+      "status": "match"
+    },
+    "5/factor:2003128000": {
+      "wall_ns": 304316600,
+      "score": 0.17386704865884917,
+      "symbolic_ns": 134124100,
+      "intervals": 2,
+      "reference": 0.17386704865884917,
+      "preprocessing_ns": 144400000,
+      "encoded_sha256": "caff533d6c76fbb042f04405dd52fe6d5c051d2b5e5e23e91f8ca5ca8b420f16",
+      "status": "match"
+    },
+    "5/factor:2201019000": {
+      "wall_ns": 676680700,
+      "score": 0.623180488883778,
+      "symbolic_ns": 471462800,
+      "intervals": 25,
+      "reference": 0.623180488883778,
+      "preprocessing_ns": 9311569200,
+      "encoded_sha256": "b235921525955a3477162e10ef49513a765b6fa2c40bade1d7cb14d2d6a2ae1e",
+      "status": "match"
+    },
+    "5/factor:3600222000": {
+      "wall_ns": 283862700,
+      "score": 0.16000635637522612,
+      "symbolic_ns": 115824000,
+      "intervals": 1,
+      "reference": 0.16000635637522612,
+      "preprocessing_ns": 78853200,
+      "encoded_sha256": "eafbaff617a97b067c04b829430c58cc2929f63893e053232fa0c68a60a25b83",
+      "status": "match"
+    },
+    "5/factor:3600223000": {
+      "wall_ns": 287375300,
+      "score": 0.16000635637522617,
+      "symbolic_ns": 119126500,
+      "intervals": 1,
+      "reference": 0.16000635637522617,
+      "preprocessing_ns": 78895600,
+      "encoded_sha256": "a4d9f50a218a99cc6ec5b20b69219568779bdb75d4e9e3075be751dbc5fc43cb",
+      "status": "match"
+    },
+    "5/factor:3600224000": {
+      "wall_ns": 298827900,
+      "score": 0.15806723293589311,
+      "symbolic_ns": 117749900,
+      "intervals": 1,
+      "reference": 0.15806723293589311,
+      "preprocessing_ns": 77814400,
+      "encoded_sha256": "2e9d2f8121576effce568e49a7b9068baa224919d92dc592d6caa8fe9bc6dbb7",
+      "status": "match"
+    },
+    "5/factor:600350000": {
+      "wall_ns": 485549100,
+      "score": 0.46237632126401823,
+      "symbolic_ns": 301182200,
+      "intervals": 4,
+      "reference": 0.46237632126401823,
+      "preprocessing_ns": 384377200,
+      "encoded_sha256": "5090c58e12d7ec325c0d0cca1d1a87ea5ee35787f5538cdeeabe01958874b69f",
+      "status": "match"
+    }
+  },
+  "reference_choice": "5/factor:1500127000",
+  "symbolic_choice": "5/factor:1500127000",
+  "conditional_loss_pp": 0.0
+}

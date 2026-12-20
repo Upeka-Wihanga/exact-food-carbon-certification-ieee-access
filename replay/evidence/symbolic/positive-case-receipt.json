@@ -1,0 +1,173 @@
+{
+  "build": {
+    "java": "openjdk version \"17.0.21.1\" 2026-11-17 LTS\nOpenJDK Runtime Environment Microsoft-16142590 (build 17.0.21.1+2-LTS)\nOpenJDK 64-Bit Server VM Microsoft-16142590 (build 17.0.21.1+2-LTS, mixed mode, sharing)",
+    "kotlin": "info: kotlinc-jvm 1.9.24 (JRE 17.0.21.1+2-LTS)",
+    "xadd_commit": "eb1dea5e501375145eb7b83a7aa7746f9788398a",
+    "kernel_commit": "d4af4a87e01d6d67b240b0fcac678499bedb6b10",
+    "fixture_score": 0.75,
+    "input_sha256": {
+      "XADD.java": "a5d4fe8b8e9807f96cc599153bb5d16bba84e1d0f077c586a094af45164f5f76",
+      "Variable.java": "7da8e0f32aa3095f84e14d0d75c23eb984818785f95ffbd8acfe1605b1bac092",
+      "Integrator.java": "0fa481b49890babc6eed185bdae9d141a4fa3e8d29a61181e945b4bd09062ee2",
+      "SingleVariableIntegrator.java": "510d5b1210113698dae4e8435a108300b8a6ab3e45d47a9f7f86ad4e69c8c785",
+      "SymbolicResolutionIntegrator.kt": "bb051dbf1a2577cb5c9ff9481ba856bb2b64a46f08426cfca8cef3c784d40202",
+      "FcidPilot.java": "cf4519edbf6fef95b303969c9d4c772334a2b16ede627069b9b19015d7dcad65",
+      "KbPackageMarker.java": "68dde87ab7a3e3f70000cf2bcb6f9df276e656ca2905e652c5c063dd2bfd1b46",
+      "KnownAnswer.java": "ef9f106467e4ef895ae36d3a37f25b57020a3f8255563f4eebae41bd886b4089",
+      "XADDiagram.java": "ecd9cb194120f3e83e1c710179a292b46bd0e51949c0ea6c8c6e42f647615d49"
+    }
+  },
+  "events": {
+    "pairs": [
+      5
+    ],
+    "actions": 13,
+    "event_sha256": "80300d4cd6b7aad23eec1895e59ca303010956f73bfafec687768d12689e3ebd",
+    "input_hashes": {
+      "Recipes_WWEIA_FCID_0510.csv": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+      "fcid-pair-index.csv": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+      "factors.csv": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b"
+    }
+  },
+  "heap_mib": 2048,
+  "timeout_seconds": 30,
+  "workers": 1,
+  "actions": {
+    "5/share:A:3": {
+      "status": "match",
+      "reference": 0.2183764490315801,
+      "reference_ns": 548300,
+      "wall_ns": 316337500,
+      "score": 0.2183764490315801,
+      "symbolic_ns": 115350700,
+      "preprocessing_ns": 38964400,
+      "reduced_input_sha256": "41c8ae7a69b10f65fac959d7caf896477f64a83cf6efeb3d35e4d61a77c0d373"
+    },
+    "5/share:B:3": {
+      "status": "match",
+      "reference": 0.364057946097492,
+      "reference_ns": 521000,
+      "wall_ns": 275810000,
+      "score": 0.364057946097492,
+      "symbolic_ns": 115513200,
+      "preprocessing_ns": 24223300,
+      "reduced_input_sha256": "572095e3433b4d2aa22daf7273f36948c4460b1c835d7cd4f01ee05f220ea00c"
+    },
+    "5/factor:1500125000": {
+      "status": "match",
+      "reference": 0.16606959041985803,
+      "reference_ns": 1591100,
+      "wall_ns": 287703100,
+      "score": 0.16606959041985803,
+      "symbolic_ns": 118109100,
+      "preprocessing_ns": 16341700,
+      "reduced_input_sha256": "b4fa2687700456fdab302e193a06f54264f808d4f7c965558f41fd57e6261174"
+    },
+    "5/factor:1500127000": {
+      "status": "error",
+      "reference": 0.6251011354771203,
+      "reference_ns": 20992600,
+      "wall_ns": 16578905800,
+      "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:382)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n",
+      "preprocessing_ns": 120879200,
+      "reduced_input_sha256": "4ab9c7373fbcae5c9a8b10be407cb74bfd14b1bab2be8d6cf75ff8327ac5fb5e"
+    },
+    "5/factor:2001319000": {
+      "status": "match",
+      "reference": 0.17498609388637676,
+      "reference_ns": 1631400,
+      "wall_ns": 313854800,
+      "score": 0.17498609388637676,
+      "symbolic_ns": 124311100,
+      "preprocessing_ns": 17873600,
+      "reduced_input_sha256": "cb271347ab28b3b0697543041f83a0f1ce84b0ba7fcabe1bc6b2c160972366da"
+    },
+    "5/factor:2002330000": {
+      "status": "match",
+      "reference": 0.17547515809692588,
+      "reference_ns": 1647000,
+      "wall_ns": 301733800,
+      "score": 0.17547515809692588,
+      "symbolic_ns": 135215100,
+      "preprocessing_ns": 17745300,
+      "reduced_input_sha256": "9d6ae8adcbf7ef152dbbe4ada758194448f2955971ea95553fd692925c0aefbc"
+    },
+    "5/factor:2002365000": {
+      "status": "match",
+      "reference": 0.1780613959561007,
+      "reference_ns": 1629000,
+      "wall_ns": 312106600,
+      "score": 0.17806139595610065,
+      "symbolic_ns": 133092800,
+      "preprocessing_ns": 17355000,
+      "reduced_input_sha256": "ad76a7e8ae892f6da95c95f6ba2ab613478dc2339c4301a8ea3c9135e60457f2"
+    },
+    "5/factor:2003128000": {
+      "status": "match",
+      "reference": 0.17386704865884917,
+      "reference_ns": 2507500,
+      "wall_ns": 345844400,
+      "score": 0.1738670486588491,
+      "symbolic_ns": 167383600,
+      "preprocessing_ns": 18576700,
+      "reduced_input_sha256": "444fa41f3bdc4477d9285f2fa50e812e9301aab4594687a5f8c9e3fc89ea626e"
+    },
+    "5/factor:2201019000": {
+      "status": "error",
+      "reference": 0.623180488883778,
+      "reference_ns": 24104800,
+      "wall_ns": 21182857400,
+      "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat xadd.XADD.getINode(XADD.java:380)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.getINodeCanonApplyTrick(XADD.java:421)\n\tat xadd.XADD.getINodeCanon(XADD.java:396)\n\tat diagram.SymbolicResolutionIntegrator.integrate$ite(SymbolicResolutionIntegrator.kt:78)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:144)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:140)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:140)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:140)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:140)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:140)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:140)\n\tat ",
+      "preprocessing_ns": 127157100,
+      "reduced_input_sha256": "5b3b5de09853d2abb6cbf98477cad2105f659ea6f0d1a94ebee5eba1b27ebbcf"
+    },
+    "5/factor:3600222000": {
+      "status": "match",
+      "reference": 0.16000635637522612,
+      "reference_ns": 1751800,
+      "wall_ns": 342019300,
+      "score": 0.16000635637522612,
+      "symbolic_ns": 143934100,
+      "preprocessing_ns": 20584200,
+      "reduced_input_sha256": "25c61410f4ff421a041c10216c44d3147a8c6265927acff14e5de1bb1ba9dcf9"
+    },
+    "5/factor:3600223000": {
+      "status": "match",
+      "reference": 0.16000635637522617,
+      "reference_ns": 1672900,
+      "wall_ns": 303941700,
+      "score": 0.16000635637522617,
+      "symbolic_ns": 125755200,
+      "preprocessing_ns": 18409200,
+      "reduced_input_sha256": "65ac20eda2026dc801ba0f53ffa0abc1d65bdacf22a0d2d70acb1d2cf8832312"
+    },
+    "5/factor:3600224000": {
+      "status": "match",
+      "reference": 0.15806723293589311,
+      "reference_ns": 2071500,
+      "wall_ns": 301455400,
+      "score": 0.15806723293589311,
+      "symbolic_ns": 133862800,
+      "preprocessing_ns": 16400900,
+      "reduced_input_sha256": "a0db28072727b05925048dedd6042b91101483df6c2833aab4e12ef013774f76"
+    },
+    "5/factor:600350000": {
+      "status": "error",
+      "reference": 0.46237632126401823,
+      "reference_ns": 4214000,
+      "wall_ns": 21044721200,
+      "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:382)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.getINodeCanonApplyTrick(XADD.java:421)\n\tat xadd.XADD.getINodeCanon(XADD.java:396)\n\tat xadd.XADD.reduceSub(XADD.java:607)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.substitute(XADD.java:554)\n\tat diagram.SymbolicResolutionIntegrator.integrate(SymbolicResolutionIntegrator.kt:151)\n",
+      "preprocessing_ns": 28151900,
+      "reduced_input_sha256": "55e45f5dc8d9f59fa86ac83ce681f8d32433238047ef87bdd5308617feaf3ff9"
+    }
+  },
+  "cases": {
+    "5": {
+      "counts": {
+        "match": 10,
+        "error": 3
+      },
+      "total_actions": 13
+    }
+  }
+}

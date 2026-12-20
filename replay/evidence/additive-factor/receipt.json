@@ -1,0 +1,1381 @@
+{
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd",
+  "protocol_sha256": "851b13516a7d31cbde2126f6c7442874c942c4e691471f91368698e92289f1af",
+  "cases": [
+    {
+      "pair": [
+        "22000100",
+        "22400110"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "1589608826788207/25000000000000000",
+      "adaptive_gain_bound": "7580568666688420094692488174547/10107424888811919537804937099396",
+      "actions": [
+        {
+          "action": "factor:3400290000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222123499443112448924849/10107424888811919537804937099396",
+            "1"
+          ],
+          "exact_score": "2526856222123499443112448924849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999685458,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400293000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222123499443112448924849/10107424888811919537804937099396",
+            "1"
+          ],
+          "exact_score": "2526856222123499443112448924849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999685458,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "22000100",
+        "22400110"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "0",
+      "adaptive_gain_bound": "0",
+      "actions": [
+        {
+          "action": "factor:3400290000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222163239663781685349849/2526856222202979884451234274849",
+            "2526856222163239663781685349849/2526856222202979884451234274849"
+          ],
+          "exact_score": "2526856222163239663781685349849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999842728,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400293000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222163239663781685349849/2526856222202979884451234274849",
+            "2526856222163239663781685349849/2526856222202979884451234274849"
+          ],
+          "exact_score": "2526856222163239663781685349849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999842728,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "22400120",
+        "22201110"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "1589608826788207/25000000000000000",
+      "adaptive_gain_bound": "7580568666688420094692488174547/10107424888811919537804937099396",
+      "actions": [
+        {
+          "action": "factor:3400290000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222123499443112448924849/10107424888811919537804937099396",
+            "1"
+          ],
+          "exact_score": "2526856222123499443112448924849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999685458,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400293000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222123499443112448924849/10107424888811919537804937099396",
+            "1"
+          ],
+          "exact_score": "2526856222123499443112448924849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999685458,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "22400120",
+        "22201110"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "0",
+      "adaptive_gain_bound": "0",
+      "actions": [
+        {
+          "action": "factor:3400290000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222163239663781685349849/2526856222202979884451234274849",
+            "2526856222163239663781685349849/2526856222202979884451234274849"
+          ],
+          "exact_score": "2526856222163239663781685349849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999842728,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400293000",
+          "nominal_width": "1589608826788207/25000000000000000",
+          "bound": [
+            "2526856222163239663781685349849/2526856222202979884451234274849",
+            "2526856222163239663781685349849/2526856222202979884451234274849"
+          ],
+          "exact_score": "2526856222163239663781685349849/2526856222202979884451234274849",
+          "independent_reference": 0.9999999999842728,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "63137110",
+        "63135130"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "2382591162092576523/5000000000000000000",
+      "adaptive_gain_bound": "1",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "703798296090417/100000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1100266000",
+          "nominal_width": "29302808217800913/312500000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1202260000",
+          "nominal_width": "6815785599131869/62500000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "3151419971273871/125000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "63137110",
+        "63135130"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "2181432538093583957/5000000000000000000",
+      "adaptive_gain_bound": "1",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "703798296090417/100000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1100266000",
+          "nominal_width": "29302808217800913/312500000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1202260000",
+          "nominal_width": "6815785599131869/62500000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "3151419971273871/125000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "24107060",
+        "24122120"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "2713948040960349793/20000000000000000000",
+      "adaptive_gain_bound": "28506680245566542/46001492548963835",
+      "actions": [
+        {
+          "action": "factor:2001319000",
+          "nominal_width": "1595896083823279/100000000000000000",
+          "bound": [
+            "689575951228286293/1840059701958553400",
+            "1"
+          ],
+          "exact_score": "4429827997431247875522212023452157/7341360180891713276937670211496500",
+          "independent_reference": 0.6034069829404805,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000093000",
+          "nominal_width": "0",
+          "bound": [
+            "529986342845958393/1840059701958553400",
+            "1"
+          ],
+          "exact_score": "65769367723310285721291299136292286/95226179252956885325021946205825125",
+          "independent_reference": 0.690664775582373,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000096000",
+          "nominal_width": "9200298509792767/100000000000000000",
+          "bound": [
+            "17494812303397293/46001492548963835",
+            "1"
+          ],
+          "exact_score": "65769367723310285721291299136292286/95226179252956885325021946205825125",
+          "independent_reference": 0.6906647755823732,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:600350000",
+          "nominal_width": "169806149289933327/10000000000000000000",
+          "bound": [
+            "17494812303397293/46001492548963835",
+            "1"
+          ],
+          "exact_score": "2489420984540993467/4600149254896383500",
+          "independent_reference": 0.5411609160053366,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "24107060",
+        "24122120"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "181501829072819499/5000000000000000000",
+      "adaptive_gain_bound": "237047762024535531/1840059701958553400",
+      "actions": [
+        {
+          "action": "factor:2001319000",
+          "nominal_width": "1595896083823279/100000000000000000",
+          "bound": [
+            "796397699513206221/920029850979276700",
+            "1"
+          ],
+          "exact_score": "50513505489337287793155849542848/52438287006369380549554787224975",
+          "independent_reference": 0.9632943479485077,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000096000",
+          "nominal_width": "9200298509792767/100000000000000000",
+          "bound": [
+            "1603011939934017869/1840059701958553400",
+            "1"
+          ],
+          "exact_score": "50513505489337287793155849542848/52438287006369380549554787224975",
+          "independent_reference": 0.9632943479485075,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:600350000",
+          "nominal_width": "169806149289933327/10000000000000000000",
+          "bound": [
+            "1603011939934017869/1840059701958553400",
+            "1"
+          ],
+          "exact_score": "829806994848664489/920029850979276700",
+          "independent_reference": 0.901934860010706,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "53101200",
+        "53305080"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "30273246671690398427/60000000000000000000",
+      "adaptive_gain_bound": "7424334029842693391/13743166187687619060",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "363863719078745589/8000000000000000000",
+          "bound": [
+            "7796928472823827609/21989065900300190496",
+            "1"
+          ],
+          "exact_score": "22422137512492207871471958353228561/37307893933730487851680910962685220",
+          "independent_reference": 0.6010024996940422,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1201090000",
+          "nominal_width": "486497687558739/6250000000000000",
+          "bound": [
+            "4286744217906574301/10994532950150095248",
+            "1"
+          ],
+          "exact_score": "1170151317901873163/1766978509845551022",
+          "independent_reference": 0.6622329085395355,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500402000",
+          "nominal_width": "3405555246727326497/300000000000000000000",
+          "bound": [
+            "43611135845786106011/137431661876876190600",
+            "1"
+          ],
+          "exact_score": "861031050212925253/1472482091537959185",
+          "independent_reference": 0.5847480625816013,
+          "contained": true,
+          "score_difference": 3.3306690738754696e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:2003128000",
+          "nominal_width": "8797000109704373749/360000000000000000000",
+          "bound": [
+            "109377059843518236379/329835988504502857440",
+            "1"
+          ],
+          "exact_score": "428704352673874631146377784903787455/636618845527232076085245279822672552",
+          "independent_reference": 0.6734082028609006,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:600350000",
+          "nominal_width": "11263807902898910691/100000000000000000000",
+          "bound": [
+            "58804070076770808799/137431661876876190600",
+            "1"
+          ],
+          "exact_score": "11495217492142796237/17669785098455510220",
+          "independent_reference": 0.6505578550102218,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:7000146000",
+          "nominal_width": "229052769794793651/500000000000000000",
+          "bound": [
+            "6318832157844925669/13743166187687619060",
+            "1"
+          ],
+          "exact_score": "9314092528154277027444329969991874533805404648343306320303892197412691/13119899967347543294512392160875065981985756605496428299030651439451600",
+          "independent_reference": 0.7099210017862136,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "2837328447470241857/20000000000000000000",
+          "bound": [
+            "6318832157844925669/13743166187687619060",
+            "1"
+          ],
+          "exact_score": "57187801553643960225799500353136741479/81299973925189601300422500482813965200",
+          "independent_reference": 0.7034172188820984,
+          "contained": true,
+          "score_difference": 3.3306690738754696e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "53101200",
+        "53305080"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "1616501475284069633/3750000000000000000",
+      "adaptive_gain_bound": "2632135997490433001/5497266475075047624",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "363863719078745589/8000000000000000000",
+          "bound": [
+            "45736594653052025153/109945329501500952480",
+            "1"
+          ],
+          "exact_score": "6076574653737108453023382681640511/9672416945781978331917273212548020",
+          "independent_reference": 0.6282374599646502,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1201090000",
+          "nominal_width": "486497687558739/6250000000000000",
+          "bound": [
+            "24809697233999315059/54972664750750476240",
+            "1"
+          ],
+          "exact_score": "481855234619371895/687158309384380953",
+          "independent_reference": 0.7012288551834029,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500402000",
+          "nominal_width": "3405555246727326497/300000000000000000000",
+          "bound": [
+            "929483503695575266/2454136819229931975",
+            "1"
+          ],
+          "exact_score": "121424687482304963/196330945538394558",
+          "independent_reference": 0.6184694274727014,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:2003128000",
+          "nominal_width": "8797000109704373749/360000000000000000000",
+          "bound": [
+            "18518988101473842529/47119426929214693920",
+            "1"
+          ],
+          "exact_score": "3652007270445095180512142548384572917/5116529239978124463351786137834071992",
+          "independent_reference": 0.7137665200679494,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:600350000",
+          "nominal_width": "11263807902898910691/100000000000000000000",
+          "bound": [
+            "16811002609484229421/34357915469219047650",
+            "1"
+          ],
+          "exact_score": "9431745088222753153/13743166187687619060",
+          "independent_reference": 0.6862861846691901,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:7000146000",
+          "nominal_width": "229052769794793651/500000000000000000",
+          "bound": [
+            "2865130477584614623/5497266475075047624",
+            "1"
+          ],
+          "exact_score": "67864322810376182664123086516592372882945207814609621155330123978809695/91200332286855947429964267875313500991705486667439863128899691880753992",
+          "independent_reference": 0.7441236353933439,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "2837328447470241857/20000000000000000000",
+          "bound": [
+            "2865130477584614623/5497266475075047624",
+            "1"
+          ],
+          "exact_score": "690931905699307200461580429818864107/935506549276154316333628772678955216",
+          "independent_reference": 0.7385644774308786,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "91301080",
+        "91501060"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "363269513019505510479/100000000000000000000",
+      "adaptive_gain_bound": "1",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "3300110210367965313/40000000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:3100046000",
+          "nominal_width": "2522699994812977/10000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "54681966944854309659622018079200561/12278042836292067625957012286544562500",
+          "independent_reference": 0.004453638717012982,
+          "contained": true,
+          "score_difference": 5.204170427930421e-18,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400292000",
+          "nominal_width": "1589608826788207/100000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:3600222000",
+          "nominal_width": "20164075919052493/625000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:3600223000",
+          "nominal_width": "2810252696755027/156250000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:3600224000",
+          "nominal_width": "13695981901966409799/200000000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500110000",
+          "nominal_width": "3708209189787189/1250000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "54681966944854309659622018079200561/12278042836292067625957012286544562500",
+          "independent_reference": 0.004453638717012984,
+          "contained": true,
+          "score_difference": 3.469446951953614e-18,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "23002214370327984429/100000000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "91301080",
+        "91501060"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "232501721706716710729/100000000000000000000",
+      "adaptive_gain_bound": "526269326724317389457/593313470365950240000",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "3300110210367965313/40000000000000000000",
+          "bound": [
+            "33378279479615329217/395542313577300160000",
+            "1"
+          ],
+          "exact_score": "4196311204548110131/29665673518297512000",
+          "independent_reference": 0.14145342771199404,
+          "contained": true,
+          "score_difference": 8.326672684688674e-17,
+          "excluded": false
+        },
+        {
+          "action": "factor:3100046000",
+          "nominal_width": "2522699994812977/10000000000000000",
+          "bound": [
+            "67044143641632850543/593313470365950240000",
+            "1"
+          ],
+          "exact_score": "384968222123075351/1854104594893594500",
+          "independent_reference": 0.20763026162780668,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400292000",
+          "nominal_width": "1589608826788207/100000000000000000",
+          "bound": [
+            "43406752520291287543/593313470365950240000",
+            "1"
+          ],
+          "exact_score": "37477241066867157884875379528961199/294730102983143056849235244006150000",
+          "independent_reference": 0.1271578324967052,
+          "contained": true,
+          "score_difference": 8.326672684688674e-17,
+          "excluded": false
+        },
+        {
+          "action": "factor:3600222000",
+          "nominal_width": "20164075919052493/625000000000000000",
+          "bound": [
+            "45043395840551479423/593313470365950240000",
+            "1"
+          ],
+          "exact_score": "166028688972435699/1236069729929063000",
+          "independent_reference": 0.13431984050120216,
+          "contained": true,
+          "score_difference": 5.551115123125783e-17,
+          "excluded": false
+        },
+        {
+          "action": "factor:3600223000",
+          "nominal_width": "2810252696755027/156250000000000000",
+          "bound": [
+            "43615705419426297823/593313470365950240000",
+            "1"
+          ],
+          "exact_score": "166028688972435699/1236069729929063000",
+          "independent_reference": 0.13431984050120216,
+          "contained": true,
+          "score_difference": 5.551115123125783e-17,
+          "excluded": false
+        },
+        {
+          "action": "factor:3600224000",
+          "nominal_width": "13695981901966409799/200000000000000000000",
+          "bound": [
+            "6488684619264838059/79108462715460032000",
+            "1"
+          ],
+          "exact_score": "486170818786696337/3559880822195701440",
+          "independent_reference": 0.13656940865981876,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500110000",
+          "nominal_width": "3708209189787189/1250000000000000",
+          "bound": [
+            "67044143641632850543/593313470365950240000",
+            "1"
+          ],
+          "exact_score": "384968222123075351/1854104594893594500",
+          "independent_reference": 0.20763026162780668,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "23002214370327984429/100000000000000000000",
+          "bound": [
+            "5401613171985922081/49442789197162520000",
+            "1"
+          ],
+          "exact_score": "2319471555010659797/14832836759148756000",
+          "independent_reference": 0.15637410379912878,
+          "contained": true,
+          "score_difference": 5.551115123125783e-17,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "58157210",
+        "58103250"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "15758714212092503391/10000000000000000000",
+      "adaptive_gain_bound": "1",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "2111394888271251/80000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1304178000",
+          "nominal_width": "2989165208796871/75000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1400113000",
+          "nominal_width": "1875111273518909673/4000000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500120000",
+          "nominal_width": "7058448729587009/320000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500323000",
+          "nominal_width": "790642633622447/5000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400293000",
+          "nominal_width": "1589608826788207/10000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000093000",
+          "nominal_width": "9200298509792767/160000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000095000",
+          "nominal_width": "27600895529378301/160000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000096000",
+          "nominal_width": "9200298509792767/80000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "3151419971273871/50000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "58157210",
+        "58103250"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "1362004686996023801/1000000000000000000",
+      "adaptive_gain_bound": "1",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "2111394888271251/80000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1304178000",
+          "nominal_width": "2989165208796871/75000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1400113000",
+          "nominal_width": "1875111273518909673/4000000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500120000",
+          "nominal_width": "7058448729587009/320000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500323000",
+          "nominal_width": "790642633622447/5000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:3400293000",
+          "nominal_width": "1589608826788207/10000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000093000",
+          "nominal_width": "9200298509792767/160000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000095000",
+          "nominal_width": "27600895529378301/160000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:4000096000",
+          "nominal_width": "9200298509792767/80000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "3151419971273871/50000000000000000",
+          "bound": [
+            "0",
+            "1"
+          ],
+          "exact_score": "0",
+          "independent_reference": 0.0,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "57306700",
+        "57132000"
+      ],
+      "share_state": "recorded_share_bands",
+      "status": "complete",
+      "deviation_bound": "51729801817243293547/980000000000000000000",
+      "adaptive_gain_bound": "13578200309135446333/48398777330714646066",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "410314406620713111/196000000000000000000",
+          "bound": [
+            "231514298422651411327/677582882630005044924",
+            "77413301332301596087/96797554661429292132"
+          ],
+          "exact_score": "665826028895789687680928575234471691/1524551175055433131709393722418455050",
+          "independent_reference": 0.43673576839529893,
+          "contained": true,
+          "score_difference": 4.996003610813204e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:103082000",
+          "nominal_width": "8477401857774641/19600000000000000000",
+          "bound": [
+            "56657798150501727703/169395720657501261231",
+            "268505001752733336047/338791441315002522462"
+          ],
+          "exact_score": "17748865246233722974/43323525604545481053",
+          "independent_reference": 0.4096819222019072,
+          "contained": true,
+          "score_difference": 2.7755575615628914e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:103298000",
+          "nominal_width": "554030655754253087/245000000000000000000",
+          "bound": [
+            "116003975096195875853/338791441315002522462",
+            "19370955753423268321/24199388665357323033"
+          ],
+          "exact_score": "17748865246233722974/43323525604545481053",
+          "independent_reference": 0.4096819222019072,
+          "contained": true,
+          "score_difference": 2.7755575615628914e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500026000",
+          "nominal_width": "3021788151488311/7500000000000000000",
+          "bound": [
+            "163451748397347859/488876538694087334",
+            "44743577848515324488/56465240219167087077"
+          ],
+          "exact_score": "39272578025942747717455271991840383/95210557347284363998568444655615624",
+          "independent_reference": 0.41248133736571313,
+          "contained": true,
+          "score_difference": 3.3306690738754696e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500120000",
+          "nominal_width": "1114491904671633/12500000000000000",
+          "bound": [
+            "34820577021579199733/48398777330714646066",
+            "1"
+          ],
+          "exact_score": "67793848403343584233/86647051209090962106",
+          "independent_reference": 0.7824137977846235,
+          "contained": true,
+          "score_difference": 3.3306690738754696e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500233000",
+          "nominal_width": "1152351841207491573/5000000000000000000",
+          "bound": [
+            "34820577021579199733/48398777330714646066",
+            "1"
+          ],
+          "exact_score": "67793848403343584233/86647051209090962106",
+          "independent_reference": 0.7824137977846235,
+          "contained": true,
+          "score_difference": 3.3306690738754696e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500325000",
+          "nominal_width": "148912160393061/245000000000000000",
+          "bound": [
+            "113573264124028723331/338791441315002522462",
+            "134381334787879301986/169395720657501261231"
+          ],
+          "exact_score": "17748865246233722974/43323525604545481053",
+          "independent_reference": 0.4096819222019072,
+          "contained": true,
+          "score_difference": 2.7755575615628914e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500402000",
+          "nominal_width": "9065364454464933/122500000000000000000",
+          "bound": [
+            "112788575535123936527/338791441315002522462",
+            "133988990493426908584/169395720657501261231"
+          ],
+          "exact_score": "17748865246233722974/43323525604545481053",
+          "independent_reference": 0.4096819222019072,
+          "contained": true,
+          "score_difference": 2.7755575615628914e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "2940274833198521643/490000000000000000000",
+          "bound": [
+            "60750307830632961130/169395720657501261231",
+            "276690021112995802901/338791441315002522462"
+          ],
+          "exact_score": "358654343013677665021185447379230419732/759792921536927810322067787993354197095",
+          "independent_reference": 0.47204222735871665,
+          "contained": true,
+          "score_difference": 4.996003610813204e-16,
+          "excluded": false
+        }
+      ]
+    },
+    {
+      "pair": [
+        "57306700",
+        "57132000"
+      ],
+      "share_state": "fixed_midpoint_shares",
+      "status": "complete",
+      "deviation_bound": "6642069106424040367/196000000000000000000",
+      "adaptive_gain_bound": "67268217736263486763/338791441315002522462",
+      "actions": [
+        {
+          "action": "factor:101052000",
+          "nominal_width": "410314406620713111/196000000000000000000",
+          "bound": [
+            "287072667278020686463/677582882630005044924",
+            "486334740470741897473/677582882630005044924"
+          ],
+          "exact_score": "521005855913835291491997401650741/1035348845538494486729639200284180",
+          "independent_reference": 0.5032176914659671,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": true
+        },
+        {
+          "action": "factor:103082000",
+          "nominal_width": "8477401857774641/19600000000000000000",
+          "bound": [
+            "70547390364344046487/169395720657501261231",
+            "240725817325048698479/338791441315002522462"
+          ],
+          "exact_score": "1098651999251846931478571533295189/2296774993604016575051770424906025",
+          "independent_reference": 0.4783455072052496,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": true
+        },
+        {
+          "action": "factor:103298000",
+          "nominal_width": "554030655754253087/245000000000000000000",
+          "bound": [
+            "143783159523880513421/338791441315002522462",
+            "121707098060120559463/169395720657501261231"
+          ],
+          "exact_score": "778431893590917376505560143547267/1627285249559407342320445135416489",
+          "independent_reference": 0.478362287006338,
+          "contained": true,
+          "score_difference": 1.1102230246251565e-16,
+          "excluded": true
+        },
+        {
+          "action": "factor:1500026000",
+          "nominal_width": "3021788151488311/7500000000000000000",
+          "bound": [
+            "47017082022348901285/112930480438334174154",
+            "13371237925744850520/18821746739722362359"
+          ],
+          "exact_score": "553845762015344899/1152351841207491573",
+          "independent_reference": 0.4806221001347971,
+          "contained": true,
+          "score_difference": 5.551115123125783e-17,
+          "excluded": true
+        },
+        {
+          "action": "factor:1500120000",
+          "nominal_width": "1114491904671633/12500000000000000",
+          "bound": [
+            "271523223578739035699/338791441315002522462",
+            "1"
+          ],
+          "exact_score": "18433473820549690265152744824530231/21404779972653341107040602994145150",
+          "independent_reference": 0.861184924306637,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500233000",
+          "nominal_width": "1152351841207491573/5000000000000000000",
+          "bound": [
+            "271523223578739035699/338791441315002522462",
+            "1"
+          ],
+          "exact_score": "18433473820549690265152744824530231/21404779972653341107040602994145150",
+          "independent_reference": 0.8611849243066374,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": false
+        },
+        {
+          "action": "factor:1500325000",
+          "nominal_width": "148912160393061/245000000000000000",
+          "bound": [
+            "20193206935959051557/48398777330714646066",
+            "120491742574036983202/169395720657501261231"
+          ],
+          "exact_score": "183607991287952196/384117280402497191",
+          "independent_reference": 0.4779998210326768,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": true
+        },
+        {
+          "action": "factor:1500402000",
+          "nominal_width": "9065364454464933/122500000000000000000",
+          "bound": [
+            "2868729795159358655/6914111047244949438",
+            "10918127116325871800/15399610968863751021"
+          ],
+          "exact_score": "183607991287952196/384117280402497191",
+          "independent_reference": 0.4779998210326768,
+          "contained": true,
+          "score_difference": 0.0,
+          "excluded": true
+        },
+        {
+          "action": "factor:9500362000",
+          "nominal_width": "2940274833198521643/490000000000000000000",
+          "bound": [
+            "74639900044475279914/169395720657501261231",
+            "248910836685311165333/338791441315002522462"
+          ],
+          "exact_score": "14862873142995487935957643267167605/29052356850524043592557930460712664",
+          "independent_reference": 0.5115892393675933,
+          "contained": true,
+          "score_difference": 2.220446049250313e-16,
+          "excluded": true
+        }
+      ]
+    }
+  ]
+}

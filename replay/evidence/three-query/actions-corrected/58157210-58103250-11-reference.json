@@ -1,0 +1,19 @@
+{
+  "pair": [
+    "58157210",
+    "58103250"
+  ],
+  "action": "factor:9500362000",
+  "arm": "reference",
+  "status": "complete",
+  "scores": {
+    "coarse": 0.0001979110074535129,
+    "fine": 0.00019791100745351287,
+    "midpoint": 0.00017592470002520636,
+    "warnings": [],
+    "evaluations": 1017,
+    "compute_seconds": 31.864300800021738
+  },
+  "wall_seconds": 33.43822179999552,
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd"
+}

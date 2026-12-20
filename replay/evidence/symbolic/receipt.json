@@ -1,0 +1,191 @@
+{
+  "known_answer": 0.75,
+  "source_hashes": {
+    "pilot-events.tsv": "a34e6a42e846da59da33347b567bae898d81736f2f2a7ccb7367bdd172482879",
+    "pilot-reference.json": "4b5b01028f6299d267947b1fc07f1fb092b2180034740fa9bf3feaa13165bcb7",
+    "FcidPilot.class": "3091f256c96c269928466a6c10402cbce7556de548b2af8d42ea890d1819bbd8"
+  },
+  "arms": {
+    "original": {
+      "counts": {
+        "error": 9,
+        "timeout": 1
+      },
+      "actions": {
+        "7/share:A:1": {
+          "status": "error",
+          "reference": 0.9608421306375193,
+          "reference_ns": 444600,
+          "wall_ns": 10883532000,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:382)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n",
+          "preprocessing_ns": 700
+        },
+        "7/share:B:1": {
+          "status": "error",
+          "reference": 0.9621042227828361,
+          "reference_ns": 397500,
+          "wall_ns": 13941825800,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.lang.Integer.valueOf(Integer.java:1081)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:464)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:450)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:450)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:450)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n\tat xadd.XADD.reduceInsertNodeInt(XADD.java:449)\n",
+          "preprocessing_ns": 900
+        },
+        "7/factor:101052000": {
+          "status": "error",
+          "reference": 0.9595860911869597,
+          "reference_ns": 1383800,
+          "wall_ns": 14995871800,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:381)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.getINodeCanonApplyTrick(XADD.java:418)\n",
+          "preprocessing_ns": 400
+        },
+        "7/factor:2003128000": {
+          "status": "error",
+          "reference": 0.9600813672246515,
+          "reference_ns": 1472100,
+          "wall_ns": 5500739400,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.applyInt(XADD.java:904)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.getINodeCanonApplyTrick(XADD.java:420)\n\tat xadd.XADD.getINodeCanon(XADD.java:396)\n\tat xadd.XADD.reduceSub(XADD.java:607)\n",
+          "preprocessing_ns": 400
+        },
+        "7/factor:3600222000": {
+          "status": "error",
+          "reference": 0.9594356603800729,
+          "reference_ns": 1289400,
+          "wall_ns": 9220261000,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:382)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n",
+          "preprocessing_ns": 400
+        },
+        "7/factor:3600223000": {
+          "status": "error",
+          "reference": 0.9665423000017007,
+          "reference_ns": 1247900,
+          "wall_ns": 9609928200,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:382)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n",
+          "preprocessing_ns": 400
+        },
+        "7/factor:3600224000": {
+          "status": "error",
+          "reference": 0.9592143913808647,
+          "reference_ns": 1246000,
+          "wall_ns": 11577780600,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:382)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n",
+          "preprocessing_ns": 500
+        },
+        "7/factor:600350000": {
+          "status": "error",
+          "reference": 0.9595250652872347,
+          "reference_ns": 1231100,
+          "wall_ns": 12726668800,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.newNode(HashMap.java:1901)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:629)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:382)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n",
+          "preprocessing_ns": 400
+        },
+        "7/factor:9500110000": {
+          "status": "timeout",
+          "reference": 0.9666205886139257,
+          "wall_ns": 15114141300,
+          "preprocessing_ns": 300
+        },
+        "7/factor:9500362000": {
+          "status": "error",
+          "reference": 0.9609505478049647,
+          "reference_ns": 1270100,
+          "wall_ns": 8816532200,
+          "diagnostic": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.util.HashMap.resize(HashMap.java:702)\n\tat java.base/java.util.HashMap.putVal(HashMap.java:661)\n\tat java.base/java.util.HashMap.put(HashMap.java:610)\n\tat xadd.XADD.getINode(XADD.java:381)\n\tat xadd.XADD.applyInt(XADD.java:897)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:894)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.applyInt(XADD.java:893)\n\tat xadd.XADD.getINodeCanonApplyTrick(XADD.java:420)\n\tat xadd.XADD.getINodeCanon(XADD.java:396)\n\tat xadd.XADD.reduceSub(XADD.java:607)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:586)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n\tat xadd.XADD.reduceSub(XADD.java:585)\n",
+          "preprocessing_ns": 400
+        }
+      }
+    },
+    "reduced": {
+      "counts": {
+        "match": 9,
+        "timeout": 1
+      },
+      "actions": {
+        "7/share:A:1": {
+          "status": "match",
+          "reference": 0.9608421306375193,
+          "reference_ns": 444600,
+          "wall_ns": 298952100,
+          "score": 0.9608421306375192,
+          "symbolic_ns": 115696800,
+          "preprocessing_ns": 9857600
+        },
+        "7/share:B:1": {
+          "status": "match",
+          "reference": 0.9621042227828361,
+          "reference_ns": 397500,
+          "wall_ns": 284348600,
+          "score": 0.962104222782836,
+          "symbolic_ns": 117954300,
+          "preprocessing_ns": 9181900
+        },
+        "7/factor:101052000": {
+          "status": "match",
+          "reference": 0.9595860911869597,
+          "reference_ns": 1383800,
+          "wall_ns": 312782000,
+          "score": 0.9595860911869598,
+          "symbolic_ns": 133446300,
+          "preprocessing_ns": 9751900
+        },
+        "7/factor:2003128000": {
+          "status": "match",
+          "reference": 0.9600813672246515,
+          "reference_ns": 1472100,
+          "wall_ns": 298810600,
+          "score": 0.9600813672246516,
+          "symbolic_ns": 131269200,
+          "preprocessing_ns": 9122900
+        },
+        "7/factor:3600222000": {
+          "status": "match",
+          "reference": 0.9594356603800729,
+          "reference_ns": 1289400,
+          "wall_ns": 325054000,
+          "score": 0.9594356603800729,
+          "symbolic_ns": 149412000,
+          "preprocessing_ns": 9748700
+        },
+        "7/factor:3600223000": {
+          "status": "match",
+          "reference": 0.9665423000017007,
+          "reference_ns": 1247900,
+          "wall_ns": 496107600,
+          "score": 0.9665423000017007,
+          "symbolic_ns": 315892900,
+          "preprocessing_ns": 9529100
+        },
+        "7/factor:3600224000": {
+          "status": "match",
+          "reference": 0.9592143913808647,
+          "reference_ns": 1246000,
+          "wall_ns": 362304600,
+          "score": 0.9592143913808647,
+          "symbolic_ns": 133821500,
+          "preprocessing_ns": 10399800
+        },
+        "7/factor:600350000": {
+          "status": "match",
+          "reference": 0.9595250652872347,
+          "reference_ns": 1231100,
+          "wall_ns": 323213000,
+          "score": 0.9595250652872348,
+          "symbolic_ns": 138328400,
+          "preprocessing_ns": 9799800
+        },
+        "7/factor:9500110000": {
+          "status": "timeout",
+          "reference": 0.9666205886139257,
+          "wall_ns": 15062301400,
+          "preprocessing_ns": 89452100
+        },
+        "7/factor:9500362000": {
+          "status": "match",
+          "reference": 0.9609505478049647,
+          "reference_ns": 1270100,
+          "wall_ns": 703616000,
+          "score": 0.9609505478049647,
+          "symbolic_ns": 505903200,
+          "preprocessing_ns": 10507200
+        }
+      }
+    }
+  }
+}

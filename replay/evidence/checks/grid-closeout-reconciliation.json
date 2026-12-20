@@ -1,0 +1,59 @@
+{
+  "archive_result_hashes": {
+    "grid-disagreement-reaudit": "f3453c3144441a7350fe2c88aae189911c6fc4b86692774e531860d08e2df2e4",
+    "unresolved-grid-refinement": "74155704f7227c8ac5ca1cb6b688b670f081a938ea793d60c9eb14669f45e5f7"
+  },
+  "minimum_confirmed_loss_threshold_pp": 1e-06,
+  "counts": {
+    "grid9": {
+      "confirmed": 22,
+      "unresolved": 35
+    },
+    "grid17": {
+      "confirmed": 7,
+      "unresolved": 32
+    },
+    "rectangular64": {
+      "confirmed": 1,
+      "unresolved": 16
+    }
+  },
+  "targeted_witnesses": {
+    "grid17": {
+      "direct_scorer_loss_pp": 0.5739791152461704,
+      "exact_action": "factor:9500110000",
+      "exact_action_bounds": [
+        0.83984375,
+        0.84375
+      ],
+      "grid_action": "share:A:3",
+      "grid_action_bounds": [
+        0.833984375,
+        0.837890625
+      ],
+      "independent_loss_lower_bound_pp": 0.1953125,
+      "pair_ids": [
+        "11541500",
+        "11121300"
+      ]
+    },
+    "grid9": {
+      "direct_scorer_loss_pp": 6.658358670537767,
+      "exact_action": "factor:9500109000",
+      "exact_action_bounds": [
+        0.9026947021484375,
+        0.9072265625
+      ],
+      "grid_action": "share:A:1",
+      "grid_action_bounds": [
+        0.837890625,
+        0.841796875
+      ],
+      "independent_loss_lower_bound_pp": 6.08978271484375,
+      "pair_ids": [
+        "91101020",
+        "91709000"
+      ]
+    }
+  }
+}

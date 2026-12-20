@@ -1,0 +1,19 @@
+{
+  "pair": [
+    "24107060",
+    "24122120"
+  ],
+  "action": "share:B:1",
+  "arm": "envelope",
+  "status": "complete",
+  "scores": {
+    "lower": 0.8289564395765656,
+    "upper": 0.8289564395765656,
+    "width": 0.0,
+    "root_brackets": 0,
+    "pre_envelope_intervals": 0,
+    "compute_seconds": 0.03309270000318065
+  },
+  "wall_seconds": 1.6195882000029087,
+  "registration_sha256": "f4003962419f82b98f98f62bda6c00a23bf50694413a709f3ad4d48d6242d5cd"
+}
