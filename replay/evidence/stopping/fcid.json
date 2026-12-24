@@ -1,0 +1,29 @@
+{
+  "paired_trials": 6912,
+  "outcome_mismatches": 0,
+  "trace_sha256": "d41e89bc0b5a9a05f25eebc955e094831a23e8732a4b5cc612c471dfa72fe4e8",
+  "exact": {
+    "certificates": 3405,
+    "queries": 10265,
+    "low_max_actions": 4978,
+    "affected_trials": 2866,
+    "retained_certificates": 3405,
+    "retained_queries": 5287,
+    "first_low_trials": 2112,
+    "zero_max_actions": 4978,
+    "original_pct": 49.26215277777778,
+    "prefix_pct": 49.26215277777778
+  },
+  "B4": {
+    "certificates": 3404,
+    "queries": 10159,
+    "low_max_actions": 6454,
+    "affected_trials": 3789,
+    "retained_certificates": 2858,
+    "retained_queries": 2869,
+    "first_low_trials": 3504,
+    "zero_max_actions": 6454,
+    "original_pct": 49.24768518518518,
+    "prefix_pct": 41.348379629629626
+  }
+}

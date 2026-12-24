@@ -1,6 +1,8 @@
 {
-  "archive_sha256": "6a82bcfb1a85cc6f07e32cb1eae21ccf336a1372ef22b333325a0be91eff124b",
-  "archive_payloads_verified": 258,
+  "archive_sha256": "58eafe86ab49156cd26f5e71b56a2c28f069c778b7380f1a651eac1c7456d526",
+  "archive_payloads_verified": 255,
+  "fcid_source_base": "7fc4023279c84631ee58f9ff22948ddcc78ba544",
+  "fcid_source_base_origin": "Verified provider archive manifest",
   "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
   "provider_hashes": {
     "Carbon footprint and nutrition estimation of Chinese cuisines.xlsx": "22b55adad2b463fcff60f486560c66468923323609371ddaa5b3d42ddd34b80b",
@@ -48,7 +50,7 @@
       0.2787832404877019
     ],
     "safety": "fail-fast on any illegal acquisition, out-of-set observation or false direction",
-    "runtime_seconds": 35.379842300004384
+    "runtime_seconds": 38.78962129994761
   },
   "dependence_result_hashes": {
     "scoring": "21552c8d59c5f39616e511a572e93ba4a6b2b9e0418332c296e07f7ed8dee12e",

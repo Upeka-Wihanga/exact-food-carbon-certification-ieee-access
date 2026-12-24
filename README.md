@@ -1,6 +1,8 @@
 # Exact Scoring and Adaptive Query Limits for Robust Food Carbon Certification
 
-The software compares modeled upstream food ingredient emissions under incomplete disclosure and evaluates which observations can resolve a ranking. This is the v1.0.0 software and reproducibility release for the research manuscript.
+The software compares modeled upstream food ingredient emissions under incomplete disclosure and evaluates which observations can resolve a ranking. This is the v1.1.0 software and reproducibility release for the research manuscript.
+
+The [standalone supplement](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.0) matches the replay/ folder. Version 1.1.0 adds the [retrospective stopping audit](replay/STOPPING_AUDIT.md), a bootstrap seed check and the [source for the two constructed figures](replay/tools/draw_figures.py). The registered experiments and their outcomes are unchanged. See the [release map](replay/RELEASE_MAP.md) for the differences from v1.0.0.
 
 ## Reproduce the manuscript claims
 

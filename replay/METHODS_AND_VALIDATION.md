@@ -21,7 +21,8 @@ Proposition 3 computes the maximum of affine continuations by sorting their slop
 | --- | --- |
 | Mathematical certificate | Certify if the upper gap is strictly negative or the lower gap strictly positive. A positive emissions margin shifts both thresholds. |
 | Ideal acquisition | Select a query if the maximum score is positive. Use the fixed order among exact ties. With no eligible continuation, return the current certificate indicator. |
-| Matched implementation | Apply a 10⁻¹² emissions margin. On the probability scale, stop at a maximum of 10⁻¹² or below and use canonical order among candidates within 10⁻¹² of that maximum. The independent six-state tolerance is 2 × 10⁻¹⁰. |
+| Held-out comparisons | Continue while unresolved, under budget and with an available policy action. A zero maximum is eligible. See the [experiment matrix and sensitivity check](STOPPING_AUDIT.md). |
+| Matched screening study | Apply a 10⁻¹² emissions margin. On the probability scale, stop at a maximum of 10⁻¹² or below and use canonical order among candidates within 10⁻¹² of that maximum. The independent six-state tolerance is 2 × 10⁻¹⁰. |
 | Deployment verification | Use the larger of the configured emissions margin and the estimated roundoff margin. Numerical cushions and measured agreement support the registered checks. Analytical decision guarantees require valid score enclosures. |
 
 ## Selected-rank observations in the fresh FCID comparison

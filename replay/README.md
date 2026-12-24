@@ -1,8 +1,8 @@
 # Supplement to Exact Scoring and Adaptive Query Limits for Robust Food Carbon Certification
 
-Start with [the portable primary replay](PORTABLE_REPLAY.md) for a clean extraction. The historical primary replay guide below describes the verification scope.
+**Journal supplement v1.1.0** · [GitHub release](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.0)
 
-The embedded 12 December Provider Replay archive preserves the original replay instructions and evidence. Status notes in its START_HERE.md describe that historical handoff. Use PRIMARY_REPLAY.md in this supplement as the entry point.
+Run the [portable replay](PORTABLE_REPLAY.md) first. Then follow the [stopping audit](STOPPING_AUDIT.md) to reproduce the additional sensitivity analysis in Section VIII-C. The [release map](RELEASE_MAP.md) connects this supplement to the public software archive and lists the changes.
 
 This archive provides methods, versioned code, registered experiments, evidence and replay instructions. Entry hashes are in `SHA256SUMS.json`. Obtain the versioned provider inputs separately using the instructions and checksums in the primary replay guide.
 

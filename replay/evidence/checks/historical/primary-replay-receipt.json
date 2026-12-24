@@ -1,0 +1,59 @@
+{
+  "archive_sha256": "6a82bcfb1a85cc6f07e32cb1eae21ccf336a1372ef22b333325a0be91eff124b",
+  "archive_payloads_verified": 258,
+  "python": "3.12.16 (main, Dec  8 2026, 22:33:02) [MSC v.1944 64 bit (AMD64)]",
+  "provider_hashes": {
+    "Carbon footprint and nutrition estimation of Chinese cuisines.xlsx": "22b55adad2b463fcff60f486560c66468923323609371ddaa5b3d42ddd34b80b",
+    "Recipes_WWEIA_FCID_0510.csv": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+    "dataFIELDv1.0.xlsx": "a2e0c8a609c88e96d679799666c37e678b75f60050cdc2eeb3e8b2498e9d4759"
+  },
+  "index_sha256": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+  "factors_sha256": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b",
+  "fcid_confirmation": {
+    "scope": "local FCID confirmation using compact inputs",
+    "artifact_differences": {
+      "design.json": [
+        "input_sha256"
+      ],
+      "development.json": [],
+      "holdout_outcomes.json": [],
+      "summary.json": [
+        "design_sha256",
+        "runtime_seconds"
+      ]
+    },
+    "input_sha256": {
+      "compact-inputs/factors.csv": "07039be9e05fa793f99589910cc3ad2e4258d659be67b7ef2980394b86d2e52b",
+      "compact-inputs/fcid-pair-index.csv": "d35ee9992c8ef71f6936bf4d5ea08fe905ad63efca4030683df4243cc7c8fb27",
+      "data/raw/Carbon footprint and nutrition estimation of Chinese cuisines.xlsx": "22b55adad2b463fcff60f486560c66468923323609371ddaa5b3d42ddd34b80b",
+      "data/raw/Recipes_WWEIA_FCID_0510.csv": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56"
+    },
+    "design_sha256": "203b4cd8b23ce40901411c4a9ff33c1c8bb00e8a5cca51e0f6dbc8f6cf3e2fa0",
+    "development_pairs": 48,
+    "holdout_pairs": 144,
+    "coverage": {
+      "B0": 0.2152777777777778,
+      "B1": 0.47077546296296297,
+      "B2": 0.37514467592592593,
+      "B3": 0.48813657407407407,
+      "B4": 0.49247685185185186,
+      "continuous_greedy": 0.4168113425925926,
+      "exact_two_query": 0.4926215277777778,
+      "static_two_query": 0.4921875
+    },
+    "champion": "B4",
+    "difference_pp": 0.014467592592593004,
+    "paired_95_ci_pp": [
+      -0.24156344792719917,
+      0.2787832404877019
+    ],
+    "safety": "fail-fast on any illegal acquisition, out-of-set observation or false direction",
+    "runtime_seconds": 35.379842300004384
+  },
+  "dependence_result_hashes": {
+    "scoring": "21552c8d59c5f39616e511a572e93ba4a6b2b9e0418332c296e07f7ed8dee12e",
+    "audit": "4a57bcb17788aceeed90fabab8ec18781b6c086907745d01edae5ba6a2dbe017"
+  },
+  "six_state_audit": "Substantive fields match all four frozen artifacts",
+  "guan_claim_check": "Verified from archived arrays and bootstrap records"
+}
