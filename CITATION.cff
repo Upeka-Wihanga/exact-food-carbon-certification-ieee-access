@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the version you used."
 title: "Exact Scoring and Adaptive Query Limits for Robust Food Carbon Certification"
 type: software
-version: "1.1.0"
-date-released: 2026-12-24
+version: "1.1.1"
+date-released: 2026-12-25
 authors:
   - family-names: Dunuhinga
     given-names: Upeka Damindu Wihanga

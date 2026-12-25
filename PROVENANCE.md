@@ -1,7 +1,7 @@
 # Provenance and permissions
 
-The portable replay and its checksums are in [replay](replay). The v1.1.0 journal supplement packages these files with SHA-256
-`19c8c4a39f51aca2e6c2c35425fc61c647741adc1707c4d795789743f0ddcdba`. The [provider replay archive](replay/evidence/Provider_Replay_Fresh_Review_2026-12-12.zip) matches the frozen source snapshot. Use the [provider manifest](software/data/manifests/source_files.json) to identify and check the three separately acquired input files.
+The portable replay and its checksums are in [replay](replay). The v1.1.1 journal supplement packages these files with SHA-256
+`a3cc51fbfb8f5c868622ed4095fe6a83e78300590faee681376f7e9749676bf1`. The [provider replay archive](replay/evidence/Provider_Replay_Fresh_Review_2026-12-12.zip) matches the frozen source snapshot. Use the [provider manifest](software/data/manifests/source_files.json) to identify and check the three separately acquired input files.
 
 | Input | Provider |
 | --- | --- |
