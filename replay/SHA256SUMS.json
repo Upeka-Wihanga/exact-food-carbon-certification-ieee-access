@@ -1,12 +1,12 @@
 {
   "files": {
     "ADDITIVE_FACTOR_REPLAY.md": "0e87087957ebbf4b68e9a0d7101aa6ae5c5ea306637e67a7391d736721e214b7",
-    "METHODS_AND_VALIDATION.md": "3f37331f2bf43de9ce2d95a03001ad86229d245f9310eb1655d89dfef326f429",
+    "METHODS_AND_VALIDATION.md": "cb18849029a7407870213c226e9198c7e2a3b4db5f1274545f2cd540917f94af",
     "PORTABLE_REPLAY.md": "b0eb6e9044081fc254d7447dbe19d5486e8b70c25cd76eab4999356ef19d8c6a",
     "PRIMARY_REPLAY.md": "99ee3c97bf9d3ec4abc42665a5ec393541c50996e5a3ced36388de6e5ef2a3fd",
     "RANKING_PROOF_REPLAY.md": "4a6ff3490f285f84c96709660b1336e0329399b1382e54932105b13ab3d1284e",
-    "README.md": "25f7667fe8eb33aea0dc35a3207eb1ff56029c42d60fbbc4a5033c1601a02533",
-    "RELEASE_MAP.md": "1b7ba083c029034b2e602a8d753b917322c93bf71f39af4f5c65baeae6adb6ea",
+    "README.md": "5eac77cb45dd3db5302ede324847c5a4d536613f85d0bff3cfbb9e1ab85b5e40",
+    "RELEASE_MAP.md": "91e46ab5f1d898738adb296b7c2ebfd6e25d930c9d34db0b18c290db99d50a21",
     "STOPPING_AUDIT.md": "f3d8869aad46d4b35d398245af8baa760c92f8fcc6c4b47018abb7edb8485779",
     "THREE_QUERY_REPLAY.md": "ad0b57a8e596cd7fc48ba1a633b554016c30321493053f54a524a3fe8b9a6eec",
     "evidence/Provider_Replay_Fresh_Review_2026-12-12.zip": "58eafe86ab49156cd26f5e71b56a2c28f069c778b7380f1a651eac1c7456d526",
@@ -263,7 +263,7 @@
     "ranking-proof/scripts/symbolic-review/regenerate_development_events.py": "24a217272b6ebdede64f78646f87bec519b171f8772ac937b2ddeffd1aa3026d",
     "ranking-proof/scripts/symbolic-review/regenerate_events.py": "3971d0e680ef3c85e6863d6a2f9e9ddcdb27b35861de05fee5bde48feeff756e",
     "ranking-proof/scripts/symbolic-review/register_end_to_end.py": "588a854a7a5d31c391c605f2953307bb4194eb2a05de8dc289c8be434465339d",
-    "ranking-proof/src/food_carbon_cert/__init__.py": "99fe9b139f1569ecd605a591740b5265150e040e4375ab1a1369550248361ca5",
+    "ranking-proof/src/food_carbon_cert/__init__.py": "ca6bd63b07cd87d62f763b1da78a14bf73ba72a671d20bcc18758a74e3bc0cea",
     "ranking-proof/src/food_carbon_cert/acquisition/__init__.py": "a5563a90ab1d4901ef093324ca3e9720e61c25456afc2ee211915d5925064dbb",
     "ranking-proof/src/food_carbon_cert/certification/__init__.py": "dc0bb9701477006974d6085454f271bbdf94beebd0ecab5b1bc2deeb03cc2d14",
     "ranking-proof/src/food_carbon_cert/certification/certificate.py": "1ab12651f417c11d8be57b0eeeca7e53a8f8e472365a944bc180f571286543e8",
@@ -325,6 +325,7 @@
     "tools/draw_figures.py": "781f573e9d068c48a5e0c6d1d76ad434fa73878012702c83e24d7ad726d21efd",
     "tools/run_fcid_portable.py": "b137440619038bd4007ebff27e559131d8c2576107de6eda687525a004774ac5",
     "tools/stopping_audit.py": "a8785112680c70116a33010ed749147e77ae0caa21a0e39ce27d8ecfd9f5945d",
+    "tools/verify_disclosure.py": "3a8e96a95bc4f2bc94cb38d94d516eb9f5b019280566e522cca2da86ebd1ee99",
     "tools/verify_portable_replay.py": "c02ac40d15b907ef815eaad6d0cc53aa5d730cc928b0891a99dd64897b99c23d"
   }
 }

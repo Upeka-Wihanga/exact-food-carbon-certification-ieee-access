@@ -1,10 +1,14 @@
 # Release map
 
+## Version 1.1.2
+
+The [journal supplement](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.2) adds a checkpoint replay and clarifies timing and recipe reuse. Compare the [previous archive](https://doi.org/10.5281/zenodo.25621729). The registered designs, nested archive, scoring algorithms and outcome files are identical. The manifest covers every replay file except itself.
+
 ## Version 1.1.1
 
 This maintenance release updates the Python version declarations from 0.1.0 to 1.1.1, documentation, citation metadata and checksums. The algorithms, experiment inputs, results and nested provider replay are unchanged from [v1.1.0](https://doi.org/10.5281/zenodo.25610569).
 
-This ZIP is the journal supplement for [v1.1.1](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.1). The companion archive on Zenodo and the GitHub tag contain the same files under replay/. The public release asset is the standalone supplement. Verify its SHA-256 against RELEASE-MANIFEST.json at the root of the companion. No manuscript or raw provider file is distributed here.
+The previous ZIP was the journal supplement for [v1.1.1](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.1). The companion archive on Zenodo and the GitHub tag contain the same files under replay/. The public release asset is the standalone supplement. Verify its SHA-256 against RELEASE-MANIFEST.json at the root of the companion. No manuscript or raw provider file is distributed here.
 
 To reproduce the two constructed illustrations, use a separate plotting environment with Python 3.12 and ReportLab 4.4.10. From the supplement directory run *python tools/draw_figures.py*. The script checks the feasible endpoints, the threshold at 6 and the last of the nine midpoint nodes. It creates two vector PDFs. The cuisine chart is now Fig. 3. The plotting package is optional for numerical replay.
 
