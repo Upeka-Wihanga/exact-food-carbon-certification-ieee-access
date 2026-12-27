@@ -1,5 +1,9 @@
 # Release map
 
+## Version 1.2.0
+
+The [historical FCID study](START_HERE.md) adds the two-query stopping experiment and its verification materials. The [v1.1.2 release](https://doi.org/10.5281/zenodo.25628730) supplies the earlier evidence. The nested provider archive is byte-identical. Table V now reports request counts. The replay summary is Table VI. Earlier documents use the numbering in effect at the time.
+
 ## Version 1.1.2
 
 The [journal supplement](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.2) adds a checkpoint replay and clarifies timing and recipe reuse. Compare the [previous archive](https://doi.org/10.5281/zenodo.25621729). The registered designs, nested archive, scoring algorithms and outcome files are identical. The manifest covers every replay file except itself.

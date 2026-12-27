@@ -1,0 +1,20 @@
+{
+  "audit": {
+    "certificates": 73440,
+    "distinct_checks": 42730,
+    "queries": 166100,
+    "traces": 168448
+  },
+  "chord": "1e34fcde42c547834f9577e18d944917b1addb8bb76246205ada01803bd03d65",
+  "counts": {
+    "duplicate composition": 162,
+    "eligible": 298,
+    "incomplete records": 16,
+    "mapping": 295,
+    "size": 467
+  },
+  "roster": "d0304a77bf9508f4b41bb0b96a26ef03438b79e3f7394966b2a29ee2b8ebfe11",
+  "strip": "c221d740e0ba87d7cb179aa4c6d216d778709c1f6af0d40bcf51270923e344b0",
+  "summary": "6baa69d43fea49d9d01f360986cd0d64f6a47d13fc46bfedba31ef8bdd689776",
+  "traces": "21f1192568731d0b50b776035d8ce987689de1efa5539037791fa557d6716aa7"
+}

@@ -1,0 +1,22 @@
+{
+  "files": [
+    {
+      "bytes": 5863715,
+      "commit_to_git": false,
+      "expected_filename": "Recipes_WWEIA_FCID_0510.csv",
+      "local_expected_path": "data/raw/Recipes_WWEIA_FCID_0510.csv",
+      "redistribution_status": "UNKNOWN_REQUIRES_LICENSE_CHECK",
+      "sha256": "3689803e5ef099fd4831d1136dabba183bff5454fc998fa7d7b7da61cf766c56",
+      "source_category": "fcid_wweia_recipe_commodity_source"
+    },
+    {
+      "bytes": 1357202,
+      "commit_to_git": false,
+      "expected_filename": "dataFIELDv1.0.xlsx",
+      "local_expected_path": "data/raw/dataFIELDv1.0.xlsx",
+      "redistribution_status": "UNKNOWN_REQUIRES_LICENSE_CHECK",
+      "sha256": "a2e0c8a609c88e96d679799666c37e678b75f60050cdc2eeb3e8b2498e9d4759",
+      "source_category": "datafield_impact_factor_source"
+    }
+  ]
+}

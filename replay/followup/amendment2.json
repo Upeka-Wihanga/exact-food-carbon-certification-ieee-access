@@ -1,0 +1,6 @@
+{
+  "amendment": "Guard correctly stopped at record index 125. Recipe 92541120 has rank mass exactly 1/3 on a closed endpoint. Float spelling 0.3333333333333333 fell below its Decimal bound. Carry source Decimal ratios through containment and observation for all pairs. Use float coordinates for numerical integration as before. No tolerance relaxation. Discard incomplete run, rerun every case and check prefix.",
+  "bounded": "41925c0fa0165a5a8d80f094b272e2432cb13a553923f38e1600b1f6d15037a8",
+  "driver": "72f126e3f8a0674caa666d4b37edacbdcd4e574eac16d784bd3557f755b08805",
+  "previous": "6209319f3108db7f7d8aea365364b167a1d37bcc4a3ddacfd2bd5fd01646b4ce"
+}

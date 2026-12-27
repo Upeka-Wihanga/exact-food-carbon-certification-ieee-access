@@ -1,8 +1,16 @@
 # Exact Scoring and Adaptive Query Limits for Robust Food Carbon Certification
 
-The software compares modeled upstream food ingredient emissions under incomplete disclosure and evaluates which observations can resolve a ranking. This is the v1.1.2 software and reproducibility release for the research manuscript.
+The software compares modeled upstream food ingredient emissions under incomplete disclosure and evaluates which observations can resolve a ranking. This is the v1.2.0 software and reproducibility release for the research manuscript.
 
-The [standalone supplement](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.2) matches the replay/ folder. Version 1.1.2 adds a regression checkpoint replay and documents experiment-specific splits and elapsed timing. Version 1.1.0 added the [retrospective stopping audit](replay/STOPPING_AUDIT.md), a bootstrap seed check and the [source for the two constructed figures](replay/tools/draw_figures.py). The registered experiments and their outcomes are unchanged. See the [release map](replay/RELEASE_MAP.md) for the differences from v1.0.0.
+The [standalone supplement](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.2.0) matches the replay/ folder. Version 1.2.0 adds the [historical FCID simulation](replay/START_HERE.md), reduced traces, paired intervals and independent grid checks. Version 1.1.2 added a regression checkpoint replay and documents experiment-specific splits and elapsed timing. Version 1.1.0 added the [retrospective stopping audit](replay/STOPPING_AUDIT.md), a bootstrap seed check and the [source for the two constructed figures](replay/tools/draw_figures.py). The registered experiments and their outcomes are unchanged. See the [release map](replay/RELEASE_MAP.md) for the differences from v1.0.0.
+
+## Historical request savings
+
+Run the following from the repository root with Python 3.12 and NumPy.
+
+    python replay/replay.py
+
+See [START_HERE.md](replay/START_HERE.md) for full simulation instructions. In 5,312 simulated primary trials, early stopping reduced requests from 7,880 to 4,129 versus the analytical control. Both policies certified 2,483 trials. With wider disclosures, stopping missed 75 certificates. The broader efficiency criterion failed.
 
 ## Reproduce the manuscript claims
 

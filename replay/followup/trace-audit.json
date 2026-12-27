@@ -1,0 +1,9 @@
+{
+  "certificates": 73440,
+  "distinct_checks": 42730,
+  "elapsed": 3.214889899998525,
+  "mismatches": 0,
+  "queries": 166100,
+  "sha256": "21f1192568731d0b50b776035d8ce987689de1efa5539037791fa557d6716aa7",
+  "traces": 168448
+}

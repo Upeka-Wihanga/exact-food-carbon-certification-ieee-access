@@ -1,8 +1,8 @@
 # Supplement to Exact Scoring and Adaptive Query Limits for Robust Food Carbon Certification
 
-**Journal supplement v1.1.2** · [GitHub release](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.1.2)
+**Journal supplement v1.2.0** · [GitHub release](https://github.com/Upeka-Wihanga/exact-food-carbon-certification-ieee-access/releases/tag/v1.2.0)
 
-Run the [portable replay](PORTABLE_REPLAY.md) first. Then follow the [stopping audit](STOPPING_AUDIT.md) to reproduce the additional sensitivity analysis in Section VIII-C. The [release map](RELEASE_MAP.md) connects this supplement to the public software archive and lists the changes.
+For the historical experiment in Sections VI-J and VII-J, see [START_HERE.md](START_HERE.md). Run the [portable replay](PORTABLE_REPLAY.md) first. Then follow the [stopping audit](STOPPING_AUDIT.md) to reproduce the additional sensitivity analysis in Section VIII-C. The [release map](RELEASE_MAP.md) connects this supplement to the public software archive and lists the changes.
 
 This archive provides methods, versioned code, registered experiments, evidence and replay instructions. Entry hashes are in `SHA256SUMS.json`. Obtain the versioned provider inputs separately using the instructions and checksums in the primary replay guide.
 

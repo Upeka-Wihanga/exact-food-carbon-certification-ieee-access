@@ -1,0 +1,5 @@
+{
+  "amendment": "Initial first.jsonl stalled on the first large recipe pair with repeated polygon clipping before any completed rows were saved. Each affine constraint is now applied at most once by convexity. Recheck residuals against all constraints. All trial and analysis rules preserved. Run the full cohort from the beginning.",
+  "driver": "41925c0fa0165a5a8d80f094b272e2432cb13a553923f38e1600b1f6d15037a8",
+  "original": "ba79c84d6a182a085ebc1f3c6f0552fc1a47313b0fd7795b9b5fcb8338a55a35"
+}
